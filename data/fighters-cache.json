@@ -14949,7 +14949,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-22T03:54:07.704Z"
+        "checked_at": "2026-12-02T03:48:20.028Z"
       }
     ],
     "records": {
@@ -15175,7 +15175,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-22T15:01:39.107Z"
+    "_cache_updated_at": "2026-12-02T03:57:34.471Z"
   },
   "diego-lopes": {
     "id": 111,
@@ -15197,7 +15197,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-22T04:14:38.366Z"
+        "checked_at": "2026-12-01T04:08:16.468Z"
       }
     ],
     "records": {
@@ -15299,8 +15299,8 @@
       }
     ],
     "power_index": {
-      "rating": 1812,
-      "peak": 1812,
+      "rating": 1811,
+      "peak": 1811,
       "peak_at": "2026-06-15T00:00:00.000Z",
       "peak_date": "2026-06-15",
       "fights_rated": 34,
@@ -15383,7 +15383,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-22T15:01:45.773Z"
+    "_cache_updated_at": "2026-12-02T03:57:40.937Z"
   },
   "sergei-pavlovich": {
     "id": 55,
@@ -15405,7 +15405,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-22T03:38:12.785Z"
+        "checked_at": "2026-12-02T03:31:42.775Z"
       }
     ],
     "records": {
@@ -15551,7 +15551,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-22T15:01:52.087Z"
+    "_cache_updated_at": "2026-12-02T03:57:47.534Z"
   },
   "alex-pereira": {
     "id": 101,
@@ -15573,7 +15573,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-22T04:14:41.547Z"
+        "checked_at": "2026-12-01T04:08:19.420Z"
       }
     ],
     "records": {
@@ -15821,7 +15821,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-22T15:01:58.584Z"
+    "_cache_updated_at": "2026-12-02T03:57:53.928Z"
   },
   "brandon-moreno": {
     "id": 362,
@@ -15843,7 +15843,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-22T03:45:35.877Z"
+        "checked_at": "2026-12-02T03:39:34.600Z"
       }
     ],
     "records": {
@@ -15947,7 +15947,7 @@
     "power_index": {
       "rating": 1821,
       "peak": 1844,
-      "peak_at": "2025-03-29T23:00:00.000Z",
+      "peak_at": "2025-03-29T20:00:00.000Z",
       "peak_date": "2025-03-29",
       "fights_rated": 36,
       "last_fought_at": "2026-09-12T18:00:00.000Z",
@@ -16011,7 +16011,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-22T15:02:05.089Z"
+    "_cache_updated_at": "2026-12-02T03:58:00.485Z"
   },
   "charles-johnson": {
     "id": 279,
@@ -16033,7 +16033,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-22T04:12:31.419Z"
+        "checked_at": "2026-12-01T04:06:11.644Z"
       }
     ],
     "records": {
@@ -16204,7 +16204,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-22T15:02:11.667Z"
+    "_cache_updated_at": "2026-12-02T03:58:06.948Z"
   },
   "quentin-pasley": {
     "id": 34008,
@@ -16226,7 +16226,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-22T04:01:24.413Z"
+        "checked_at": "2026-12-02T03:55:35.537Z"
       }
     ],
     "records": {
@@ -16389,7 +16389,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-22T15:02:18.090Z"
+    "_cache_updated_at": "2026-12-02T03:58:13.434Z"
   },
   "junior-tafa": {
     "id": 322,
@@ -16411,7 +16411,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-22T04:15:12.540Z"
+        "checked_at": "2026-12-01T04:08:50.809Z"
       }
     ],
     "records": {
@@ -16605,7 +16605,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-22T15:02:24.580Z"
+    "_cache_updated_at": "2026-12-02T03:58:19.931Z"
   },
   "joe-pyfer": {
     "id": 201,
@@ -16627,7 +16627,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-22T04:13:09.094Z"
+        "checked_at": "2026-12-01T04:06:49.480Z"
       }
     ],
     "records": {
@@ -16830,7 +16830,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-22T15:02:31.093Z"
+    "_cache_updated_at": "2026-12-02T03:58:26.536Z"
   },
   "bo-nickal": {
     "id": 109,
@@ -16852,7 +16852,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-22T04:12:06.573Z"
+        "checked_at": "2026-12-01T04:05:48.074Z"
       }
     ],
     "records": {
@@ -16998,8 +16998,8 @@
       }
     ],
     "power_index": {
-      "rating": 1871,
-      "peak": 1871,
+      "rating": 1870,
+      "peak": 1870,
       "peak_at": "2026-06-15T00:00:00.000Z",
       "peak_date": "2026-06-15",
       "fights_rated": 10,
@@ -17082,7 +17082,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-22T15:02:37.598Z"
+    "_cache_updated_at": "2026-12-02T03:58:32.942Z"
   },
   "maycee-barber": {
     "id": 356,
@@ -19171,7 +19171,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:36:26.832Z"
+        "checked_at": "2026-12-01T04:04:46.170Z"
       }
     ],
     "records": {
@@ -19273,8 +19273,8 @@
       }
     ],
     "power_index": {
-      "rating": 1917,
-      "peak": 1917,
+      "rating": 1918,
+      "peak": 1918,
       "peak_at": "2026-09-19T21:30:00.000Z",
       "peak_date": "2026-09-19",
       "fights_rated": 20,
@@ -19330,7 +19330,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:06:24.421Z"
+    "_cache_updated_at": "2026-12-02T03:55:24.399Z"
   },
   "manel-kape": {
     "id": 113,
@@ -19352,7 +19352,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:42:54.967Z"
+        "checked_at": "2026-12-01T04:11:08.677Z"
       }
     ],
     "records": {
@@ -19432,8 +19432,8 @@
       }
     ],
     "power_index": {
-      "rating": 1831,
-      "peak": 1831,
+      "rating": 1833,
+      "peak": 1833,
       "peak_at": "2026-06-20T21:00:00.000Z",
       "peak_date": "2026-06-20",
       "fights_rated": 26,
@@ -19489,7 +19489,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:06:30.971Z"
+    "_cache_updated_at": "2026-12-02T03:55:30.884Z"
   },
   "carlos-prates": {
     "id": 402,
@@ -19511,7 +19511,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:31:04.463Z"
+        "checked_at": "2026-12-01T03:59:21.936Z"
       }
     ],
     "records": {
@@ -19523,15 +19523,6 @@
         "no_contests": 0,
         "source": "one-official",
         "scope": "one-only"
-      },
-      "pro_kickboxing": {
-        "value": "2-0",
-        "wins": 2,
-        "losses": 0,
-        "draws": 0,
-        "no_contests": 0,
-        "source": "public-records",
-        "scope": "pro-kickboxing"
       },
       "pro_mma": {
         "value": "24-7-0",
@@ -19594,19 +19585,6 @@
         "scope": "one-only",
         "source": "one-official",
         "record": "2-1-0",
-        "slpm": null,
-        "str_acc": null,
-        "sapm": null,
-        "str_def": null,
-        "td_avg": null,
-        "td_acc": null,
-        "td_def": null,
-        "sub_avg": null
-      },
-      {
-        "scope": "pro-kickboxing",
-        "source": "public-records",
-        "record": "2-0",
         "slpm": null,
         "str_acc": null,
         "sapm": null,
@@ -19723,7 +19701,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:06:37.428Z"
+    "_cache_updated_at": "2026-12-02T03:55:37.396Z"
   },
   "michael-morales": {
     "id": 400,
@@ -19745,7 +19723,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:40:38.324Z"
+        "checked_at": "2026-12-01T04:08:50.079Z"
       }
     ],
     "records": {
@@ -19825,11 +19803,11 @@
       }
     ],
     "power_index": {
-      "rating": 1897,
-      "peak": 1897,
+      "rating": 1941,
+      "peak": 1941,
       "peak_at": "2025-11-15T23:00:00.000Z",
       "peak_date": "2025-11-15",
-      "fights_rated": 21,
+      "fights_rated": 19,
       "last_fought_at": "2025-11-15T23:00:00.000Z",
       "last_fought_date": "2025-11-15"
     },
@@ -19882,7 +19860,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:06:44.010Z"
+    "_cache_updated_at": "2026-12-02T03:55:43.972Z"
   },
   "quillan-salkilld": {
     "id": 323,
@@ -19904,7 +19882,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:30:36.247Z"
+        "checked_at": "2026-12-01T03:58:53.674Z"
       }
     ],
     "records": {
@@ -20006,8 +19984,8 @@
       }
     ],
     "power_index": {
-      "rating": 1893,
-      "peak": 1893,
+      "rating": 1894,
+      "peak": 1894,
       "peak_at": "2026-08-08T21:00:00.000Z",
       "peak_date": "2026-08-08",
       "fights_rated": 14,
@@ -20063,7 +20041,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:06:50.445Z"
+    "_cache_updated_at": "2026-12-02T03:55:50.472Z"
   },
   "benoit-saint-denis": {
     "id": 254,
@@ -20085,7 +20063,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:40:17.234Z"
+        "checked_at": "2026-12-01T04:08:28.988Z"
       }
     ],
     "records": {
@@ -20188,11 +20166,11 @@
       }
     ],
     "power_index": {
-      "rating": 1861,
-      "peak": 1909,
+      "rating": 1869,
+      "peak": 1901,
       "peak_at": "2023-11-11T23:00:00.000Z",
       "peak_date": "2023-11-11",
-      "fights_rated": 22,
+      "fights_rated": 21,
       "last_fought_at": "2026-07-11T21:00:00.000Z",
       "last_fought_date": "2026-07-11"
     },
@@ -20290,7 +20268,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:06:56.981Z"
+    "_cache_updated_at": "2026-12-02T03:55:56.890Z"
   },
   "bogdan-guskov": {
     "id": 366,
@@ -20312,7 +20290,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:30:41.901Z"
+        "checked_at": "2026-12-01T03:58:59.516Z"
       }
     ],
     "records": {
@@ -20392,11 +20370,11 @@
       }
     ],
     "power_index": {
-      "rating": 1770,
-      "peak": 1780,
+      "rating": 1782,
+      "peak": 1794,
       "peak_at": "2025-07-26T16:00:00.000Z",
       "peak_date": "2025-07-26",
-      "fights_rated": 22,
+      "fights_rated": 23,
       "last_fought_at": "2026-07-25T13:00:00.000Z",
       "last_fought_date": "2026-07-25"
     },
@@ -20439,7 +20417,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:07:03.461Z"
+    "_cache_updated_at": "2026-12-02T03:56:03.395Z"
   },
   "robert-whittaker": {
     "id": 1043,
@@ -20461,7 +20439,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:02:27.874Z"
+        "checked_at": "2026-12-02T03:33:06.812Z"
       }
     ],
     "records": {
@@ -20541,7 +20519,7 @@
       }
     ],
     "power_index": {
-      "rating": 1859,
+      "rating": 1860,
       "peak": 1878,
       "peak_at": "2018-06-09T23:00:00.000Z",
       "peak_date": "2018-06-09",
@@ -20634,7 +20612,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:07:09.946Z"
+    "_cache_updated_at": "2026-12-02T03:56:09.916Z"
   },
   "marwan-rahiki": {
     "id": 540,
@@ -20656,7 +20634,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:28:10.271Z"
+        "checked_at": "2026-12-01T03:56:22.679Z"
       }
     ],
     "records": {
@@ -20805,7 +20783,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:07:16.468Z"
+    "_cache_updated_at": "2026-12-02T03:56:16.405Z"
   },
   "joosang-yoo": {
     "id": 203,
@@ -20827,7 +20805,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:28:35.793Z"
+        "checked_at": "2026-12-01T03:56:50.591Z"
       }
     ],
     "records": {
@@ -20929,10 +20907,10 @@
       }
     ],
     "power_index": {
-      "rating": 1703,
-      "peak": 1759,
-      "peak_at": "2025-06-08T02:00:00.000Z",
-      "peak_date": "2025-06-08",
+      "rating": 1702,
+      "peak": 1758,
+      "peak_at": "2025-06-07T22:00:00.000Z",
+      "peak_date": "2025-06-07",
       "fights_rated": 11,
       "last_fought_at": "2026-09-19T21:30:00.000Z",
       "last_fought_date": "2026-09-19"
@@ -20976,7 +20954,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:07:22.953Z"
+    "_cache_updated_at": "2026-12-02T03:56:22.904Z"
   },
   "kaan-ofli": {
     "id": 171,
@@ -20998,7 +20976,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:28:44.848Z"
+        "checked_at": "2026-12-01T03:56:57.660Z"
       }
     ],
     "records": {
@@ -21078,8 +21056,8 @@
       }
     ],
     "power_index": {
-      "rating": 1728,
-      "peak": 1728,
+      "rating": 1729,
+      "peak": 1729,
       "peak_at": "2026-06-27T13:00:00.000Z",
       "peak_date": "2026-06-27",
       "fights_rated": 18,
@@ -21125,7 +21103,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:07:29.468Z"
+    "_cache_updated_at": "2026-12-02T03:56:29.437Z"
   },
   "joanderson-brito": {
     "id": 90,
@@ -21147,7 +21125,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:40:02.753Z"
+        "checked_at": "2026-12-01T04:08:15.914Z"
       }
     ],
     "records": {
@@ -21274,7 +21252,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:07:35.975Z"
+    "_cache_updated_at": "2026-12-02T03:56:35.902Z"
   },
   "israel-adesanya": {
     "id": 523,
@@ -21296,7 +21274,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:41:24.286Z"
+        "checked_at": "2026-12-02T03:41:55.110Z"
       }
     ],
     "records": {
@@ -21570,7 +21548,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:36:15.634Z"
+    "_cache_updated_at": "2026-12-02T04:01:28.523Z"
   },
   "shara-magomedov": {
     "id": 285,
@@ -21592,7 +21570,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T04:04:59.599Z"
+        "checked_at": "2026-12-01T04:04:58.339Z"
       }
     ],
     "records": {
@@ -21631,15 +21609,6 @@
         "no_contests": 0,
         "source": "public-records",
         "scope": "pro-muay-thai"
-      },
-      "pro_submission_grappling": {
-        "value": "0-0-2",
-        "wins": 0,
-        "losses": 0,
-        "draws": 2,
-        "no_contests": 0,
-        "source": "public-records",
-        "scope": "pro-submission-grappling"
       },
       "pro_wrestling": {
         "value": "1-0",
@@ -21742,19 +21711,6 @@
         "sub_avg": null
       },
       {
-        "scope": "pro-submission-grappling",
-        "source": "public-records",
-        "record": "0-0-2",
-        "slpm": null,
-        "str_acc": null,
-        "sapm": null,
-        "str_def": null,
-        "td_avg": null,
-        "td_acc": null,
-        "td_def": null,
-        "sub_avg": null
-      },
-      {
         "scope": "pro-wrestling",
         "source": "public-records",
         "record": "1-0",
@@ -21782,11 +21738,11 @@
       }
     ],
     "power_index": {
-      "rating": 1854,
-      "peak": 1854,
+      "rating": 1844,
+      "peak": 1844,
       "peak_at": "2026-06-27T13:00:00.000Z",
       "peak_date": "2026-06-27",
-      "fights_rated": 23,
+      "fights_rated": 18,
       "last_fought_at": "2026-06-27T13:00:00.000Z",
       "last_fought_date": "2026-06-27"
     },
@@ -21829,7 +21785,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:36:22.173Z"
+    "_cache_updated_at": "2026-12-02T04:01:35.023Z"
   },
   "ian-machado-garry": {
     "id": 387,
@@ -21851,7 +21807,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T04:09:03.189Z"
+        "checked_at": "2026-12-01T04:09:00.394Z"
       }
     ],
     "records": {
@@ -22010,7 +21966,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:36:28.818Z"
+    "_cache_updated_at": "2026-12-02T04:01:41.519Z"
   },
   "yaroslav-amosov": {
     "id": 14,
@@ -22032,7 +21988,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:55:46.727Z"
+        "checked_at": "2026-12-02T03:56:16.946Z"
       }
     ],
     "records": {
@@ -22112,11 +22068,11 @@
       }
     ],
     "power_index": {
-      "rating": 1818,
-      "peak": 1892,
+      "rating": 1813,
+      "peak": 1883,
       "peak_at": "2021-06-11T22:00:00.000Z",
       "peak_date": "2021-06-11",
-      "fights_rated": 30,
+      "fights_rated": 29,
       "last_fought_at": "2026-05-09T21:00:00.000Z",
       "last_fought_date": "2026-05-09"
     },
@@ -22159,7 +22115,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:36:35.149Z"
+    "_cache_updated_at": "2026-12-02T04:01:48.018Z"
   },
   "serghei-spivac": {
     "id": 487,
@@ -22501,7 +22457,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:55:21.954Z"
+        "checked_at": "2026-12-02T03:55:53.478Z"
       }
     ],
     "records": {
@@ -22522,15 +22478,6 @@
         "no_contests": 0,
         "source": "public-records",
         "scope": "pro-mma"
-      },
-      "pro_submission_grappling": {
-        "value": "0-0-1",
-        "wins": 0,
-        "losses": 0,
-        "draws": 1,
-        "no_contests": 0,
-        "source": "public-records",
-        "scope": "pro-submission-grappling"
       },
       "ufc": {
         "value": "1-0-0",
@@ -22598,19 +22545,6 @@
         "sub_avg": "0.0"
       },
       {
-        "scope": "pro-submission-grappling",
-        "source": "public-records",
-        "record": "0-0-1",
-        "slpm": null,
-        "str_acc": null,
-        "sapm": null,
-        "str_def": null,
-        "td_avg": null,
-        "td_acc": null,
-        "td_def": null,
-        "sub_avg": null
-      },
-      {
         "scope": "ufc-only",
         "source": "ufc-stats",
         "record": "1-0-0",
@@ -22625,8 +22559,8 @@
       }
     ],
     "power_index": {
-      "rating": 1753,
-      "peak": 1754,
+      "rating": 1752,
+      "peak": 1753,
       "peak_at": "2023-09-23T15:00:00.000Z",
       "peak_date": "2023-09-23",
       "fights_rated": 18,
@@ -22672,7 +22606,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:36:54.602Z"
+    "_cache_updated_at": "2026-12-02T04:01:54.624Z"
   },
   "islam-dulatov": {
     "id": 2869,
@@ -22687,14 +22621,14 @@
     "reach_inches": 75,
     "stance": "Orthodox",
     "dob": "1998-08-02",
-    "team": "UFD Gym",
+    "team": "American Top Team",
     "birthplace": "Dusseldorf, Germany",
     "roster": [
       {
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:57:20.935Z"
+        "checked_at": "2026-12-02T03:57:49.767Z"
       }
     ],
     "records": {
@@ -22867,7 +22801,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:37:01.093Z"
+    "_cache_updated_at": "2026-12-02T04:02:01.046Z"
   },
   "mairon-santos": {
     "id": 306,
@@ -22889,7 +22823,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:57:05.784Z"
+        "checked_at": "2026-12-02T03:57:34.899Z"
       }
     ],
     "records": {
@@ -23060,7 +22994,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:37:07.601Z"
+    "_cache_updated_at": "2026-12-02T04:02:07.531Z"
   },
   "akbar-abdullaev": {
     "id": 7616,
@@ -23082,7 +23016,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:55:06.881Z"
+        "checked_at": "2026-12-02T03:55:39.005Z"
       }
     ],
     "records": {
@@ -23210,7 +23144,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:37:14.119Z"
+    "_cache_updated_at": "2026-12-02T04:02:14.086Z"
   },
   "magomed-tuchalov": {
     "id": 11127,
@@ -23232,7 +23166,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:55:18.011Z"
+        "checked_at": "2026-12-02T03:55:48.410Z"
       }
     ],
     "records": {
@@ -23262,15 +23196,6 @@
         "no_contests": 0,
         "source": "public-records",
         "scope": "pro-mma"
-      },
-      "pro_sambo": {
-        "value": "1-0",
-        "wins": 1,
-        "losses": 0,
-        "draws": 0,
-        "no_contests": 0,
-        "source": "public-records",
-        "scope": "pro-sambo"
       },
       "ufc": {
         "value": "1-0-0",
@@ -23351,19 +23276,6 @@
         "sub_avg": "1.0"
       },
       {
-        "scope": "pro-sambo",
-        "source": "public-records",
-        "record": "1-0",
-        "slpm": null,
-        "str_acc": null,
-        "sapm": null,
-        "str_def": null,
-        "td_avg": null,
-        "td_acc": null,
-        "td_def": null,
-        "sub_avg": null
-      },
-      {
         "scope": "ufc-only",
         "source": "ufc-stats",
         "record": "1-0-0",
@@ -23425,7 +23337,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:37:20.595Z"
+    "_cache_updated_at": "2026-12-02T04:02:20.546Z"
   },
   "ion-cutelaba": {
     "id": 115,
@@ -23447,7 +23359,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:38:21.574Z"
+        "checked_at": "2026-12-02T03:38:52.834Z"
       }
     ],
     "records": {
@@ -23527,7 +23439,7 @@
       }
     ],
     "power_index": {
-      "rating": 1711,
+      "rating": 1712,
       "peak": 1738,
       "peak_at": "2018-07-28T16:00:00.000Z",
       "peak_date": "2018-07-28",
@@ -23574,7 +23486,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:37:27.096Z"
+    "_cache_updated_at": "2026-12-02T04:02:27.074Z"
   },
   "bruno-silva": {
     "id": 158,
@@ -23596,7 +23508,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:31:24.125Z"
+        "checked_at": "2026-12-02T03:31:39.658Z"
       }
     ],
     "records": {
@@ -23745,7 +23657,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:37:33.633Z"
+    "_cache_updated_at": "2026-12-02T04:02:33.595Z"
   },
   "jafel-filho": {
     "id": 170,
@@ -23767,7 +23679,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T04:05:39.776Z"
+        "checked_at": "2026-12-01T04:05:39.651Z"
       }
     ],
     "records": {
@@ -23869,8 +23781,8 @@
       }
     ],
     "power_index": {
-      "rating": 1701,
-      "peak": 1720,
+      "rating": 1699,
+      "peak": 1718,
       "peak_at": "2024-03-16T20:00:00.000Z",
       "peak_date": "2024-03-16",
       "fights_rated": 19,
@@ -23916,7 +23828,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:37:40.198Z"
+    "_cache_updated_at": "2026-12-02T04:02:40.062Z"
   },
   "uran-satybaldiev": {
     "id": 143,
@@ -23938,7 +23850,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:56:49.946Z"
+        "checked_at": "2026-12-02T03:57:19.231Z"
       }
     ],
     "records": {
@@ -24018,8 +23930,8 @@
       }
     ],
     "power_index": {
-      "rating": 1771,
-      "peak": 1771,
+      "rating": 1772,
+      "peak": 1772,
       "peak_at": "2025-08-23T07:00:00.000Z",
       "peak_date": "2025-08-23",
       "fights_rated": 11,
@@ -24065,7 +23977,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:37:46.708Z"
+    "_cache_updated_at": "2026-12-02T04:02:46.548Z"
   },
   "ivan-gnizditskiy": {
     "id": 9454,
@@ -24078,7 +23990,7 @@
     "height_inches": 73,
     "weight_lbs": 205,
     "reach_inches": null,
-    "stance": null,
+    "stance": "Orthodox",
     "dob": "1996-05-10",
     "team": "Chingi Tura",
     "birthplace": "Belgorod, Tyumen, Russia",
@@ -24087,7 +23999,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:50:51.180Z"
+        "checked_at": "2026-12-02T03:51:22.561Z"
       }
     ],
     "records": {
@@ -24258,7 +24170,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:37:53.103Z"
+    "_cache_updated_at": "2026-12-02T04:02:53.053Z"
   },
   "marco-tulio": {
     "id": 20,
@@ -24280,7 +24192,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:59:16.293Z"
+        "checked_at": "2026-12-02T03:59:48.235Z"
       }
     ],
     "records": {
@@ -24407,7 +24319,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:37:59.640Z"
+    "_cache_updated_at": "2026-12-02T04:02:59.618Z"
   },
   "junyong-park": {
     "id": 439,
@@ -24424,14 +24336,7 @@
     "dob": "1991-02-27",
     "team": "Korean Top Team",
     "birthplace": "Seoul, South Korea",
-    "roster": [
-      {
-        "org": "ufc",
-        "status": "active",
-        "since": null,
-        "checked_at": "2026-11-24T03:31:19.665Z"
-      }
-    ],
+    "roster": [],
     "records": {
       "pro_mma": {
         "value": "19-7-0",
@@ -24510,7 +24415,7 @@
     ],
     "power_index": {
       "rating": 1762,
-      "peak": 1772,
+      "peak": 1771,
       "peak_at": "2025-06-21T16:00:00.000Z",
       "peak_date": "2025-06-21",
       "fights_rated": 26,
@@ -24556,7 +24461,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:38:06.107Z"
+    "_cache_updated_at": "2026-12-02T04:03:06.288Z"
   },
   "pavel-andrusca": {
     "id": 13256,
@@ -24578,7 +24483,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:54:54.451Z"
+        "checked_at": "2026-12-02T03:55:26.314Z"
       }
     ],
     "records": {
@@ -24658,8 +24563,8 @@
       }
     ],
     "power_index": {
-      "rating": 1795,
-      "peak": 1795,
+      "rating": 1794,
+      "peak": 1794,
       "peak_at": "2026-09-05T16:00:00.000Z",
       "peak_date": "2026-09-05",
       "fights_rated": 9,
@@ -24705,7 +24610,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:38:12.609Z"
+    "_cache_updated_at": "2026-12-02T04:03:12.568Z"
   },
   "mehemmedeli-osmanli": {
     "id": 34990,
@@ -24727,7 +24632,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:54:53.788Z"
+        "checked_at": "2026-12-02T03:55:25.668Z"
       }
     ],
     "records": {
@@ -24807,8 +24712,8 @@
       }
     ],
     "power_index": {
-      "rating": 1724,
-      "peak": 1754,
+      "rating": 1725,
+      "peak": 1755,
       "peak_at": "2025-11-15T00:00:00.000Z",
       "peak_date": "2025-11-15",
       "fights_rated": 14,
@@ -24854,7 +24759,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:38:19.107Z"
+    "_cache_updated_at": "2026-12-02T04:03:19.061Z"
   },
   "modestino-rodrigues": {
     "id": 52343,
@@ -24876,7 +24781,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:54:59.594Z"
+        "checked_at": "2026-12-02T03:55:31.630Z"
       }
     ],
     "records": {
@@ -25004,7 +24909,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:38:25.608Z"
+    "_cache_updated_at": "2026-12-02T04:03:25.570Z"
   },
   "matthieu-duclos": {
     "id": 32933,
@@ -25026,7 +24931,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:55:30.208Z"
+        "checked_at": "2026-12-02T03:56:00.871Z"
       }
     ],
     "records": {
@@ -25106,8 +25011,8 @@
       }
     ],
     "power_index": {
-      "rating": 1754,
-      "peak": 1754,
+      "rating": 1749,
+      "peak": 1749,
       "peak_at": "2026-09-05T16:00:00.000Z",
       "peak_date": "2026-09-05",
       "fights_rated": 14,
@@ -25153,7 +25058,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:38:32.105Z"
+    "_cache_updated_at": "2026-12-02T04:03:32.086Z"
   },
   "abdul-hussein": {
     "id": 13875,
@@ -25175,7 +25080,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:55:20.078Z"
+        "checked_at": "2026-12-02T03:55:51.570Z"
       }
     ],
     "records": {
@@ -25322,11 +25227,11 @@
       }
     ],
     "power_index": {
-      "rating": 1786,
-      "peak": 1786,
+      "rating": 1771,
+      "peak": 1771,
       "peak_at": "2026-07-25T13:00:00.000Z",
       "peak_date": "2026-07-25",
-      "fights_rated": 17,
+      "fights_rated": 18,
       "last_fought_at": "2026-07-25T13:00:00.000Z",
       "last_fought_date": "2026-07-25"
     },
@@ -25369,7 +25274,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:38:38.673Z"
+    "_cache_updated_at": "2026-12-02T04:03:38.574Z"
   },
   "hecher-sosa": {
     "id": 508,
@@ -25391,7 +25296,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:56:14.008Z"
+        "checked_at": "2026-12-02T03:56:41.959Z"
       }
     ],
     "records": {
@@ -25493,8 +25398,8 @@
       }
     ],
     "power_index": {
-      "rating": 1791,
-      "peak": 1791,
+      "rating": 1792,
+      "peak": 1792,
       "peak_at": "2026-03-14T21:00:00.000Z",
       "peak_date": "2026-03-14",
       "fights_rated": 16,
@@ -25540,7 +25445,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:38:45.196Z"
+    "_cache_updated_at": "2026-12-02T04:03:45.207Z"
   },
   "heili-alateng": {
     "id": 7566,
@@ -27462,7 +27367,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-22T03:43:01.734Z"
+        "checked_at": "2026-12-02T03:36:57.009Z"
       }
     ],
     "records": {
@@ -27542,7 +27447,7 @@
       }
     ],
     "power_index": {
-      "rating": 1713,
+      "rating": 1712,
       "peak": 1793,
       "peak_at": "2017-01-15T23:00:00.000Z",
       "peak_date": "2017-01-15",
@@ -27644,7 +27549,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-22T15:00:47.355Z"
+    "_cache_updated_at": "2026-12-02T03:56:42.492Z"
   },
   "steve-garcia": {
     "id": 112,
@@ -27666,7 +27571,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-22T04:17:25.582Z"
+        "checked_at": "2026-12-01T04:11:05.813Z"
       }
     ],
     "records": {
@@ -27852,7 +27757,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-22T15:00:53.550Z"
+    "_cache_updated_at": "2026-12-02T03:56:48.916Z"
   },
   "daniel-rodriguez": {
     "id": 761,
@@ -27874,7 +27779,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-22T03:36:48.002Z"
+        "checked_at": "2026-12-02T03:30:20.954Z"
       }
     ],
     "records": {
@@ -27978,8 +27883,8 @@
     "power_index": {
       "rating": 1825,
       "peak": 1880,
-      "peak_at": "2022-09-11T02:00:00.000Z",
-      "peak_date": "2022-09-11",
+      "peak_at": "2022-09-10T22:00:00.000Z",
+      "peak_date": "2022-09-10",
       "fights_rated": 26,
       "last_fought_at": "2026-08-01T14:00:00.000Z",
       "last_fought_date": "2026-08-01"
@@ -28023,7 +27928,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-22T15:01:00.520Z"
+    "_cache_updated_at": "2026-12-02T03:56:55.420Z"
   },
   "roberto-soldic": {
     "id": 4967,
@@ -28045,7 +27950,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-22T04:01:22.482Z"
+        "checked_at": "2026-12-02T03:55:33.550Z"
       }
     ],
     "records": {
@@ -28227,7 +28132,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-22T15:01:06.560Z"
+    "_cache_updated_at": "2026-12-02T03:57:01.916Z"
   },
   "chidi-njokuani": {
     "id": 485,
@@ -28249,7 +28154,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-22T04:15:51.705Z"
+        "checked_at": "2026-12-01T04:09:30.140Z"
       }
     ],
     "records": {
@@ -28398,7 +28303,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-22T15:01:13.068Z"
+    "_cache_updated_at": "2026-12-02T03:57:08.585Z"
   },
   "ignacio-bahamondes": {
     "id": 520,
@@ -28420,7 +28325,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-22T04:16:20.040Z"
+        "checked_at": "2026-12-01T04:09:59.656Z"
       }
     ],
     "records": {
@@ -28524,8 +28429,8 @@
     "power_index": {
       "rating": 1783,
       "peak": 1797,
-      "peak_at": "2025-03-09T03:00:00.000Z",
-      "peak_date": "2025-03-09",
+      "peak_at": "2025-03-08T23:30:00.000Z",
+      "peak_date": "2025-03-08",
       "fights_rated": 25,
       "last_fought_at": "2026-09-12T18:00:00.000Z",
       "last_fought_date": "2026-09-12"
@@ -28569,7 +28474,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-22T15:01:19.550Z"
+    "_cache_updated_at": "2026-12-02T03:57:14.917Z"
   },
   "gabriel-bonfim": {
     "id": 78,
@@ -28591,7 +28496,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-22T04:12:09.741Z"
+        "checked_at": "2026-12-01T04:05:51.236Z"
       }
     ],
     "records": {
@@ -28728,7 +28633,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-22T15:01:26.068Z"
+    "_cache_updated_at": "2026-12-02T03:57:21.417Z"
   },
   "sean-brady": {
     "id": 7,
@@ -28750,7 +28655,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-22T03:37:53.330Z"
+        "checked_at": "2026-12-02T03:31:27.187Z"
       }
     ],
     "records": {
@@ -28874,7 +28779,7 @@
       }
     ],
     "power_index": {
-      "rating": 1906,
+      "rating": 1908,
       "peak": 1915,
       "peak_at": "2025-03-22T17:00:00.000Z",
       "peak_date": "2025-03-22",
@@ -28931,7 +28836,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-22T15:01:32.608Z"
+    "_cache_updated_at": "2026-12-02T03:57:27.914Z"
   },
   "kyler-phillips": {
     "id": 570,
@@ -28953,7 +28858,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:40:13.756Z"
+        "checked_at": "2026-12-02T03:40:46.993Z"
       }
     ],
     "records": {
@@ -29102,7 +29007,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:35:10.549Z"
+    "_cache_updated_at": "2026-12-02T04:00:23.496Z"
   },
   "ethyn-ewing": {
     "id": 392,
@@ -29124,7 +29029,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:55:46.217Z"
+        "checked_at": "2026-12-02T03:56:15.883Z"
       }
     ],
     "records": {
@@ -29295,7 +29200,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:35:17.049Z"
+    "_cache_updated_at": "2026-12-02T04:00:29.989Z"
   },
   "damian-pinas": {
     "id": 458,
@@ -29317,7 +29222,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:56:23.426Z"
+        "checked_at": "2026-12-02T03:56:52.500Z"
       }
     ],
     "records": {
@@ -29397,8 +29302,8 @@
       }
     ],
     "power_index": {
-      "rating": 1821,
-      "peak": 1821,
+      "rating": 1822,
+      "peak": 1822,
       "peak_at": "2026-10-03T20:00:00.000Z",
       "peak_date": "2026-10-03",
       "fights_rated": 12,
@@ -29420,7 +29325,7 @@
       "method": null,
       "round": null,
       "time": null,
-      "weight_class": "Middleweight",
+      "weight_class": "Light Heavyweight",
       "is_title": false,
       "sport": "mma",
       "source": "native"
@@ -29444,7 +29349,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:35:23.668Z"
+    "_cache_updated_at": "2026-12-02T04:00:36.507Z"
   },
   "baisangur-susurkaev": {
     "id": 23,
@@ -29466,7 +29371,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:56:46.079Z"
+        "checked_at": "2026-12-02T03:57:14.773Z"
       }
     ],
     "records": {
@@ -29546,8 +29451,8 @@
       }
     ],
     "power_index": {
-      "rating": 1773,
-      "peak": 1773,
+      "rating": 1778,
+      "peak": 1778,
       "peak_at": "2026-05-09T21:00:00.000Z",
       "peak_date": "2026-05-09",
       "fights_rated": 12,
@@ -29569,7 +29474,7 @@
       "method": null,
       "round": null,
       "time": null,
-      "weight_class": "Middleweight",
+      "weight_class": "Light Heavyweight",
       "is_title": false,
       "sport": "mma",
       "source": "native"
@@ -29593,7 +29498,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:35:30.048Z"
+    "_cache_updated_at": "2026-12-02T04:00:43.000Z"
   },
   "lance-gibson-jr": {
     "id": 340,
@@ -29615,7 +29520,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:55:51.270Z"
+        "checked_at": "2026-12-02T03:56:20.908Z"
       }
     ],
     "records": {
@@ -29717,8 +29622,8 @@
       }
     ],
     "power_index": {
-      "rating": 1731,
-      "peak": 1731,
+      "rating": 1733,
+      "peak": 1733,
       "peak_at": "2026-03-28T21:00:00.000Z",
       "peak_date": "2026-03-28",
       "fights_rated": 12,
@@ -29764,7 +29669,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:35:36.554Z"
+    "_cache_updated_at": "2026-12-02T04:00:49.544Z"
   },
   "michael-johnson": {
     "id": 464,
@@ -29786,7 +29691,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:48:30.583Z"
+        "checked_at": "2026-12-02T03:49:02.268Z"
       }
     ],
     "records": {
@@ -29888,10 +29793,10 @@
       }
     ],
     "power_index": {
-      "rating": 1700,
+      "rating": 1701,
       "peak": 1757,
-      "peak_at": "2016-09-18T02:00:00.000Z",
-      "peak_date": "2016-09-18",
+      "peak_at": "2016-09-17T23:00:00.000Z",
+      "peak_date": "2016-09-17",
       "fights_rated": 44,
       "last_fought_at": "2026-03-07T22:30:00.000Z",
       "last_fought_date": "2026-03-07"
@@ -29945,7 +29850,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:35:43.082Z"
+    "_cache_updated_at": "2026-12-02T04:00:56.006Z"
   },
   "serhiy-sidey": {
     "id": 2867,
@@ -29967,7 +29872,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:59:35.666Z"
+        "checked_at": "2026-12-02T04:00:07.938Z"
       }
     ],
     "records": {
@@ -30071,11 +29976,11 @@
     "power_index": {
       "rating": 1750,
       "peak": 1750,
-      "peak_at": "2025-05-04T02:00:00.000Z",
-      "peak_date": "2025-05-04",
+      "peak_at": "2025-05-03T23:00:00.000Z",
+      "peak_date": "2025-05-03",
       "fights_rated": 14,
-      "last_fought_at": "2025-05-04T02:00:00.000Z",
-      "last_fought_date": "2025-05-04"
+      "last_fought_at": "2025-05-03T23:00:00.000Z",
+      "last_fought_date": "2025-05-03"
     },
     "images": [],
     "next_fight": {
@@ -30116,7 +30021,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:35:49.561Z"
+    "_cache_updated_at": "2026-12-02T04:01:02.517Z"
   },
   "louis-lee-scott": {
     "id": 5396,
@@ -30138,7 +30043,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:55:56.627Z"
+        "checked_at": "2026-12-02T03:56:26.840Z"
       }
     ],
     "records": {
@@ -30219,8 +30124,8 @@
       }
     ],
     "power_index": {
-      "rating": 1770,
-      "peak": 1770,
+      "rating": 1769,
+      "peak": 1769,
       "peak_at": "2025-08-19T22:00:00.000Z",
       "peak_date": "2025-08-19",
       "fights_rated": 10,
@@ -30266,7 +30171,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:35:56.070Z"
+    "_cache_updated_at": "2026-12-02T04:01:09.027Z"
   },
   "cameron-nelson": {
     "id": 53075,
@@ -30288,7 +30193,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:54:40.029Z"
+        "checked_at": "2026-12-02T03:55:10.054Z"
       }
     ],
     "records": {
@@ -30390,8 +30295,8 @@
       }
     ],
     "power_index": {
-      "rating": 1690,
-      "peak": 1690,
+      "rating": 1691,
+      "peak": 1691,
       "peak_at": "2026-08-29T07:00:00.000Z",
       "peak_date": "2026-08-29",
       "fights_rated": 9,
@@ -30437,7 +30342,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:36:02.578Z"
+    "_cache_updated_at": "2026-12-02T04:01:15.506Z"
   },
   "sean-clancy-jr": {
     "id": 41907,
@@ -30459,7 +30364,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:54:55.106Z"
+        "checked_at": "2026-12-02T03:55:26.961Z"
       }
     ],
     "records": {
@@ -30540,8 +30445,8 @@
       }
     ],
     "power_index": {
-      "rating": 1815,
-      "peak": 1815,
+      "rating": 1817,
+      "peak": 1817,
       "peak_at": "2026-08-25T23:00:00.000Z",
       "peak_date": "2026-08-25",
       "fights_rated": 9,
@@ -30587,7 +30492,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:36:09.210Z"
+    "_cache_updated_at": "2026-12-02T04:01:22.028Z"
   },
   "shoaib-yousaf": {
     "id": 3535,
@@ -30915,7 +30820,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:09:58.847Z"
+        "checked_at": "2026-12-02T03:40:58.489Z"
       }
     ],
     "records": {
@@ -31019,8 +30924,8 @@
     "power_index": {
       "rating": 1783,
       "peak": 1841,
-      "peak_at": "2019-12-15T03:00:00.000Z",
-      "peak_date": "2019-12-15",
+      "peak_at": "2019-12-14T23:30:00.000Z",
+      "peak_date": "2019-12-14",
       "fights_rated": 24,
       "last_fought_at": "2026-02-21T22:00:00.000Z",
       "last_fought_date": "2026-02-21"
@@ -31074,7 +30979,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:03:35.431Z"
+    "_cache_updated_at": "2026-12-02T03:53:01.335Z"
   },
   "chris-curtis": {
     "id": 537,
@@ -31096,7 +31001,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:11:13.317Z"
+        "checked_at": "2026-12-02T03:42:12.774Z"
       }
     ],
     "records": {
@@ -31199,11 +31104,11 @@
       }
     ],
     "power_index": {
-      "rating": 1766,
-      "peak": 1797,
+      "rating": 1768,
+      "peak": 1799,
       "peak_at": "2022-12-10T23:30:00.000Z",
       "peak_date": "2022-12-10",
-      "fights_rated": 46,
+      "fights_rated": 45,
       "last_fought_at": "2026-03-14T21:00:00.000Z",
       "last_fought_date": "2026-03-14"
     },
@@ -31246,7 +31151,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:03:41.930Z"
+    "_cache_updated_at": "2026-12-02T03:53:07.837Z"
   },
   "ryan-spann": {
     "id": 556,
@@ -31268,7 +31173,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:09:33.428Z"
+        "checked_at": "2026-12-02T03:40:34.539Z"
       }
     ],
     "records": {
@@ -31370,10 +31275,10 @@
       }
     ],
     "power_index": {
-      "rating": 1757,
+      "rating": 1758,
       "peak": 1784,
-      "peak_at": "2022-11-13T03:00:00.000Z",
-      "peak_date": "2022-11-13",
+      "peak_at": "2022-11-12T23:00:00.000Z",
+      "peak_date": "2022-11-12",
       "fights_rated": 36,
       "last_fought_at": "2026-09-05T16:00:00.000Z",
       "last_fought_date": "2026-09-05"
@@ -31417,7 +31322,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:03:48.364Z"
+    "_cache_updated_at": "2026-12-02T03:53:14.399Z"
   },
   "louie-sutherland": {
     "id": 437,
@@ -31439,7 +31344,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:27:39.860Z"
+        "checked_at": "2026-12-01T03:55:53.469Z"
       }
     ],
     "records": {
@@ -31543,7 +31448,7 @@
     ],
     "power_index": {
       "rating": 1612,
-      "peak": 1674,
+      "peak": 1675,
       "peak_at": "2025-06-15T00:00:00.000Z",
       "peak_date": "2025-06-15",
       "fights_rated": 17,
@@ -31589,7 +31494,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:03:54.861Z"
+    "_cache_updated_at": "2026-12-02T03:53:20.862Z"
   },
   "kennedy-nzechukwu": {
     "id": 344,
@@ -31611,7 +31516,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:10:16.352Z"
+        "checked_at": "2026-12-02T03:41:14.945Z"
       }
     ],
     "records": {
@@ -31713,8 +31618,8 @@
       }
     ],
     "power_index": {
-      "rating": 1726,
-      "peak": 1776,
+      "rating": 1725,
+      "peak": 1775,
       "peak_at": "2023-05-06T22:30:00.000Z",
       "peak_date": "2023-05-06",
       "fights_rated": 22,
@@ -31760,7 +31665,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:04:01.380Z"
+    "_cache_updated_at": "2026-12-02T03:53:27.350Z"
   },
   "elisha-ellison": {
     "id": 206,
@@ -31782,7 +31687,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:27:39.390Z"
+        "checked_at": "2026-12-01T03:55:52.805Z"
       }
     ],
     "records": {
@@ -31931,7 +31836,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:04:07.892Z"
+    "_cache_updated_at": "2026-12-02T03:53:33.834Z"
   },
   "gilbert-urbina": {
     "id": 758,
@@ -31953,7 +31858,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:39:57.007Z"
+        "checked_at": "2026-12-01T04:08:10.260Z"
       }
     ],
     "records": {
@@ -32080,7 +31985,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:04:14.376Z"
+    "_cache_updated_at": "2026-12-02T03:53:40.335Z"
   },
   "robert-valentin": {
     "id": 563,
@@ -32096,13 +32001,13 @@
     "stance": "Orthodox",
     "dob": "1995-03-31",
     "team": "Fight Move Academy",
-    "birthplace": "Switzerland",
+    "birthplace": "Zurich, Switzerland",
     "roster": [
       {
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:29:16.271Z"
+        "checked_at": "2026-12-01T03:57:30.253Z"
       }
     ],
     "records": {
@@ -32251,7 +32156,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:04:20.870Z"
+    "_cache_updated_at": "2026-12-02T03:53:46.843Z"
   },
   "alden-coria": {
     "id": 222,
@@ -32273,7 +32178,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:28:20.364Z"
+        "checked_at": "2026-12-01T03:56:34.470Z"
       }
     ],
     "records": {
@@ -32422,7 +32327,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:04:27.377Z"
+    "_cache_updated_at": "2026-12-02T03:53:53.342Z"
   },
   "michael-aljarouj": {
     "id": 21764,
@@ -32444,7 +32349,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:26:27.636Z"
+        "checked_at": "2026-12-01T03:54:39.980Z"
       }
     ],
     "records": {
@@ -32524,7 +32429,7 @@
       }
     ],
     "power_index": {
-      "rating": 1631,
+      "rating": 1634,
       "peak": 1699,
       "peak_at": "2024-11-23T00:00:00.000Z",
       "peak_date": "2024-11-23",
@@ -32560,7 +32465,7 @@
       "org_slug": "ufc",
       "date": "2026-09-05",
       "opponent_id": 37790,
-      "opponent_name": "Fabia Sintes",
+      "opponent_name": "Fabià Sintes",
       "opponent_slug": "fabia-sintes",
       "result": "loss",
       "method": "Decision - Unanimous",
@@ -32571,7 +32476,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:04:33.888Z"
+    "_cache_updated_at": "2026-12-02T03:53:59.839Z"
   },
   "diego-ferreira": {
     "id": 243,
@@ -32593,7 +32498,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:05:00.703Z"
+        "checked_at": "2026-12-02T03:35:39.172Z"
       }
     ],
     "records": {
@@ -32742,7 +32647,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:04:40.411Z"
+    "_cache_updated_at": "2026-12-02T03:54:06.352Z"
   },
   "marquel-mederos": {
     "id": 573,
@@ -32764,7 +32669,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:30:31.553Z"
+        "checked_at": "2026-12-01T03:58:49.013Z"
       }
     ],
     "records": {
@@ -32866,8 +32771,8 @@
       }
     ],
     "power_index": {
-      "rating": 1827,
-      "peak": 1827,
+      "rating": 1824,
+      "peak": 1824,
       "peak_at": "2026-08-22T21:00:00.000Z",
       "peak_date": "2026-08-22",
       "fights_rated": 14,
@@ -32913,7 +32818,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:04:46.892Z"
+    "_cache_updated_at": "2026-12-02T03:54:12.859Z"
   },
   "magomed-zaynukov": {
     "id": 102567,
@@ -32935,7 +32840,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:28:05.974Z"
+        "checked_at": "2026-12-01T03:56:18.796Z"
       }
     ],
     "records": {
@@ -33116,7 +33021,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:04:53.393Z"
+    "_cache_updated_at": "2026-12-02T03:54:19.478Z"
   },
   "piero-guaylupo": {
     "id": 87778,
@@ -33138,7 +33043,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:26:49.539Z"
+        "checked_at": "2026-12-01T03:55:02.671Z"
       }
     ],
     "records": {
@@ -33265,7 +33170,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:04:59.901Z"
+    "_cache_updated_at": "2026-12-02T03:54:25.861Z"
   },
   "john-garza": {
     "id": 102761,
@@ -33287,7 +33192,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:27:08.084Z"
+        "checked_at": "2026-12-01T03:55:21.974Z"
       }
     ],
     "records": {
@@ -33436,7 +33341,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:05:06.424Z"
+    "_cache_updated_at": "2026-12-02T03:54:32.359Z"
   },
   "toshiomi-kazama": {
     "id": 2786,
@@ -33458,7 +33363,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:39:27.625Z"
+        "checked_at": "2026-12-01T04:07:41.361Z"
       }
     ],
     "records": {
@@ -33472,8 +33377,8 @@
         "scope": "pro-mma"
       },
       "ufc": {
-        "value": "1-3-0",
-        "wins": 1,
+        "value": "2-3-0",
+        "wins": 2,
         "losses": 3,
         "draws": 0,
         "no_contests": 0,
@@ -33483,25 +33388,25 @@
     },
     "stats": {
       "values": {
-        "slpm": 1.32,
-        "str_acc": 0.46,
-        "sapm": 7.48,
-        "str_def": 0.36,
-        "td_avg": 1.89,
-        "td_acc": 0.17,
-        "td_def": null,
-        "sub_avg": 1.9
+        "slpm": 1.49,
+        "str_acc": 0.53,
+        "sapm": 4.56,
+        "str_def": 0.38,
+        "td_avg": 1.94,
+        "td_acc": 0.16,
+        "td_def": 0.67,
+        "sub_avg": 1
       },
-      "slpm": "1.32",
-      "str_acc": "46%",
-      "sapm": "7.48",
-      "str_def": "36%",
-      "td_avg": "1.89",
-      "td_acc": "17%",
-      "td_def": null,
-      "sub_avg": "1.9",
+      "slpm": "1.49",
+      "str_acc": "53%",
+      "sapm": "4.56",
+      "str_def": "38%",
+      "td_avg": "1.94",
+      "td_acc": "16%",
+      "td_def": "67%",
+      "sub_avg": "1.0",
       "basis": {
-        "bouts": 4,
+        "bouts": 5,
         "orgs": [
           "ufc"
         ],
@@ -33514,32 +33419,32 @@
         "scope": "pro-mma",
         "source": "public-records",
         "record": "11-5-0",
-        "slpm": "1.32",
-        "str_acc": "46%",
-        "sapm": "7.48",
-        "str_def": "36%",
-        "td_avg": "1.89",
-        "td_acc": "17%",
-        "td_def": null,
-        "sub_avg": "1.9"
+        "slpm": "1.49",
+        "str_acc": "53%",
+        "sapm": "4.56",
+        "str_def": "38%",
+        "td_avg": "1.94",
+        "td_acc": "16%",
+        "td_def": "67%",
+        "sub_avg": "1.0"
       },
       {
         "scope": "ufc-only",
         "source": "ufc-stats",
-        "record": "1-3-0",
-        "slpm": "1.32",
-        "str_acc": "46%",
-        "sapm": "7.48",
-        "str_def": "36%",
-        "td_avg": "1.89",
-        "td_acc": "17%",
-        "td_def": null,
-        "sub_avg": "1.9"
+        "record": "2-3-0",
+        "slpm": "1.49",
+        "str_acc": "53%",
+        "sapm": "4.56",
+        "str_def": "38%",
+        "td_avg": "1.94",
+        "td_acc": "16%",
+        "td_def": "67%",
+        "sub_avg": "1.0"
       }
     ],
     "power_index": {
-      "rating": 1631,
-      "peak": 1723,
+      "rating": 1636,
+      "peak": 1722,
       "peak_at": "2022-01-23T00:00:00.000Z",
       "peak_date": "2022-01-23",
       "fights_rated": 16,
@@ -33585,7 +33490,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:05:12.900Z"
+    "_cache_updated_at": "2026-12-02T03:54:39.013Z"
   },
   "steven-asplund": {
     "id": 337,
@@ -33607,7 +33512,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:27:49.568Z"
+        "checked_at": "2026-12-01T03:56:02.160Z"
       }
     ],
     "records": {
@@ -33756,7 +33661,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:05:19.406Z"
+    "_cache_updated_at": "2026-12-02T03:54:45.393Z"
   },
   "gokhan-saricam": {
     "id": 561,
@@ -33778,7 +33683,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:27:34.617Z"
+        "checked_at": "2026-12-01T03:55:46.085Z"
       }
     ],
     "records": {
@@ -33858,8 +33763,8 @@
       }
     ],
     "power_index": {
-      "rating": 1694,
-      "peak": 1694,
+      "rating": 1695,
+      "peak": 1695,
       "peak_at": "2026-04-18T21:00:00.000Z",
       "peak_date": "2026-04-18",
       "fights_rated": 14,
@@ -33905,7 +33810,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:05:25.903Z"
+    "_cache_updated_at": "2026-12-02T03:54:51.868Z"
   },
   "sam-hughes": {
     "id": 131,
@@ -33927,7 +33832,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:41:54.462Z"
+        "checked_at": "2026-12-01T04:10:06.927Z"
       }
     ],
     "records": {
@@ -34076,7 +33981,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:05:32.408Z"
+    "_cache_updated_at": "2026-12-02T03:54:58.379Z"
   },
   "karolina-kowalkiewicz": {
     "id": 164,
@@ -34098,7 +34003,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:07:23.907Z"
+        "checked_at": "2026-12-02T03:38:21.636Z"
       }
     ],
     "records": {
@@ -34200,12 +34105,12 @@
       }
     ],
     "power_index": {
-      "rating": 1615,
+      "rating": 1614,
       "peak": 1779,
-      "peak_at": "2016-07-31T02:00:00.000Z",
-      "peak_date": "2016-07-31",
+      "peak_at": "2016-07-30T23:00:00.000Z",
+      "peak_date": "2016-07-30",
       "fights_rated": 26,
-      "last_fought_at": "2025-10-11T23:00:00.000Z",
+      "last_fought_at": "2025-10-11T20:00:00.000Z",
       "last_fought_date": "2025-10-11"
     },
     "images": [
@@ -34257,7 +34162,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:05:38.914Z"
+    "_cache_updated_at": "2026-12-02T03:55:04.879Z"
   },
   "jonathan-micallef": {
     "id": 325,
@@ -34279,7 +34184,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:29:02.544Z"
+        "checked_at": "2026-12-01T03:57:18.670Z"
       }
     ],
     "records": {
@@ -34428,7 +34333,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:05:45.417Z"
+    "_cache_updated_at": "2026-12-02T03:55:11.383Z"
   },
   "sam-patterson": {
     "id": 250,
@@ -34450,7 +34355,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-21T03:36:55.600Z"
+        "checked_at": "2026-12-01T04:05:12.390Z"
       }
     ],
     "records": {
@@ -34599,7 +34504,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-21T15:05:51.917Z"
+    "_cache_updated_at": "2026-12-02T03:55:17.957Z"
   },
   "luke-riley": {
     "id": 377,
@@ -34621,7 +34526,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:56:48.094Z"
+        "checked_at": "2026-12-02T03:57:17.458Z"
       }
     ],
     "records": {
@@ -34655,18 +34560,18 @@
     },
     "stats": {
       "values": {
-        "slpm": 6.73,
+        "slpm": 6.75,
         "str_acc": 0.59,
-        "sapm": 3.72,
+        "sapm": 3.73,
         "str_def": 0.61,
         "td_avg": 0,
         "td_acc": 0,
         "td_def": 0.65,
         "sub_avg": 0
       },
-      "slpm": "6.73",
+      "slpm": "6.75",
       "str_acc": "59%",
-      "sapm": "3.72",
+      "sapm": "3.73",
       "str_def": "61%",
       "td_avg": "0.00",
       "td_acc": "0%",
@@ -34700,9 +34605,9 @@
         "scope": "pro-mma",
         "source": "public-records",
         "record": "14-0-0",
-        "slpm": "6.73",
+        "slpm": "6.75",
         "str_acc": "59%",
-        "sapm": "3.72",
+        "sapm": "3.73",
         "str_def": "61%",
         "td_avg": "0.00",
         "td_acc": "0%",
@@ -34724,11 +34629,11 @@
       }
     ],
     "power_index": {
-      "rating": 1861,
-      "peak": 1861,
+      "rating": 1888,
+      "peak": 1888,
       "peak_at": "2026-07-11T21:00:00.000Z",
       "peak_date": "2026-07-11",
-      "fights_rated": 13,
+      "fights_rated": 14,
       "last_fought_at": "2026-07-11T21:00:00.000Z",
       "last_fought_date": "2026-07-11"
     },
@@ -34771,7 +34676,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:33:26.523Z"
+    "_cache_updated_at": "2026-12-02T03:58:39.547Z"
   },
   "gabriel-santos": {
     "id": 2768,
@@ -34786,14 +34691,14 @@
     "reach_inches": 70,
     "stance": "Orthodox",
     "dob": "1996-11-28",
-    "team": "Evolucao Thai",
+    "team": "Chute Boxe Diego Lima",
     "birthplace": "Beberibe, Ceara, Brazil",
     "roster": [
       {
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T04:04:46.631Z"
+        "checked_at": "2026-12-01T04:04:45.170Z"
       }
     ],
     "records": {
@@ -34873,7 +34778,7 @@
       }
     ],
     "power_index": {
-      "rating": 1772,
+      "rating": 1773,
       "peak": 1774,
       "peak_at": "2023-01-28T00:00:00.000Z",
       "peak_date": "2023-01-28",
@@ -34920,7 +34825,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:33:33.022Z"
+    "_cache_updated_at": "2026-12-02T03:58:45.945Z"
   },
   "mateusz-rebecki": {
     "id": 16,
@@ -34942,7 +34847,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T04:07:52.043Z"
+        "checked_at": "2026-12-01T04:07:50.093Z"
       }
     ],
     "records": {
@@ -35091,7 +34996,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:33:39.515Z"
+    "_cache_updated_at": "2026-12-02T03:58:52.436Z"
   },
   "elves-brener": {
     "id": 2765,
@@ -35113,7 +35018,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T04:05:03.468Z"
+        "checked_at": "2026-12-01T04:05:01.929Z"
       }
     ],
     "records": {
@@ -35215,10 +35120,10 @@
       }
     ],
     "power_index": {
-      "rating": 1759,
+      "rating": 1760,
       "peak": 1795,
-      "peak_at": "2023-11-05T01:00:00.000Z",
-      "peak_date": "2023-11-05",
+      "peak_at": "2023-11-04T22:00:00.000Z",
+      "peak_date": "2023-11-04",
       "fights_rated": 23,
       "last_fought_at": "2026-09-26T21:00:00.000Z",
       "last_fought_date": "2026-09-26"
@@ -35262,7 +35167,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:33:46.030Z"
+    "_cache_updated_at": "2026-12-02T03:58:58.952Z"
   },
   "jacqueline-cavalcanti": {
     "id": 42,
@@ -35284,7 +35189,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:59:34.041Z"
+        "checked_at": "2026-12-01T03:59:29.094Z"
       }
     ],
     "records": {
@@ -35412,7 +35317,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:33:52.522Z"
+    "_cache_updated_at": "2026-12-02T03:59:05.465Z"
   },
   "michelle-montague": {
     "id": 218,
@@ -35434,7 +35339,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:56:41.055Z"
+        "checked_at": "2026-12-02T03:57:08.503Z"
       }
     ],
     "records": {
@@ -35537,11 +35442,11 @@
       }
     ],
     "power_index": {
-      "rating": 1733,
-      "peak": 1733,
+      "rating": 1766,
+      "peak": 1766,
       "peak_at": "2026-04-25T21:00:00.000Z",
       "peak_date": "2026-04-25",
-      "fights_rated": 10,
+      "fights_rated": 8,
       "last_fought_at": "2026-04-25T21:00:00.000Z",
       "last_fought_date": "2026-04-25"
     },
@@ -35584,7 +35489,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:33:59.032Z"
+    "_cache_updated_at": "2026-12-02T03:59:11.956Z"
   },
   "roque-conceicao": {
     "id": 31848,
@@ -35601,7 +35506,14 @@
     "dob": "1999-10-27",
     "team": "Revira Black Team",
     "birthplace": "Sao Felix, Bahia, Brazil",
-    "roster": [],
+    "roster": [
+      {
+        "org": "ufc",
+        "status": "active",
+        "since": null,
+        "checked_at": "2026-12-02T03:51:18.069Z"
+      }
+    ],
     "records": {
       "amateur_mma": {
         "value": "1-1",
@@ -35611,15 +35523,6 @@
         "no_contests": 0,
         "source": "public-records",
         "scope": "amateur-mma"
-      },
-      "pro_kickboxing": {
-        "value": "1-0",
-        "wins": 1,
-        "losses": 0,
-        "draws": 0,
-        "no_contests": 0,
-        "source": "public-records",
-        "scope": "pro-kickboxing"
       },
       "pro_mma": {
         "value": "12-3-0",
@@ -35665,19 +35568,6 @@
         "scope": "amateur-mma",
         "source": "public-records",
         "record": "1-1",
-        "slpm": null,
-        "str_acc": null,
-        "sapm": null,
-        "str_def": null,
-        "td_avg": null,
-        "td_acc": null,
-        "td_def": null,
-        "sub_avg": null
-      },
-      {
-        "scope": "pro-kickboxing",
-        "source": "public-records",
-        "record": "1-0",
         "slpm": null,
         "str_acc": null,
         "sapm": null,
@@ -35749,7 +35639,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:34:05.534Z"
+    "_cache_updated_at": "2026-12-02T03:59:18.463Z"
   },
   "nilson-rojas": {
     "id": 11849,
@@ -35771,7 +35661,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:54:42.668Z"
+        "checked_at": "2026-12-02T03:55:13.223Z"
       }
     ],
     "records": {
@@ -35873,11 +35763,11 @@
       }
     ],
     "power_index": {
-      "rating": 1676,
-      "peak": 1700,
+      "rating": 1664,
+      "peak": 1687,
       "peak_at": "2026-07-22T00:00:00.000Z",
       "peak_date": "2026-07-22",
-      "fights_rated": 11,
+      "fights_rated": 10,
       "last_fought_at": "2026-08-29T07:00:00.000Z",
       "last_fought_date": "2026-08-29"
     },
@@ -35920,7 +35810,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:34:12.030Z"
+    "_cache_updated_at": "2026-12-02T03:59:24.958Z"
   },
   "tanner-boser": {
     "id": 562,
@@ -35942,7 +35832,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:30:32.467Z"
+        "checked_at": "2026-12-02T03:30:45.902Z"
       }
     ],
     "records": {
@@ -36069,7 +35959,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:34:18.573Z"
+    "_cache_updated_at": "2026-12-02T03:59:31.474Z"
   },
   "jose-montanha": {
     "id": 2986,
@@ -36091,7 +35981,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:56:17.038Z"
+        "checked_at": "2026-12-02T03:56:44.604Z"
       }
     ],
     "records": {
@@ -36218,7 +36108,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:34:25.029Z"
+    "_cache_updated_at": "2026-12-02T03:59:37.985Z"
   },
   "marc-andre-barriault": {
     "id": 505,
@@ -36240,7 +36130,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:31:33.897Z"
+        "checked_at": "2026-12-02T03:31:47.617Z"
       }
     ],
     "records": {
@@ -36342,7 +36232,7 @@
       }
     ],
     "power_index": {
-      "rating": 1696,
+      "rating": 1695,
       "peak": 1729,
       "peak_at": "2018-09-21T00:00:00.000Z",
       "peak_date": "2018-09-21",
@@ -36399,7 +36289,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:34:31.532Z"
+    "_cache_updated_at": "2026-12-02T03:59:44.519Z"
   },
   "tresean-gore": {
     "id": 584,
@@ -36421,7 +36311,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T04:08:04.342Z"
+        "checked_at": "2026-12-01T04:08:02.358Z"
       }
     ],
     "records": {
@@ -36570,7 +36460,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:34:38.055Z"
+    "_cache_updated_at": "2026-12-02T03:59:50.972Z"
   },
   "gable-steveson": {
     "id": 2985,
@@ -36592,7 +36482,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:55:42.535Z"
+        "checked_at": "2026-12-02T03:56:10.797Z"
       }
     ],
     "records": {
@@ -36694,8 +36584,8 @@
       }
     ],
     "power_index": {
-      "rating": 1605,
-      "peak": 1686,
+      "rating": 1606,
+      "peak": 1687,
       "peak_at": "2026-07-11T21:00:00.000Z",
       "peak_date": "2026-07-11",
       "fights_rated": 5,
@@ -36769,7 +36659,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:34:44.539Z"
+    "_cache_updated_at": "2026-12-02T03:59:57.471Z"
   },
   "terrance-chatman": {
     "id": 55708,
@@ -36791,7 +36681,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:54:44.848Z"
+        "checked_at": "2026-12-02T03:55:15.327Z"
       }
     ],
     "records": {
@@ -36940,7 +36830,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:34:51.034Z"
+    "_cache_updated_at": "2026-12-02T04:00:04.015Z"
   },
   "julien-leblanc": {
     "id": 567,
@@ -36962,7 +36852,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:55:53.895Z"
+        "checked_at": "2026-12-02T03:56:23.272Z"
       }
     ],
     "records": {
@@ -37111,13 +37001,13 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:34:57.555Z"
+    "_cache_updated_at": "2026-12-02T04:00:10.473Z"
   },
   "vlasto-cepo": {
     "id": 2989,
     "slug": "vlasto-cepo",
     "name": "Vlasto Cepo",
-    "nickname": "EL CHAPO",
+    "nickname": "El Chapo",
     "nationality": "Slovakia",
     "country_code": "SK",
     "second_nationality": null,
@@ -37133,7 +37023,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-11-24T03:55:18.700Z"
+        "checked_at": "2026-12-02T03:55:49.037Z"
       }
     ],
     "records": {
@@ -37147,8 +37037,8 @@
         "scope": "amateur-mma"
       },
       "pro_boxing": {
-        "value": "1-0-1",
-        "wins": 1,
+        "value": "0-0-1",
+        "wins": 0,
         "losses": 0,
         "draws": 1,
         "no_contests": 0,
@@ -37220,7 +37110,7 @@
       {
         "scope": "pro-boxing",
         "source": "public-records",
-        "record": "1-0-1",
+        "record": "0-0-1",
         "slpm": null,
         "str_acc": null,
         "sapm": null,
@@ -37305,7 +37195,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-11-24T18:35:04.043Z"
+    "_cache_updated_at": "2026-12-02T04:00:16.997Z"
   },
   "pat-sabatini": {
     "id": 21,
@@ -40669,5 +40559,1006 @@
       "source": "native"
     },
     "_cache_updated_at": "2026-11-26T17:31:29.447Z"
+  },
+  "anvarbek-daniyalbekov": {
+    "id": 10601,
+    "slug": "anvarbek-daniyalbekov",
+    "name": "Anvarbek Daniyalbekov",
+    "nickname": "The Destroyer",
+    "nationality": "Russia",
+    "country_code": "RU",
+    "second_nationality": null,
+    "height_inches": 70,
+    "weight_lbs": 185,
+    "reach_inches": 73,
+    "stance": "Orthodox",
+    "dob": "1995-05-27",
+    "team": "Club Varian",
+    "birthplace": "Buynaksk, Dagestan, Russia",
+    "roster": [
+      {
+        "org": "ufc",
+        "status": "active",
+        "since": "2026-11-25T03:30:04.119Z",
+        "checked_at": "2026-12-01T15:30:09.071Z"
+      }
+    ],
+    "records": {
+      "pro_mma": {
+        "value": "14-1-0",
+        "wins": 14,
+        "losses": 1,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "pro-mma"
+      }
+    },
+    "stats": null,
+    "career_stats": [
+      {
+        "scope": "pro-mma",
+        "source": "public-records",
+        "record": "14-1-0",
+        "slpm": null,
+        "str_acc": null,
+        "sapm": null,
+        "str_def": null,
+        "td_avg": null,
+        "td_acc": null,
+        "td_def": null,
+        "sub_avg": null
+      }
+    ],
+    "power_index": {
+      "rating": 1778,
+      "peak": 1778,
+      "peak_at": "2026-08-27T00:00:00.000Z",
+      "peak_date": "2026-08-27",
+      "fights_rated": 15,
+      "last_fought_at": "2026-08-27T00:00:00.000Z",
+      "last_fought_date": "2026-08-27"
+    },
+    "images": [],
+    "next_fight": {
+      "fight_id": 94736,
+      "event_id": 3591,
+      "event_title": "UFC Fight Night: Adesanya vs Magomedov",
+      "event_slug": "ufc-fight-night-2026-12-05",
+      "org_slug": "ufc",
+      "date": "2026-12-05",
+      "opponent_id": 246,
+      "opponent_name": "Robert Bryczek",
+      "opponent_slug": "robert-bryczek",
+      "result": null,
+      "method": null,
+      "round": null,
+      "time": null,
+      "weight_class": "Middleweight",
+      "is_title": false,
+      "sport": "mma",
+      "source": "native"
+    },
+    "last_fight": {
+      "fight_id": 81256,
+      "event_id": 2352,
+      "event_title": "ACA YE 43 - ACA Young Eagles 43",
+      "event_slug": "aca-ye-43-2023-12-15",
+      "org_slug": "aca",
+      "date": "2023-12-15",
+      "opponent_id": 9677,
+      "opponent_name": "Shamil Tsakuev",
+      "opponent_slug": "shamil-tsakuev",
+      "result": "win",
+      "method": "TKO (Punches)",
+      "round": 2,
+      "time": "4:13",
+      "weight_class": "Light Heavyweight",
+      "is_title": false,
+      "sport": "mma",
+      "source": "native"
+    },
+    "_cache_updated_at": "2026-12-02T03:52:22.318Z"
+  },
+  "robert-bryczek": {
+    "id": 246,
+    "slug": "robert-bryczek",
+    "name": "Robert Bryczek",
+    "nickname": null,
+    "nationality": "Poland",
+    "country_code": "PL",
+    "second_nationality": null,
+    "height_inches": 72,
+    "weight_lbs": 185,
+    "reach_inches": 75,
+    "stance": "Orthodox",
+    "dob": "1990-07-04",
+    "team": "ASWW / Impact Bielsko Biala",
+    "birthplace": "Bielsko-Biała, Poland",
+    "roster": [
+      {
+        "org": "ufc",
+        "status": "active",
+        "since": null,
+        "checked_at": "2026-12-01T03:58:57.825Z"
+      }
+    ],
+    "records": {
+      "pro_mma": {
+        "value": "18-8-0",
+        "wins": 18,
+        "losses": 8,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "pro-mma"
+      },
+      "ufc": {
+        "value": "1-3-0",
+        "wins": 1,
+        "losses": 3,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "ufc-stats",
+        "scope": "ufc-only"
+      }
+    },
+    "stats": {
+      "values": {
+        "slpm": 2.8,
+        "str_acc": 0.4,
+        "sapm": 3.69,
+        "str_def": 0.54,
+        "td_avg": 0.16,
+        "td_acc": 0.5,
+        "td_def": 0.83,
+        "sub_avg": 0.2
+      },
+      "slpm": "2.80",
+      "str_acc": "40%",
+      "sapm": "3.69",
+      "str_def": "54%",
+      "td_avg": "0.16",
+      "td_acc": "50%",
+      "td_def": "83%",
+      "sub_avg": "0.2",
+      "basis": {
+        "bouts": 10,
+        "orgs": [
+          "oktagon",
+          "ufc"
+        ],
+        "source": "ufcalendar",
+        "scope": "pro-mma"
+      }
+    },
+    "career_stats": [
+      {
+        "scope": "pro-mma",
+        "source": "public-records",
+        "record": "18-8-0",
+        "slpm": "2.80",
+        "str_acc": "40%",
+        "sapm": "3.69",
+        "str_def": "54%",
+        "td_avg": "0.16",
+        "td_acc": "50%",
+        "td_def": "83%",
+        "sub_avg": "0.2"
+      },
+      {
+        "scope": "ufc-only",
+        "source": "ufc-stats",
+        "record": "1-3-0",
+        "slpm": "2.72",
+        "str_acc": "40%",
+        "sapm": "3.74",
+        "str_def": "54%",
+        "td_avg": "0.26",
+        "td_acc": "100%",
+        "td_def": "79%",
+        "sub_avg": "0.3"
+      }
+    ],
+    "power_index": {
+      "rating": 1639,
+      "peak": 1676,
+      "peak_at": "2023-07-28T18:30:00.000Z",
+      "peak_date": "2023-07-28",
+      "fights_rated": 26,
+      "last_fought_at": "2026-09-26T21:00:00.000Z",
+      "last_fought_date": "2026-09-26"
+    },
+    "images": [],
+    "next_fight": {
+      "fight_id": 94736,
+      "event_id": 3591,
+      "event_title": "UFC Fight Night: Adesanya vs Magomedov",
+      "event_slug": "ufc-fight-night-2026-12-05",
+      "org_slug": "ufc",
+      "date": "2026-12-05",
+      "opponent_id": 10601,
+      "opponent_name": "Anvarbek Daniyalbekov",
+      "opponent_slug": "anvarbek-daniyalbekov",
+      "result": null,
+      "method": null,
+      "round": null,
+      "time": null,
+      "weight_class": "Middleweight",
+      "is_title": false,
+      "sport": "mma",
+      "source": "native"
+    },
+    "last_fight": {
+      "fight_id": 85942,
+      "event_id": 2526,
+      "event_title": "UFC Fight Night: Rosas Jr. vs Barcelos",
+      "event_slug": "ufc-fight-night-289-2026-09-26",
+      "org_slug": "ufc",
+      "date": "2026-09-26",
+      "opponent_id": 404,
+      "opponent_name": "Rodolfo Vieira",
+      "opponent_slug": "rodolfo-vieira",
+      "result": "loss",
+      "method": "Decision - Unanimous",
+      "round": 3,
+      "time": "5:00",
+      "weight_class": "Middleweight",
+      "is_title": false,
+      "sport": "mma",
+      "source": "native"
+    },
+    "_cache_updated_at": "2026-12-02T03:52:28.815Z"
+  },
+  "chase-hooper": {
+    "id": 517,
+    "slug": "chase-hooper",
+    "name": "Chase Hooper",
+    "nickname": "The Dream",
+    "nationality": "United States",
+    "country_code": "US",
+    "second_nationality": null,
+    "height_inches": 73,
+    "weight_lbs": 155,
+    "reach_inches": 74,
+    "stance": "Southpaw",
+    "dob": "1999-09-13",
+    "team": "Combat Sport and Fitness",
+    "birthplace": "Enumclaw, United States",
+    "roster": [
+      {
+        "org": "ufc",
+        "status": "active",
+        "since": null,
+        "checked_at": "2026-12-02T03:42:47.019Z"
+      }
+    ],
+    "records": {
+      "amateur_mma": {
+        "value": "6-0",
+        "wins": 6,
+        "losses": 0,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "amateur-mma"
+      },
+      "pro_mma": {
+        "value": "17-5-1",
+        "wins": 17,
+        "losses": 5,
+        "draws": 1,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "pro-mma"
+      },
+      "pro_submission_grappling": {
+        "value": "1-2",
+        "wins": 1,
+        "losses": 2,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "pro-submission-grappling"
+      },
+      "ufc": {
+        "value": "9-5-0",
+        "wins": 9,
+        "losses": 5,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "ufc-stats",
+        "scope": "ufc-only"
+      }
+    },
+    "stats": {
+      "values": {
+        "slpm": 4.44,
+        "str_acc": 0.49,
+        "sapm": 2.97,
+        "str_def": 0.4,
+        "td_avg": 2.5,
+        "td_acc": 0.33,
+        "td_def": 0.55,
+        "sub_avg": 2.2
+      },
+      "slpm": "4.44",
+      "str_acc": "49%",
+      "sapm": "2.97",
+      "str_def": "40%",
+      "td_avg": "2.50",
+      "td_acc": "33%",
+      "td_def": "55%",
+      "sub_avg": "2.2",
+      "basis": {
+        "bouts": 15,
+        "orgs": [
+          "ufc"
+        ],
+        "source": "ufcalendar",
+        "scope": "pro-mma"
+      }
+    },
+    "career_stats": [
+      {
+        "scope": "amateur-mma",
+        "source": "public-records",
+        "record": "6-0",
+        "slpm": null,
+        "str_acc": null,
+        "sapm": null,
+        "str_def": null,
+        "td_avg": null,
+        "td_acc": null,
+        "td_def": null,
+        "sub_avg": null
+      },
+      {
+        "scope": "pro-mma",
+        "source": "public-records",
+        "record": "17-5-1",
+        "slpm": "4.44",
+        "str_acc": "49%",
+        "sapm": "2.97",
+        "str_def": "40%",
+        "td_avg": "2.50",
+        "td_acc": "33%",
+        "td_def": "55%",
+        "sub_avg": "2.2"
+      },
+      {
+        "scope": "pro-submission-grappling",
+        "source": "public-records",
+        "record": "1-2",
+        "slpm": null,
+        "str_acc": null,
+        "sapm": null,
+        "str_def": null,
+        "td_avg": null,
+        "td_acc": null,
+        "td_def": null,
+        "sub_avg": null
+      },
+      {
+        "scope": "ufc-only",
+        "source": "ufc-stats",
+        "record": "9-5-0",
+        "slpm": "4.32",
+        "str_acc": "48%",
+        "sapm": "3.05",
+        "str_def": "41%",
+        "td_avg": "2.82",
+        "td_acc": "34%",
+        "td_def": "50%",
+        "sub_avg": "2.1"
+      }
+    ],
+    "power_index": {
+      "rating": 1810,
+      "peak": 1845,
+      "peak_at": "2025-04-12T22:00:00.000Z",
+      "peak_date": "2025-04-12",
+      "fights_rated": 22,
+      "last_fought_at": "2026-07-18T21:00:00.000Z",
+      "last_fought_date": "2026-07-18"
+    },
+    "images": [],
+    "next_fight": {
+      "fight_id": 94734,
+      "event_id": 2562,
+      "event_title": "UFC 335: Oliveira vs Lopes",
+      "event_slug": "ufc-335-2026-12-13",
+      "org_slug": "ufc",
+      "date": "2026-12-12",
+      "opponent_id": 428,
+      "opponent_name": "Chris Padilla",
+      "opponent_slug": "chris-padilla",
+      "result": null,
+      "method": null,
+      "round": null,
+      "time": null,
+      "weight_class": "Lightweight",
+      "is_title": false,
+      "sport": "mma",
+      "source": "native"
+    },
+    "last_fight": {
+      "fight_id": 66460,
+      "event_id": 880,
+      "event_title": "UFC Fight Night: Du Plessis vs Usman",
+      "event_slug": "ufc-fight-night-2026-07-19",
+      "org_slug": "ufc",
+      "date": "2026-07-18",
+      "opponent_id": 2852,
+      "opponent_name": "Mitch Ramirez",
+      "opponent_slug": "mitch-ramirez",
+      "result": "win",
+      "method": "Submission",
+      "round": 1,
+      "time": "2:15",
+      "weight_class": "Lightweight",
+      "is_title": false,
+      "sport": "mma",
+      "source": "native"
+    },
+    "_cache_updated_at": "2026-12-02T03:52:35.320Z"
+  },
+  "chris-padilla": {
+    "id": 428,
+    "slug": "chris-padilla",
+    "name": "Chris Padilla",
+    "nickname": "Taco",
+    "nationality": "United States",
+    "country_code": "US",
+    "second_nationality": null,
+    "height_inches": 69,
+    "weight_lbs": 155,
+    "reach_inches": 74,
+    "stance": "Orthodox",
+    "dob": "1995-09-14",
+    "team": "Fight Science MMA",
+    "birthplace": "Lynnwood, California, United States",
+    "roster": [
+      {
+        "org": "ufc",
+        "status": "active",
+        "since": null,
+        "checked_at": "2026-12-01T03:57:36.050Z"
+      }
+    ],
+    "records": {
+      "amateur_mma": {
+        "value": "6-0",
+        "wins": 6,
+        "losses": 0,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "amateur-mma"
+      },
+      "pro_mma": {
+        "value": "18-6-1",
+        "wins": 18,
+        "losses": 6,
+        "draws": 1,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "pro-mma"
+      },
+      "ufc": {
+        "value": "5-0-1",
+        "wins": 5,
+        "losses": 0,
+        "draws": 1,
+        "no_contests": 0,
+        "source": "ufc-stats",
+        "scope": "ufc-only"
+      }
+    },
+    "stats": {
+      "values": {
+        "slpm": 6.29,
+        "str_acc": 0.54,
+        "sapm": 4.43,
+        "str_def": 0.51,
+        "td_avg": 1.44,
+        "td_acc": 0.29,
+        "td_def": 0.86,
+        "sub_avg": 0.4
+      },
+      "slpm": "6.29",
+      "str_acc": "54%",
+      "sapm": "4.43",
+      "str_def": "51%",
+      "td_avg": "1.44",
+      "td_acc": "29%",
+      "td_def": "86%",
+      "sub_avg": "0.4",
+      "basis": {
+        "bouts": 7,
+        "orgs": [
+          "brave-cf",
+          "ufc"
+        ],
+        "source": "ufcalendar",
+        "scope": "pro-mma"
+      }
+    },
+    "career_stats": [
+      {
+        "scope": "amateur-mma",
+        "source": "public-records",
+        "record": "6-0",
+        "slpm": null,
+        "str_acc": null,
+        "sapm": null,
+        "str_def": null,
+        "td_avg": null,
+        "td_acc": null,
+        "td_def": null,
+        "sub_avg": null
+      },
+      {
+        "scope": "pro-mma",
+        "source": "public-records",
+        "record": "18-6-1",
+        "slpm": "6.29",
+        "str_acc": "54%",
+        "sapm": "4.43",
+        "str_def": "51%",
+        "td_avg": "1.44",
+        "td_acc": "29%",
+        "td_def": "86%",
+        "sub_avg": "0.4"
+      },
+      {
+        "scope": "ufc-only",
+        "source": "ufc-stats",
+        "record": "5-0-1",
+        "slpm": "6.67",
+        "str_acc": "54%",
+        "sapm": "4.85",
+        "str_def": "51%",
+        "td_avg": "1.10",
+        "td_acc": "29%",
+        "td_def": "83%",
+        "sub_avg": "0.4"
+      }
+    ],
+    "power_index": {
+      "rating": 1721,
+      "peak": 1729,
+      "peak_at": "2015-12-11T00:00:00.000Z",
+      "peak_date": "2015-12-11",
+      "fights_rated": 25,
+      "last_fought_at": "2026-08-22T21:00:00.000Z",
+      "last_fought_date": "2026-08-22"
+    },
+    "images": [],
+    "next_fight": {
+      "fight_id": 94734,
+      "event_id": 2562,
+      "event_title": "UFC 335: Oliveira vs Lopes",
+      "event_slug": "ufc-335-2026-12-13",
+      "org_slug": "ufc",
+      "date": "2026-12-12",
+      "opponent_id": 517,
+      "opponent_name": "Chase Hooper",
+      "opponent_slug": "chase-hooper",
+      "result": null,
+      "method": null,
+      "round": null,
+      "time": null,
+      "weight_class": "Lightweight",
+      "is_title": false,
+      "sport": "mma",
+      "source": "native"
+    },
+    "last_fight": {
+      "fight_id": 83662,
+      "event_id": 2511,
+      "event_title": "UFC Fight Night: Hernandez vs Rodrigues",
+      "event_slug": "ufc-2026-08-22",
+      "org_slug": "ufc",
+      "date": "2026-08-22",
+      "opponent_id": 440,
+      "opponent_name": "Nasrat Haqparast",
+      "opponent_slug": "nasrat-haqparast",
+      "result": "win",
+      "method": "Submission",
+      "round": 3,
+      "time": "4:59",
+      "weight_class": "Lightweight",
+      "is_title": false,
+      "sport": "mma",
+      "source": "native"
+    },
+    "_cache_updated_at": "2026-12-02T03:52:41.826Z"
+  },
+  "chris-gutierrez": {
+    "id": 191,
+    "slug": "chris-gutierrez",
+    "name": "Chris Gutierrez",
+    "nickname": "El Guapo",
+    "nationality": "United States",
+    "country_code": "US",
+    "second_nationality": null,
+    "height_inches": 69,
+    "weight_lbs": 135,
+    "reach_inches": 67,
+    "stance": "Orthodox",
+    "dob": "1991-04-22",
+    "team": "FactoryX Muay Thai",
+    "birthplace": "Greenville, Texas",
+    "roster": [
+      {
+        "org": "ufc",
+        "status": "active",
+        "since": null,
+        "checked_at": "2026-12-02T03:31:51.802Z"
+      }
+    ],
+    "records": {
+      "amateur_mma": {
+        "value": "13-5-1",
+        "wins": 13,
+        "losses": 5,
+        "draws": 1,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "amateur-mma"
+      },
+      "pro_kickboxing": {
+        "value": "1-0",
+        "wins": 1,
+        "losses": 0,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "pro-kickboxing"
+      },
+      "pro_mma": {
+        "value": "22-7-2",
+        "wins": 22,
+        "losses": 7,
+        "draws": 2,
+        "no_contests": 0,
+        "source": "ufc-stats",
+        "scope": "pro-mma"
+      },
+      "pro_muay_thai": {
+        "value": "1-0",
+        "wins": 1,
+        "losses": 0,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "pro-muay-thai"
+      },
+      "ufc": {
+        "value": "10-4-1",
+        "wins": 10,
+        "losses": 4,
+        "draws": 1,
+        "no_contests": 0,
+        "source": "ufc-stats",
+        "scope": "ufc-only"
+      }
+    },
+    "stats": {
+      "values": {
+        "slpm": 4.4,
+        "str_acc": 0.58,
+        "sapm": 2.65,
+        "str_def": 0.63,
+        "td_avg": 0.3,
+        "td_acc": 0.31,
+        "td_def": 0.68,
+        "sub_avg": 0.1
+      },
+      "slpm": "4.40",
+      "str_acc": "58%",
+      "sapm": "2.65",
+      "str_def": "63%",
+      "td_avg": "0.30",
+      "td_acc": "31%",
+      "td_def": "68%",
+      "sub_avg": "0.1",
+      "basis": {
+        "bouts": 15,
+        "orgs": [
+          "ufc"
+        ],
+        "source": "ufcalendar",
+        "scope": "pro-mma"
+      }
+    },
+    "career_stats": [
+      {
+        "scope": "amateur-mma",
+        "source": "public-records",
+        "record": "13-5-1",
+        "slpm": null,
+        "str_acc": null,
+        "sapm": null,
+        "str_def": null,
+        "td_avg": null,
+        "td_acc": null,
+        "td_def": null,
+        "sub_avg": null
+      },
+      {
+        "scope": "pro-kickboxing",
+        "source": "public-records",
+        "record": "1-0",
+        "slpm": null,
+        "str_acc": null,
+        "sapm": null,
+        "str_def": null,
+        "td_avg": null,
+        "td_acc": null,
+        "td_def": null,
+        "sub_avg": null
+      },
+      {
+        "scope": "pro-mma",
+        "source": "ufc-stats",
+        "record": "22-7-2",
+        "slpm": "4.40",
+        "str_acc": "58%",
+        "sapm": "2.65",
+        "str_def": "63%",
+        "td_avg": "0.30",
+        "td_acc": "31%",
+        "td_def": "68%",
+        "sub_avg": "0.1"
+      },
+      {
+        "scope": "pro-muay-thai",
+        "source": "public-records",
+        "record": "1-0",
+        "slpm": null,
+        "str_acc": null,
+        "sapm": null,
+        "str_def": null,
+        "td_avg": null,
+        "td_acc": null,
+        "td_def": null,
+        "sub_avg": null
+      },
+      {
+        "scope": "ufc-only",
+        "source": "ufc-stats",
+        "record": "10-4-1",
+        "slpm": "4.40",
+        "str_acc": "58%",
+        "sapm": "2.65",
+        "str_def": "63%",
+        "td_avg": "0.30",
+        "td_acc": "31%",
+        "td_def": "68%",
+        "sub_avg": "0.1"
+      }
+    ],
+    "power_index": {
+      "rating": 1805,
+      "peak": 1821,
+      "peak_at": "2022-11-12T23:00:00.000Z",
+      "peak_date": "2022-11-12",
+      "fights_rated": 29,
+      "last_fought_at": "2025-10-04T22:00:00.000Z",
+      "last_fought_date": "2025-10-04"
+    },
+    "images": [],
+    "next_fight": {
+      "fight_id": 94735,
+      "event_id": 2562,
+      "event_title": "UFC 335: Oliveira vs Lopes",
+      "event_slug": "ufc-335-2026-12-13",
+      "org_slug": "ufc",
+      "date": "2026-12-12",
+      "opponent_id": 70,
+      "opponent_name": "Cody Haddon",
+      "opponent_slug": "cody-haddon",
+      "result": null,
+      "method": null,
+      "round": null,
+      "time": null,
+      "weight_class": "Bantamweight",
+      "is_title": false,
+      "sport": "mma",
+      "source": "native"
+    },
+    "last_fight": {
+      "fight_id": 60749,
+      "event_id": 18,
+      "event_title": "UFC 320: Ankalaev vs Pereira 2",
+      "event_slug": "ufc-320-2025-10-04",
+      "org_slug": "ufc",
+      "date": "2025-10-04",
+      "opponent_id": 185,
+      "opponent_name": "Farid Basharat",
+      "opponent_slug": "farid-basharat",
+      "result": "loss",
+      "method": "Decision - Unanimous",
+      "round": 3,
+      "time": "5:00",
+      "weight_class": "Bantamweight",
+      "is_title": false,
+      "sport": "mma",
+      "source": "native"
+    },
+    "_cache_updated_at": "2026-12-02T03:52:48.343Z"
+  },
+  "cody-haddon": {
+    "id": 70,
+    "slug": "cody-haddon",
+    "name": "Cody Haddon",
+    "nickname": null,
+    "nationality": "Australia",
+    "country_code": "AU",
+    "second_nationality": null,
+    "height_inches": 67,
+    "weight_lbs": 135,
+    "reach_inches": 69,
+    "stance": "Orthodox",
+    "dob": "1998-09-08",
+    "team": "Luistro Combat Academy",
+    "birthplace": "Joondalup, Australia",
+    "roster": [
+      {
+        "org": "ufc",
+        "status": "active",
+        "since": null,
+        "checked_at": "2026-12-01T03:56:58.265Z"
+      }
+    ],
+    "records": {
+      "amateur_mma": {
+        "value": "5-0",
+        "wins": 5,
+        "losses": 0,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "amateur-mma"
+      },
+      "pro_mma": {
+        "value": "9-1-0",
+        "wins": 9,
+        "losses": 1,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "pro-mma"
+      },
+      "ufc": {
+        "value": "2-0-0",
+        "wins": 2,
+        "losses": 0,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "ufc-stats",
+        "scope": "ufc-only"
+      }
+    },
+    "stats": {
+      "values": {
+        "slpm": 8.84,
+        "str_acc": 0.57,
+        "sapm": 2.72,
+        "str_def": 0.63,
+        "td_avg": 2.96,
+        "td_acc": 0.36,
+        "td_def": 0.83,
+        "sub_avg": 0.6
+      },
+      "slpm": "8.84",
+      "str_acc": "57%",
+      "sapm": "2.72",
+      "str_def": "63%",
+      "td_avg": "2.96",
+      "td_acc": "36%",
+      "td_def": "83%",
+      "sub_avg": "0.6",
+      "basis": {
+        "bouts": 3,
+        "orgs": [
+          "ufc"
+        ],
+        "source": "ufcalendar",
+        "scope": "pro-mma"
+      }
+    },
+    "career_stats": [
+      {
+        "scope": "amateur-mma",
+        "source": "public-records",
+        "record": "5-0",
+        "slpm": null,
+        "str_acc": null,
+        "sapm": null,
+        "str_def": null,
+        "td_avg": null,
+        "td_acc": null,
+        "td_def": null,
+        "sub_avg": null
+      },
+      {
+        "scope": "pro-mma",
+        "source": "public-records",
+        "record": "9-1-0",
+        "slpm": "8.84",
+        "str_acc": "57%",
+        "sapm": "2.72",
+        "str_def": "63%",
+        "td_avg": "2.96",
+        "td_acc": "36%",
+        "td_def": "83%",
+        "sub_avg": "0.6"
+      },
+      {
+        "scope": "ufc-only",
+        "source": "ufc-stats",
+        "record": "2-0-0",
+        "slpm": "8.88",
+        "str_acc": "56%",
+        "sapm": "2.70",
+        "str_def": "60%",
+        "td_avg": "2.70",
+        "td_acc": "40%",
+        "td_def": "83%",
+        "sub_avg": "0.0"
+      }
+    ],
+    "power_index": {
+      "rating": 1719,
+      "peak": 1731,
+      "peak_at": "2024-10-12T20:00:00.000Z",
+      "peak_date": "2024-10-12",
+      "fights_rated": 10,
+      "last_fought_at": "2026-05-30T08:00:00.000Z",
+      "last_fought_date": "2026-05-30"
+    },
+    "images": [],
+    "next_fight": {
+      "fight_id": 94735,
+      "event_id": 2562,
+      "event_title": "UFC 335: Oliveira vs Lopes",
+      "event_slug": "ufc-335-2026-12-13",
+      "org_slug": "ufc",
+      "date": "2026-12-12",
+      "opponent_id": 191,
+      "opponent_name": "Chris Gutierrez",
+      "opponent_slug": "chris-gutierrez",
+      "result": null,
+      "method": null,
+      "round": null,
+      "time": null,
+      "weight_class": "Bantamweight",
+      "is_title": false,
+      "sport": "mma",
+      "source": "native"
+    },
+    "last_fight": {
+      "fight_id": 66110,
+      "event_id": 10,
+      "event_title": "UFC Fight Night: Song vs Figueiredo",
+      "event_slug": "ufc-fight-night-2026-05-30",
+      "org_slug": "ufc",
+      "date": "2026-05-30",
+      "opponent_id": 147,
+      "opponent_name": "Aoriqileng",
+      "opponent_slug": "aoriqileng",
+      "result": "win",
+      "method": "KO/TKO",
+      "round": 2,
+      "time": "2:11",
+      "weight_class": "Bantamweight",
+      "is_title": false,
+      "sport": "mma",
+      "source": "native"
+    },
+    "_cache_updated_at": "2026-12-02T03:52:54.826Z"
   }
 }

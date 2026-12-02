@@ -820,8 +820,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-167",
-            "fighter_2": "137",
+            "fighter_1": "-168",
+            "fighter_2": "139",
             "status": "consensus_odds"
           }
         },
@@ -881,8 +881,46 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-181",
-            "fighter_2": "147",
+            "fighter_1": "-174",
+            "fighter_2": "143",
+            "status": "consensus_odds"
+          }
+        },
+        {
+          "id": "94124",
+          "card_position": "main_card",
+          "weight_class": "Featherweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "Luke Riley",
+            "nickname": "",
+            "record": "14-0-0",
+            "country": "England",
+            "flag": "",
+            "rankings": [],
+            "image": "",
+            "dob": "1999-06-30",
+            "image_credit": null,
+            "height": "5' 9\"",
+            "weight": "145 lbs"
+          },
+          "fighter_2": {
+            "name": "Gabriel Santos",
+            "nickname": "Mosquitinho",
+            "record": "12-2-0",
+            "country": "Brazil",
+            "flag": "🇧🇷",
+            "rankings": [],
+            "image": "",
+            "dob": "1996-11-28",
+            "image_credit": null,
+            "height": "5' 9\"",
+            "weight": "145 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "-131",
+            "fighter_2": "108",
             "status": "consensus_odds"
           }
         },
@@ -919,55 +957,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "149",
-            "fighter_2": "-184",
-            "status": "consensus_odds"
-          }
-        },
-        {
-          "id": "93763",
-          "card_position": "main_card",
-          "weight_class": "Heavyweight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "Serghei Spivac",
-            "nickname": "Polar Bear",
-            "record": "18-7-0",
-            "country": "Moldova",
-            "flag": "🇲🇩",
-            "rankings": [
-              {
-                "division": "heavyweight",
-                "rank": 10,
-                "is_champion": false,
-                "movement": 0,
-                "nationality": "Moldova",
-                "country_code": "MD"
-              }
-            ],
-            "image": "",
-            "dob": "1995-01-24",
-            "image_credit": null,
-            "height": "6' 3\"",
-            "weight": "257 lbs"
-          },
-          "fighter_2": {
-            "name": "Mario Pinto",
-            "nickname": "",
-            "record": "13-0-0",
-            "country": "Portugal",
-            "flag": "🇵🇹",
-            "rankings": [],
-            "image": "",
-            "dob": "1998-03-14",
-            "image_credit": null,
-            "height": "6' 5\"",
-            "weight": "265 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "266",
-            "fighter_2": "-350",
+            "fighter_1": "135",
+            "fighter_2": "-164",
             "status": "consensus_odds"
           }
         },
@@ -1004,8 +995,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "234",
-            "fighter_2": "-302",
+            "fighter_1": "260",
+            "fighter_2": "-330",
             "status": "consensus_odds"
           }
         },
@@ -1042,84 +1033,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-182",
-            "fighter_2": "148",
-            "status": "consensus_odds"
-          }
-        },
-        {
-          "id": "94124",
-          "card_position": "prelim",
-          "weight_class": "Featherweight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "Luke Riley",
-            "nickname": "",
-            "record": "14-0-0",
-            "country": "England",
-            "flag": "",
-            "rankings": [],
-            "image": "",
-            "dob": "1999-06-30",
-            "image_credit": null,
-            "height": "5' 9\"",
-            "weight": "145 lbs"
-          },
-          "fighter_2": {
-            "name": "Gabriel Santos",
-            "nickname": "Mosquitinho",
-            "record": "12-2-0",
-            "country": "Brazil",
-            "flag": "🇧🇷",
-            "rankings": [],
-            "image": "",
-            "dob": "1996-11-28",
-            "image_credit": null,
-            "height": "5' 9\"",
-            "weight": "145 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "-146",
-            "fighter_2": "119",
-            "status": "consensus_odds"
-          }
-        },
-        {
-          "id": "93767",
-          "card_position": "prelim",
-          "weight_class": "Flyweight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "Bruno Silva",
-            "nickname": "Bulldog",
-            "record": "15-9-2",
-            "country": "Brazil",
-            "flag": "🇧🇷",
-            "rankings": [],
-            "image": "",
-            "dob": "1990-03-16",
-            "image_credit": null,
-            "height": "5' 4\"",
-            "weight": "125 lbs"
-          },
-          "fighter_2": {
-            "name": "Jafel Filho",
-            "nickname": "Pastor",
-            "record": "17-5-0",
-            "country": "Brazil",
-            "flag": "🇧🇷",
-            "rankings": [],
-            "image": "",
-            "dob": "1993-05-05",
-            "image_credit": null,
-            "height": "5' 7\"",
-            "weight": "125 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "115",
-            "fighter_2": "-141",
+            "fighter_1": "-180",
+            "fighter_2": "149",
             "status": "consensus_odds"
           }
         },
@@ -1156,83 +1071,83 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-126",
-            "fighter_2": "103",
+            "fighter_1": "-142",
+            "fighter_2": "118",
             "status": "consensus_odds"
           }
         },
         {
-          "id": "93769",
-          "card_position": "prelim",
-          "weight_class": "Middleweight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "Marco Tulio",
-            "nickname": "Matuto",
-            "record": "14-3-0",
-            "country": "Brazil",
-            "flag": "🇧🇷",
-            "rankings": [],
-            "image": "",
-            "dob": "1994-06-13",
-            "image_credit": null,
-            "height": "6' 0\"",
-            "weight": "185 lbs"
-          },
-          "fighter_2": {
-            "name": "JunYong Park",
-            "nickname": "The Iron Turtle",
-            "record": "19-7-0",
-            "country": "South Korea",
-            "flag": "🇰🇷",
-            "rankings": [],
-            "image": "",
-            "dob": "1991-02-27",
-            "image_credit": null,
-            "height": "5' 10\"",
-            "weight": "185 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "-178",
-            "fighter_2": "145",
-            "status": "consensus_odds"
-          }
-        },
-        {
-          "id": "93770",
+          "id": "93772",
           "card_position": "prelim",
           "weight_class": "Bantamweight",
           "title_fight": false,
           "fighter_1": {
-            "name": "Pavel Andrusca",
-            "nickname": "",
-            "record": "9-0-0",
-            "country": "Moldova",
-            "flag": "🇲🇩",
+            "name": "Abdul Hussein",
+            "nickname": "King",
+            "record": "16-2-0",
+            "country": "Finland",
+            "flag": "🇫🇮",
             "rankings": [],
             "image": "",
-            "dob": "2002-05-08",
+            "dob": "1997-08-02",
             "image_credit": null,
             "height": "5' 7\"",
             "weight": "135 lbs"
           },
           "fighter_2": {
-            "name": "Mehemmedeli Osmanli",
-            "nickname": "The Ineffable",
-            "record": "13-2-0",
-            "country": "Azerbaijan",
-            "flag": "🇦🇿",
+            "name": "Hecher Sosa",
+            "nickname": "Guanche Warrior",
+            "record": "15-1-0",
+            "country": "Spain",
+            "flag": "🇪🇸",
             "rankings": [],
             "image": "",
-            "dob": "2004-08-05",
+            "dob": "1995-08-25",
             "image_credit": null,
-            "height": "",
+            "height": "5' 9\"",
             "weight": "135 lbs"
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-133",
+            "fighter_1": "-182",
+            "fighter_2": "150",
+            "status": "consensus_odds"
+          }
+        },
+        {
+          "id": "94125",
+          "card_position": "prelim",
+          "weight_class": "Lightweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "Mateusz Rębecki",
+            "nickname": "",
+            "record": "21-5-0",
+            "country": "Poland",
+            "flag": "🇵🇱",
+            "rankings": [],
+            "image": "",
+            "dob": "1992-10-03",
+            "image_credit": null,
+            "height": "5' 7\"",
+            "weight": "155 lbs"
+          },
+          "fighter_2": {
+            "name": "Elves Brener",
+            "nickname": "",
+            "record": "17-6-0",
+            "country": "Brazil",
+            "flag": "🇧🇷",
+            "rankings": [],
+            "image": "",
+            "dob": "1997-09-27",
+            "image_credit": null,
+            "height": "5' 10\"",
+            "weight": "155 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "-131",
             "fighter_2": "109",
             "status": "consensus_odds"
           }
@@ -1270,84 +1185,160 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "118",
-            "fighter_2": "-145",
+            "fighter_1": "109",
+            "fighter_2": "-132",
             "status": "consensus_odds"
           }
         },
         {
-          "id": "93772",
+          "id": "93767",
           "card_position": "prelim",
-          "weight_class": "Bantamweight",
+          "weight_class": "Flyweight",
           "title_fight": false,
           "fighter_1": {
-            "name": "Abdul Hussein",
-            "nickname": "King",
-            "record": "16-2-0",
-            "country": "Finland",
-            "flag": "🇫🇮",
-            "rankings": [],
-            "image": "",
-            "dob": "1997-08-02",
-            "image_credit": null,
-            "height": "5' 7\"",
-            "weight": "135 lbs"
-          },
-          "fighter_2": {
-            "name": "Hecher Sosa",
-            "nickname": "Guanche Warrior",
-            "record": "15-1-0",
-            "country": "Spain",
-            "flag": "🇪🇸",
-            "rankings": [],
-            "image": "",
-            "dob": "1995-08-25",
-            "image_credit": null,
-            "height": "5' 9\"",
-            "weight": "135 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "-172",
-            "fighter_2": "140",
-            "status": "consensus_odds"
-          }
-        },
-        {
-          "id": "94125",
-          "card_position": "prelim",
-          "weight_class": "Lightweight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "Mateusz Rębecki",
-            "nickname": "",
-            "record": "21-5-0",
-            "country": "Poland",
-            "flag": "🇵🇱",
-            "rankings": [],
-            "image": "",
-            "dob": "1992-10-03",
-            "image_credit": null,
-            "height": "5' 7\"",
-            "weight": "155 lbs"
-          },
-          "fighter_2": {
-            "name": "Elves Brener",
-            "nickname": "",
-            "record": "17-6-0",
+            "name": "Bruno Silva",
+            "nickname": "Bulldog",
+            "record": "15-9-2",
             "country": "Brazil",
             "flag": "🇧🇷",
             "rankings": [],
             "image": "",
-            "dob": "1997-09-27",
+            "dob": "1990-03-16",
             "image_credit": null,
-            "height": "5' 10\"",
-            "weight": "155 lbs"
+            "height": "5' 4\"",
+            "weight": "125 lbs"
+          },
+          "fighter_2": {
+            "name": "Jafel Filho",
+            "nickname": "Pastor",
+            "record": "17-5-0",
+            "country": "Brazil",
+            "flag": "🇧🇷",
+            "rankings": [],
+            "image": "",
+            "dob": "1993-05-05",
+            "image_credit": null,
+            "height": "5' 7\"",
+            "weight": "125 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "110",
+            "fighter_2": "-134",
+            "status": "consensus_odds"
+          }
+        },
+        {
+          "id": "93770",
+          "card_position": "prelim",
+          "weight_class": "Bantamweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "Pavel Andrusca",
+            "nickname": "",
+            "record": "9-0-0",
+            "country": "Moldova",
+            "flag": "🇲🇩",
+            "rankings": [],
+            "image": "",
+            "dob": "2002-05-08",
+            "image_credit": null,
+            "height": "5' 7\"",
+            "weight": "135 lbs"
+          },
+          "fighter_2": {
+            "name": "Mehemmedeli Osmanli",
+            "nickname": "The Ineffable",
+            "record": "13-2-0",
+            "country": "Azerbaijan",
+            "flag": "🇦🇿",
+            "rankings": [],
+            "image": "",
+            "dob": "2004-08-05",
+            "image_credit": null,
+            "height": "",
+            "weight": "135 lbs"
           },
           "odds": {
             "format": "American",
             "fighter_1": "-137",
-            "fighter_2": "112",
+            "fighter_2": "113",
+            "status": "consensus_odds"
+          }
+        },
+        {
+          "id": "93769",
+          "card_position": "prelim",
+          "weight_class": "Middleweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "Marco Tulio",
+            "nickname": "Matuto",
+            "record": "14-3-0",
+            "country": "Brazil",
+            "flag": "🇧🇷",
+            "rankings": [],
+            "image": "",
+            "dob": "1994-06-13",
+            "image_credit": null,
+            "height": "6' 0\"",
+            "weight": "185 lbs"
+          },
+          "fighter_2": {
+            "name": "JunYong Park",
+            "nickname": "The Iron Turtle",
+            "record": "19-7-0",
+            "country": "South Korea",
+            "flag": "🇰🇷",
+            "rankings": [],
+            "image": "",
+            "dob": "1991-02-27",
+            "image_credit": null,
+            "height": "5' 10\"",
+            "weight": "185 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "-178",
+            "fighter_2": "147",
+            "status": "consensus_odds"
+          }
+        },
+        {
+          "id": "94736",
+          "card_position": "prelim",
+          "weight_class": "Middleweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "Anvarbek Daniyalbekov",
+            "nickname": "The Destroyer",
+            "record": "14-1-0",
+            "country": "Russia",
+            "flag": "🇷🇺",
+            "rankings": [],
+            "image": "",
+            "dob": "1995-05-27",
+            "image_credit": null,
+            "height": "5' 10\"",
+            "weight": "185 lbs"
+          },
+          "fighter_2": {
+            "name": "Robert Bryczek",
+            "nickname": "",
+            "record": "18-8-0",
+            "country": "Poland",
+            "flag": "🇵🇱",
+            "rankings": [],
+            "image": "",
+            "dob": "1990-07-04",
+            "image_credit": null,
+            "height": "6' 0\"",
+            "weight": "185 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "-234",
+            "fighter_2": "190",
             "status": "consensus_odds"
           }
         }
@@ -1432,8 +1423,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-152",
-            "fighter_2": "123",
+            "fighter_1": "-146",
+            "fighter_2": "119",
             "status": "consensus_odds"
           }
         },
@@ -1507,7 +1498,7 @@
           "odds": {
             "format": "American",
             "fighter_1": "163",
-            "fighter_2": "-200",
+            "fighter_2": "-201",
             "status": "consensus_odds"
           }
         },
@@ -1567,15 +1558,15 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "",
-            "fighter_2": "",
-            "status": "not_available"
+            "fighter_1": "-200",
+            "fighter_2": "169",
+            "status": "consensus_odds"
           }
         },
         {
           "id": "93849",
           "card_position": "main_card",
-          "weight_class": "Middleweight",
+          "weight_class": "Light Heavyweight",
           "title_fight": false,
           "fighter_1": {
             "name": "Damian Pinas",
@@ -1643,9 +1634,9 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "",
-            "fighter_2": "",
-            "status": "not_available"
+            "fighter_1": "228",
+            "fighter_2": "-275",
+            "status": "consensus_odds"
           }
         },
         {
@@ -1772,6 +1763,82 @@
             "image_credit": null,
             "height": "5' 6\"",
             "weight": "125 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "",
+            "fighter_2": "",
+            "status": "not_available"
+          }
+        },
+        {
+          "id": "94734",
+          "card_position": "prelim",
+          "weight_class": "Lightweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "Chase Hooper",
+            "nickname": "The Dream",
+            "record": "17-5-1",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [],
+            "image": "",
+            "dob": "1999-09-13",
+            "image_credit": null,
+            "height": "6' 1\"",
+            "weight": "155 lbs"
+          },
+          "fighter_2": {
+            "name": "Chris Padilla",
+            "nickname": "Taco",
+            "record": "18-6-1",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [],
+            "image": "",
+            "dob": "1995-09-14",
+            "image_credit": null,
+            "height": "5' 9\"",
+            "weight": "155 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "",
+            "fighter_2": "",
+            "status": "not_available"
+          }
+        },
+        {
+          "id": "94735",
+          "card_position": "prelim",
+          "weight_class": "Bantamweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "Chris Gutierrez",
+            "nickname": "El Guapo",
+            "record": "22-7-2",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [],
+            "image": "",
+            "dob": "1991-04-22",
+            "image_credit": null,
+            "height": "5' 9\"",
+            "weight": "135 lbs"
+          },
+          "fighter_2": {
+            "name": "Cody Haddon",
+            "nickname": "",
+            "record": "9-1-0",
+            "country": "Australia",
+            "flag": "🇦🇺",
+            "rankings": [],
+            "image": "",
+            "dob": "1998-09-08",
+            "image_credit": null,
+            "height": "5' 7\"",
+            "weight": "135 lbs"
           },
           "odds": {
             "format": "American",
@@ -2432,8 +2499,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-155",
-            "fighter_2": "132",
+            "fighter_1": "-153",
+            "fighter_2": "127",
             "status": "consensus_odds"
           }
         },
@@ -2920,8 +2987,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-131",
-            "fighter_2": "106",
+            "fighter_1": "-124",
+            "fighter_2": "100",
             "status": "consensus_odds"
           }
         },
@@ -2986,8 +3053,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-177",
-            "fighter_2": "143",
+            "fighter_1": "-174",
+            "fighter_2": "141",
             "status": "consensus_odds"
           }
         },
@@ -3353,8 +3420,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-336",
-            "fighter_2": "262",
+            "fighter_1": "-338",
+            "fighter_2": "261",
             "status": "consensus_odds"
           }
         },
@@ -3414,7 +3481,7 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "118",
+            "fighter_1": "117",
             "fighter_2": "-143",
             "status": "consensus_odds"
           }
@@ -3547,7 +3614,7 @@
       "promotion": "UFC",
       "name": "UFC Fight Night: Pyfer vs Nickal",
       "date": "2027-02-13",
-      "start_time": "2027-02-13T20:00:00.000Z",
+      "start_time": "2027-02-13T22:00:00.000Z",
       "location": "Cleveland, OH, United States",
       "venue": "Rocket Arena",
       "sport": "MMA",
@@ -3621,8 +3688,8 @@
         }
       ],
       "schedule": {
-        "main_card_start_time": "2027-02-13T22:00:00.000Z",
-        "prelims_start_time": "2027-02-13T20:00:00.000Z",
+        "main_card_start_time": "2027-02-14T01:00:00.000Z",
+        "prelims_start_time": "2027-02-13T22:00:00.000Z",
         "early_prelims_start_time": null,
         "timezone": "America/New_York",
         "time_note": "Times are supplied by UFCalendar; check local broadcaster listings."
