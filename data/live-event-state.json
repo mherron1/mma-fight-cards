@@ -634,5 +634,233 @@
         }
       }
     }
+  },
+  "ufc-fight-night-2026-12-05": {
+    "fighters": {
+      "israel-adesanya": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 24,
+          "losses": 6,
+          "draws": 0
+        }
+      },
+      "roman-kopylov": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 16,
+          "losses": 5,
+          "draws": 0
+        }
+      },
+      "ian-machado-garry": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 17,
+          "losses": 2,
+          "draws": 0
+        }
+      },
+      "yaroslav-amosov": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 30,
+          "losses": 1,
+          "draws": 0
+        }
+      },
+      "luke-riley": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 14,
+          "losses": 0,
+          "draws": 0
+        }
+      },
+      "gabriel-santos": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 12,
+          "losses": 2,
+          "draws": 0
+        }
+      },
+      "levan-chokheli": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 15,
+          "losses": 3,
+          "draws": 0
+        }
+      },
+      "islam-dulatov": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 12,
+          "losses": 1,
+          "draws": 0
+        }
+      },
+      "mairon-santos": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 18,
+          "losses": 1,
+          "draws": 0
+        }
+      },
+      "akbar-abdullaev": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 14,
+          "losses": 0,
+          "draws": 0
+        }
+      },
+      "magomed-tuchalov": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 7,
+          "losses": 0,
+          "draws": 0
+        }
+      },
+      "ion-cutelaba": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 20,
+          "losses": 12,
+          "draws": 1
+        }
+      },
+      "uran-satybaldiev": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 10,
+          "losses": 1,
+          "draws": 0
+        }
+      },
+      "ivan-gnizditskiy": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 7,
+          "losses": 0,
+          "draws": 0
+        }
+      },
+      "abdul-hussein": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 16,
+          "losses": 2,
+          "draws": 0
+        }
+      },
+      "hecher-sosa": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 15,
+          "losses": 1,
+          "draws": 0
+        }
+      },
+      "mateusz-rebecki": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 21,
+          "losses": 5,
+          "draws": 0
+        }
+      },
+      "elves-brener": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 17,
+          "losses": 6,
+          "draws": 0
+        }
+      },
+      "modestino-rodrigues": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 8,
+          "losses": 1,
+          "draws": 0
+        }
+      },
+      "matthieu-duclos": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 11,
+          "losses": 3,
+          "draws": 0
+        }
+      },
+      "bruno-silva": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 15,
+          "losses": 9,
+          "draws": 2
+        }
+      },
+      "jafel-filho": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 17,
+          "losses": 5,
+          "draws": 0
+        }
+      },
+      "pavel-andrusca": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 9,
+          "losses": 0,
+          "draws": 0
+        }
+      },
+      "mehemmedeli-osmanli": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 13,
+          "losses": 2,
+          "draws": 0
+        }
+      },
+      "marco-tulio": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 14,
+          "losses": 3,
+          "draws": 0
+        }
+      },
+      "junyong-park": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 19,
+          "losses": 7,
+          "draws": 0
+        }
+      },
+      "anvarbek-daniyalbekov": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 14,
+          "losses": 1,
+          "draws": 0
+        }
+      },
+      "robert-bryczek": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 18,
+          "losses": 8,
+          "draws": 0
+        }
+      }
+    }
   }
 }

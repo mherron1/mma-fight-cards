@@ -999,7 +999,7 @@
           "fighter_1": {
             "name": "Magomed Tuchalov",
             "nickname": "Tiger",
-            "record": "7-0-0",
+            "record": "8-0-0",
             "country": "United Arab Emirates",
             "flag": "🇦🇪",
             "rankings": [],
@@ -1012,7 +1012,7 @@
           "fighter_2": {
             "name": "Ion Cuțelaba",
             "nickname": "The Hulk",
-            "record": "20-12-1",
+            "record": "20-13-1",
             "country": "Moldova",
             "flag": "🇲🇩",
             "rankings": [],
@@ -1027,6 +1027,17 @@
             "fighter_1": "-183",
             "fighter_2": "154",
             "status": "consensus_odds"
+          },
+          "result": {
+            "winner": "Magomed Tuchalov",
+            "winner_fighter_id": 11127,
+            "method": "Decision - Split",
+            "method_normalized": "decision_split",
+            "finish_detail": "Split",
+            "round": 3,
+            "time": "5:00",
+            "time_seconds": 300,
+            "details": ""
           }
         },
         {
@@ -1037,7 +1048,7 @@
           "fighter_1": {
             "name": "Uran Satybaldiev",
             "nickname": "Gorilla",
-            "record": "10-1-0",
+            "record": "11-1-0",
             "country": "Kyrgyzstan",
             "flag": "🇰🇬",
             "rankings": [],
@@ -1050,7 +1061,7 @@
           "fighter_2": {
             "name": "Ivan Gnizditskiy",
             "nickname": "Samurai",
-            "record": "7-0-0",
+            "record": "7-1-0",
             "country": "Russia",
             "flag": "🇷🇺",
             "rankings": [],
@@ -1065,6 +1076,17 @@
             "fighter_1": "-149",
             "fighter_2": "125",
             "status": "consensus_odds"
+          },
+          "result": {
+            "winner": "Uran Satybaldiev",
+            "winner_fighter_id": 143,
+            "method": "KO/TKO",
+            "method_normalized": "ko_tko",
+            "finish_detail": "Punches",
+            "round": 2,
+            "time": "4:03",
+            "time_seconds": 243,
+            "details": "Punches to Head On Ground"
           }
         },
         {
@@ -1075,7 +1097,7 @@
           "fighter_1": {
             "name": "Abdul Hussein",
             "nickname": "King",
-            "record": "16-2-0",
+            "record": "17-2-0",
             "country": "Finland",
             "flag": "🇫🇮",
             "rankings": [],
@@ -1088,7 +1110,7 @@
           "fighter_2": {
             "name": "Hecher Sosa",
             "nickname": "Guanche Warrior",
-            "record": "15-1-0",
+            "record": "15-2-0",
             "country": "Spain",
             "flag": "🇪🇸",
             "rankings": [],
@@ -1103,6 +1125,17 @@
             "fighter_1": "-198",
             "fighter_2": "166",
             "status": "consensus_odds"
+          },
+          "result": {
+            "winner": "Abdul Hussein",
+            "winner_fighter_id": 13875,
+            "method": "Decision - Unanimous",
+            "method_normalized": "decision_unanimous",
+            "finish_detail": "Unanimous",
+            "round": 3,
+            "time": "5:00",
+            "time_seconds": 300,
+            "details": "28 - 29. 28 - 29. 28 - 29."
           }
         },
         {
@@ -1113,7 +1146,7 @@
           "fighter_1": {
             "name": "Mateusz Rębecki",
             "nickname": "",
-            "record": "21-5-0",
+            "record": "21-6-0",
             "country": "Poland",
             "flag": "🇵🇱",
             "rankings": [],
@@ -1126,7 +1159,7 @@
           "fighter_2": {
             "name": "Elves Brener",
             "nickname": "",
-            "record": "17-6-0",
+            "record": "18-6-0",
             "country": "Brazil",
             "flag": "🇧🇷",
             "rankings": [],
@@ -1141,6 +1174,17 @@
             "fighter_1": "-141",
             "fighter_2": "118",
             "status": "consensus_odds"
+          },
+          "result": {
+            "winner": "Elves Brener",
+            "winner_fighter_id": 2765,
+            "method": "KO/TKO",
+            "method_normalized": "ko_tko",
+            "finish_detail": "Punches",
+            "round": 2,
+            "time": "4:01",
+            "time_seconds": 241,
+            "details": "Punches to Head From Back Control"
           }
         },
         {
@@ -1151,7 +1195,7 @@
           "fighter_1": {
             "name": "Modestino Rodrigues",
             "nickname": "The Slenderman",
-            "record": "8-1-0",
+            "record": "8-2-0",
             "country": "Brazil",
             "flag": "🇧🇷",
             "rankings": [],
@@ -1164,7 +1208,7 @@
           "fighter_2": {
             "name": "Matthieu Duclos",
             "nickname": "",
-            "record": "11-3-0",
+            "record": "12-3-0",
             "country": "France",
             "flag": "🇫🇷",
             "rankings": [],
@@ -1179,6 +1223,17 @@
             "fighter_1": "103",
             "fighter_2": "-123",
             "status": "consensus_odds"
+          },
+          "result": {
+            "winner": "Matthieu Duclos",
+            "winner_fighter_id": 32933,
+            "method": "Decision - Unanimous",
+            "method_normalized": "decision_unanimous",
+            "finish_detail": "Unanimous",
+            "round": 3,
+            "time": "5:00",
+            "time_seconds": 300,
+            "details": "28 - 29. 28 - 29. 28 - 29."
           }
         },
         {
@@ -1189,7 +1244,7 @@
           "fighter_1": {
             "name": "Bruno Silva",
             "nickname": "Bulldog",
-            "record": "15-9-2",
+            "record": "15-10-2",
             "country": "Brazil",
             "flag": "🇧🇷",
             "rankings": [],
@@ -1202,7 +1257,7 @@
           "fighter_2": {
             "name": "Jafel Filho",
             "nickname": "Pastor",
-            "record": "17-5-0",
+            "record": "18-5-0",
             "country": "Brazil",
             "flag": "🇧🇷",
             "rankings": [],
@@ -1217,6 +1272,17 @@
             "fighter_1": "115",
             "fighter_2": "-137",
             "status": "consensus_odds"
+          },
+          "result": {
+            "winner": "Jafel Filho",
+            "winner_fighter_id": 170,
+            "method": "Submission",
+            "method_normalized": "submission",
+            "finish_detail": "Triangle Choke",
+            "round": 1,
+            "time": "3:23",
+            "time_seconds": 203,
+            "details": "Triangle Choke From Bottom Guard"
           }
         },
         {
@@ -1227,7 +1293,7 @@
           "fighter_1": {
             "name": "Pavel Andrusca",
             "nickname": "",
-            "record": "9-0-0",
+            "record": "10-0-0",
             "country": "Moldova",
             "flag": "🇲🇩",
             "rankings": [],
@@ -1240,7 +1306,7 @@
           "fighter_2": {
             "name": "Mehemmedeli Osmanli",
             "nickname": "The Ineffable",
-            "record": "13-2-0",
+            "record": "13-3-0",
             "country": "Azerbaijan",
             "flag": "🇦🇿",
             "rankings": [],
@@ -1255,6 +1321,17 @@
             "fighter_1": "-133",
             "fighter_2": "111",
             "status": "consensus_odds"
+          },
+          "result": {
+            "winner": "Pavel Andrusca",
+            "winner_fighter_id": 13256,
+            "method": "Decision - Split",
+            "method_normalized": "decision_split",
+            "finish_detail": "Split",
+            "round": 3,
+            "time": "5:00",
+            "time_seconds": 300,
+            "details": "28 - 29. 29 - 28. 28 - 29."
           }
         },
         {
@@ -1265,7 +1342,7 @@
           "fighter_1": {
             "name": "Marco Tulio",
             "nickname": "Matuto",
-            "record": "14-3-0",
+            "record": "14-4-0",
             "country": "Brazil",
             "flag": "🇧🇷",
             "rankings": [],
@@ -1278,7 +1355,7 @@
           "fighter_2": {
             "name": "JunYong Park",
             "nickname": "The Iron Turtle",
-            "record": "19-7-0",
+            "record": "20-7-0",
             "country": "South Korea",
             "flag": "🇰🇷",
             "rankings": [],
@@ -1293,6 +1370,17 @@
             "fighter_1": "-192",
             "fighter_2": "161",
             "status": "consensus_odds"
+          },
+          "result": {
+            "winner": "JunYong Park",
+            "winner_fighter_id": 439,
+            "method": "Decision - Split",
+            "method_normalized": "decision_split",
+            "finish_detail": "Split",
+            "round": 3,
+            "time": "5:00",
+            "time_seconds": 300,
+            "details": "28 - 29. 29 - 28. 28 - 29."
           }
         },
         {
@@ -1303,7 +1391,7 @@
           "fighter_1": {
             "name": "Anvarbek Daniyalbekov",
             "nickname": "The Destroyer",
-            "record": "14-1-0",
+            "record": "15-1-0",
             "country": "Russia",
             "flag": "🇷🇺",
             "rankings": [],
@@ -1316,7 +1404,7 @@
           "fighter_2": {
             "name": "Robert Bryczek",
             "nickname": "",
-            "record": "18-8-0",
+            "record": "18-9-0",
             "country": "Poland",
             "flag": "🇵🇱",
             "rankings": [],
@@ -1331,6 +1419,17 @@
             "fighter_1": "-289",
             "fighter_2": "233",
             "status": "consensus_odds"
+          },
+          "result": {
+            "winner": "Anvarbek Daniyalbekov",
+            "winner_fighter_id": 10601,
+            "method": "Decision - Unanimous",
+            "method_normalized": "decision_unanimous",
+            "finish_detail": "Unanimous",
+            "round": 3,
+            "time": "5:00",
+            "time_seconds": 300,
+            "details": "27 - 30. 27 - 30. 26 - 30."
           }
         }
       ],

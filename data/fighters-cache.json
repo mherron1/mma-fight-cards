@@ -23189,8 +23189,8 @@
         "scope": "pro-boxing-cage"
       },
       "pro_mma": {
-        "value": "7-0-0",
-        "wins": 7,
+        "value": "8-0-0",
+        "wins": 8,
         "losses": 0,
         "draws": 0,
         "no_contests": 0,
@@ -23364,9 +23364,9 @@
     ],
     "records": {
       "pro_mma": {
-        "value": "20-12-1",
+        "value": "20-13-1",
         "wins": 20,
-        "losses": 12,
+        "losses": 13,
         "draws": 1,
         "no_contests": 0,
         "source": "public-records",
@@ -23522,9 +23522,9 @@
         "scope": "pro-kickboxing"
       },
       "pro_mma": {
-        "value": "15-9-2",
+        "value": "15-10-2",
         "wins": 15,
-        "losses": 9,
+        "losses": 10,
         "draws": 2,
         "no_contests": 0,
         "source": "public-records",
@@ -23684,8 +23684,8 @@
     ],
     "records": {
       "pro_mma": {
-        "value": "17-5-0",
-        "wins": 17,
+        "value": "18-5-0",
+        "wins": 18,
         "losses": 5,
         "draws": 0,
         "no_contests": 0,
@@ -23855,8 +23855,8 @@
     ],
     "records": {
       "pro_mma": {
-        "value": "10-1-0",
-        "wins": 10,
+        "value": "11-1-0",
+        "wins": 11,
         "losses": 1,
         "draws": 0,
         "no_contests": 0,
@@ -24031,9 +24031,9 @@
         "scope": "pro-knuckle"
       },
       "pro_mma": {
-        "value": "7-0-0",
+        "value": "7-1-0",
         "wins": 7,
-        "losses": 0,
+        "losses": 1,
         "draws": 0,
         "no_contests": 0,
         "source": "public-records",
@@ -24197,9 +24197,9 @@
     ],
     "records": {
       "pro_mma": {
-        "value": "14-3-0",
+        "value": "14-4-0",
         "wins": 14,
-        "losses": 3,
+        "losses": 4,
         "draws": 0,
         "no_contests": 0,
         "source": "public-records",
@@ -24339,8 +24339,8 @@
     "roster": [],
     "records": {
       "pro_mma": {
-        "value": "19-7-0",
-        "wins": 19,
+        "value": "20-7-0",
+        "wins": 20,
         "losses": 7,
         "draws": 0,
         "no_contests": 0,
@@ -24488,8 +24488,8 @@
     ],
     "records": {
       "pro_mma": {
-        "value": "9-0-0",
-        "wins": 9,
+        "value": "10-0-0",
+        "wins": 10,
         "losses": 0,
         "draws": 0,
         "no_contests": 0,
@@ -24637,9 +24637,9 @@
     ],
     "records": {
       "pro_mma": {
-        "value": "13-2-0",
+        "value": "13-3-0",
         "wins": 13,
-        "losses": 2,
+        "losses": 3,
         "draws": 0,
         "no_contests": 0,
         "source": "ufc-stats",
@@ -24795,9 +24795,9 @@
         "scope": "pro-kickboxing"
       },
       "pro_mma": {
-        "value": "8-1-0",
+        "value": "8-2-0",
         "wins": 8,
-        "losses": 1,
+        "losses": 2,
         "draws": 0,
         "no_contests": 0,
         "source": "public-records",
@@ -24936,8 +24936,8 @@
     ],
     "records": {
       "pro_mma": {
-        "value": "11-3-0",
-        "wins": 11,
+        "value": "12-3-0",
+        "wins": 12,
         "losses": 3,
         "draws": 0,
         "no_contests": 0,
@@ -25112,8 +25112,8 @@
         "scope": "pro-boxing-cage"
       },
       "pro_mma": {
-        "value": "16-2-0",
-        "wins": 16,
+        "value": "17-2-0",
+        "wins": 17,
         "losses": 2,
         "draws": 0,
         "no_contests": 0,
@@ -25310,9 +25310,9 @@
         "scope": "amateur-mma"
       },
       "pro_mma": {
-        "value": "15-1-0",
+        "value": "15-2-0",
         "wins": 15,
-        "losses": 1,
+        "losses": 2,
         "draws": 0,
         "no_contests": 0,
         "source": "public-records",
@@ -34861,9 +34861,9 @@
         "scope": "amateur-mma"
       },
       "pro_mma": {
-        "value": "21-5-0",
+        "value": "21-6-0",
         "wins": 21,
-        "losses": 5,
+        "losses": 6,
         "draws": 0,
         "no_contests": 0,
         "source": "public-records",
@@ -35023,8 +35023,8 @@
     ],
     "records": {
       "pro_mma": {
-        "value": "17-6-0",
-        "wins": 17,
+        "value": "18-6-0",
+        "wins": 18,
         "losses": 6,
         "draws": 0,
         "no_contests": 0,
@@ -40595,8 +40595,8 @@
     ],
     "records": {
       "pro_mma": {
-        "value": "14-1-0",
-        "wins": 14,
+        "value": "15-1-0",
+        "wins": 15,
         "losses": 1,
         "draws": 0,
         "no_contests": 0,
@@ -40695,9 +40695,9 @@
     ],
     "records": {
       "pro_mma": {
-        "value": "18-8-0",
+        "value": "18-9-0",
         "wins": 18,
-        "losses": 8,
+        "losses": 9,
         "draws": 0,
         "no_contests": 0,
         "source": "public-records",
