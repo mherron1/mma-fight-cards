@@ -814,6 +814,17 @@
             "fighter_1": "-172",
             "fighter_2": "144",
             "status": "consensus_odds"
+          },
+          "result": {
+            "winner": "",
+            "winner_fighter_id": null,
+            "method": "None",
+            "method_normalized": "other",
+            "finish_detail": "",
+            "round": null,
+            "time": "None",
+            "time_seconds": null,
+            "details": ""
           }
         },
         {
@@ -875,6 +886,17 @@
             "fighter_1": "-154",
             "fighter_2": "129",
             "status": "consensus_odds"
+          },
+          "result": {
+            "winner": "Ian Machado Garry",
+            "winner_fighter_id": 387,
+            "method": "KO/TKO",
+            "method_normalized": "ko_tko",
+            "finish_detail": "Punches",
+            "round": 4,
+            "time": "3:48",
+            "time_seconds": 228,
+            "details": "Punches to Head On Ground"
           }
         },
         {
@@ -913,6 +935,17 @@
             "fighter_1": "-123",
             "fighter_2": "103",
             "status": "consensus_odds"
+          },
+          "result": {
+            "winner": "Luke Riley",
+            "winner_fighter_id": 377,
+            "method": "Decision - Unanimous",
+            "method_normalized": "decision_unanimous",
+            "finish_detail": "Unanimous",
+            "round": 3,
+            "time": "5:00",
+            "time_seconds": 300,
+            "details": "28 - 29. 28 - 29. 28 - 29."
           }
         },
         {
@@ -951,6 +984,17 @@
             "fighter_1": "133",
             "fighter_2": "-158",
             "status": "consensus_odds"
+          },
+          "result": {
+            "winner": "Levan Chokheli",
+            "winner_fighter_id": 22100,
+            "method": "Decision - Split",
+            "method_normalized": "decision_split",
+            "finish_detail": "Split",
+            "round": 3,
+            "time": "5:00",
+            "time_seconds": 300,
+            "details": "29 - 28. 27 - 30. 28 - 29."
           }
         },
         {
@@ -989,6 +1033,17 @@
             "fighter_1": "251",
             "fighter_2": "-313",
             "status": "consensus_odds"
+          },
+          "result": {
+            "winner": "Mairon Santos",
+            "winner_fighter_id": 306,
+            "method": "KO/TKO",
+            "method_normalized": "ko_tko",
+            "finish_detail": "Head Kick",
+            "round": 2,
+            "time": "0:44",
+            "time_seconds": 44,
+            "details": "Kick to Head At Distance"
           }
         },
         {
@@ -1027,6 +1082,17 @@
             "fighter_1": "-183",
             "fighter_2": "154",
             "status": "consensus_odds"
+          },
+          "result": {
+            "winner": "Magomed Tuchalov",
+            "winner_fighter_id": 11127,
+            "method": "Decision - Split",
+            "method_normalized": "decision_split",
+            "finish_detail": "Split",
+            "round": 3,
+            "time": "5:00",
+            "time_seconds": 300,
+            "details": "28 - 29. 29 - 28. 28 - 29."
           }
         },
         {
@@ -1065,6 +1131,17 @@
             "fighter_1": "-149",
             "fighter_2": "125",
             "status": "consensus_odds"
+          },
+          "result": {
+            "winner": "Uran Satybaldiev",
+            "winner_fighter_id": 143,
+            "method": "KO/TKO",
+            "method_normalized": "ko_tko",
+            "finish_detail": "Punches",
+            "round": 2,
+            "time": "4:03",
+            "time_seconds": 243,
+            "details": "Punches to Head On Ground"
           }
         },
         {
@@ -1103,6 +1180,17 @@
             "fighter_1": "-198",
             "fighter_2": "166",
             "status": "consensus_odds"
+          },
+          "result": {
+            "winner": "Abdul Hussein",
+            "winner_fighter_id": 13875,
+            "method": "Decision - Unanimous",
+            "method_normalized": "decision_unanimous",
+            "finish_detail": "Unanimous",
+            "round": 3,
+            "time": "5:00",
+            "time_seconds": 300,
+            "details": "28 - 29. 28 - 29. 28 - 29."
           }
         },
         {
@@ -1141,6 +1229,17 @@
             "fighter_1": "-141",
             "fighter_2": "118",
             "status": "consensus_odds"
+          },
+          "result": {
+            "winner": "Elves Brener",
+            "winner_fighter_id": 2765,
+            "method": "KO/TKO",
+            "method_normalized": "ko_tko",
+            "finish_detail": "Punches",
+            "round": 2,
+            "time": "4:01",
+            "time_seconds": 241,
+            "details": "Punches to Head From Back Control"
           }
         },
         {
@@ -1179,6 +1278,17 @@
             "fighter_1": "103",
             "fighter_2": "-123",
             "status": "consensus_odds"
+          },
+          "result": {
+            "winner": "Matthieu Duclos",
+            "winner_fighter_id": 32933,
+            "method": "Decision - Unanimous",
+            "method_normalized": "decision_unanimous",
+            "finish_detail": "Unanimous",
+            "round": 3,
+            "time": "5:00",
+            "time_seconds": 300,
+            "details": "28 - 29. 28 - 29. 28 - 29."
           }
         },
         {
@@ -1217,6 +1327,17 @@
             "fighter_1": "115",
             "fighter_2": "-137",
             "status": "consensus_odds"
+          },
+          "result": {
+            "winner": "Jafel Filho",
+            "winner_fighter_id": 170,
+            "method": "Submission",
+            "method_normalized": "submission",
+            "finish_detail": "Triangle Choke",
+            "round": 1,
+            "time": "3:23",
+            "time_seconds": 203,
+            "details": "Triangle Choke From Bottom Guard"
           }
         },
         {
@@ -1255,6 +1376,17 @@
             "fighter_1": "-133",
             "fighter_2": "111",
             "status": "consensus_odds"
+          },
+          "result": {
+            "winner": "Pavel Andrusca",
+            "winner_fighter_id": 13256,
+            "method": "Decision - Split",
+            "method_normalized": "decision_split",
+            "finish_detail": "Split",
+            "round": 3,
+            "time": "5:00",
+            "time_seconds": 300,
+            "details": "28 - 29. 29 - 28. 28 - 29."
           }
         },
         {
@@ -1293,6 +1425,17 @@
             "fighter_1": "-192",
             "fighter_2": "161",
             "status": "consensus_odds"
+          },
+          "result": {
+            "winner": "JunYong Park",
+            "winner_fighter_id": 439,
+            "method": "Decision - Split",
+            "method_normalized": "decision_split",
+            "finish_detail": "Split",
+            "round": 3,
+            "time": "5:00",
+            "time_seconds": 300,
+            "details": "28 - 29. 29 - 28. 28 - 29."
           }
         },
         {
@@ -1331,6 +1474,17 @@
             "fighter_1": "-289",
             "fighter_2": "233",
             "status": "consensus_odds"
+          },
+          "result": {
+            "winner": "Anvarbek Daniyalbekov",
+            "winner_fighter_id": 10601,
+            "method": "Decision - Unanimous",
+            "method_normalized": "decision_unanimous",
+            "finish_detail": "Unanimous",
+            "round": 3,
+            "time": "5:00",
+            "time_seconds": 300,
+            "details": "27 - 30. 27 - 30. 26 - 30."
           }
         }
       ],
