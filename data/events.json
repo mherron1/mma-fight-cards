@@ -815,8 +815,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-146",
-            "fighter_2": "119",
+            "fighter_1": "-147",
+            "fighter_2": "120",
             "status": "consensus_odds"
           }
         },
@@ -889,8 +889,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "164",
-            "fighter_2": "-202",
+            "fighter_1": "162",
+            "fighter_2": "-198",
             "status": "consensus_odds"
           }
         },
@@ -950,8 +950,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-217",
-            "fighter_2": "175",
+            "fighter_1": "-229",
+            "fighter_2": "184",
             "status": "consensus_odds"
           }
         },
@@ -988,8 +988,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-898",
-            "fighter_2": "529",
+            "fighter_1": "-950",
+            "fighter_2": "583",
             "status": "consensus_odds"
           }
         },
@@ -1026,7 +1026,7 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "221",
+            "fighter_1": "222",
             "fighter_2": "-279",
             "status": "consensus_odds"
           }
@@ -1064,8 +1064,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "183",
-            "fighter_2": "-232",
+            "fighter_1": "190",
+            "fighter_2": "-237",
             "status": "consensus_odds"
           }
         },
@@ -1102,8 +1102,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "266",
-            "fighter_2": "-354",
+            "fighter_1": "255",
+            "fighter_2": "-330",
             "status": "consensus_odds"
           }
         },
@@ -1140,8 +1140,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-368",
-            "fighter_2": "276",
+            "fighter_1": "-364",
+            "fighter_2": "279",
             "status": "consensus_odds"
           }
         },
@@ -1196,8 +1196,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "115",
-            "fighter_2": "-143",
+            "fighter_1": "125",
+            "fighter_2": "-151",
             "status": "consensus_odds"
           }
         },
@@ -1234,8 +1234,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-245",
-            "fighter_2": "191",
+            "fighter_1": "-235",
+            "fighter_2": "188",
             "status": "consensus_odds"
           }
         }
@@ -1891,7 +1891,7 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-155",
+            "fighter_1": "-157",
             "fighter_2": "127",
             "status": "consensus_odds"
           }
@@ -2384,8 +2384,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-128",
-            "fighter_2": "103",
+            "fighter_1": "-133",
+            "fighter_2": "107",
             "status": "consensus_odds"
           }
         },
@@ -2580,6 +2580,44 @@
           }
         },
         {
+          "id": "93846",
+          "card_position": "main_card",
+          "weight_class": "Bantamweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "Serhiy Sidey",
+            "nickname": "",
+            "record": "12-2-0",
+            "country": "Canada",
+            "flag": "🇨🇦",
+            "rankings": [],
+            "image": "",
+            "dob": "1996-07-04",
+            "image_credit": null,
+            "height": "5' 11\"",
+            "weight": "135 lbs"
+          },
+          "fighter_2": {
+            "name": "Louis Lee Scott",
+            "nickname": "Lightning",
+            "record": "10-0-0",
+            "country": "England",
+            "flag": "",
+            "rankings": [],
+            "image": "",
+            "dob": "2000-02-26",
+            "image_credit": null,
+            "height": "5' 8\"",
+            "weight": "135 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "",
+            "fighter_2": "",
+            "status": "not_available"
+          }
+        },
+        {
           "id": "94144",
           "card_position": "main_card",
           "weight_class": "Heavyweight",
@@ -2614,44 +2652,6 @@
             "image_credit": null,
             "height": "6' 0\"",
             "weight": "265 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "",
-            "fighter_2": "",
-            "status": "not_available"
-          }
-        },
-        {
-          "id": "93846",
-          "card_position": "main_card",
-          "weight_class": "Bantamweight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "Serhiy Sidey",
-            "nickname": "",
-            "record": "12-2-0",
-            "country": "Canada",
-            "flag": "🇨🇦",
-            "rankings": [],
-            "image": "",
-            "dob": "1996-07-04",
-            "image_credit": null,
-            "height": "5' 11\"",
-            "weight": "135 lbs"
-          },
-          "fighter_2": {
-            "name": "Louis Lee Scott",
-            "nickname": "Lightning",
-            "record": "10-0-0",
-            "country": "England",
-            "flag": "",
-            "rankings": [],
-            "image": "",
-            "dob": "2000-02-26",
-            "image_credit": null,
-            "height": "5' 8\"",
-            "weight": "135 lbs"
           },
           "odds": {
             "format": "American",
