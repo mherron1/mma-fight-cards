@@ -24,9 +24,9 @@
           "rankings": [
             {
               "division": "middleweight",
-              "rank": 9,
+              "rank": 13,
               "is_champion": false,
-              "movement": 0,
+              "movement": -4,
               "nationality": "Nigeria",
               "country_code": "NG"
             }
@@ -48,7 +48,16 @@
           "record": "16-5-0",
           "country": "Russia",
           "flag": "🇷🇺",
-          "rankings": [],
+          "rankings": [
+            {
+              "division": "middleweight",
+              "rank": 10,
+              "is_champion": false,
+              "movement": 0,
+              "nationality": "Russia",
+              "country_code": "RU"
+            }
+          ],
           "image": "",
           "dob": "1992-05-04",
           "image_credit": null,
@@ -116,7 +125,7 @@
               "division": "welterweight",
               "rank": 12,
               "is_champion": false,
-              "movement": -1,
+              "movement": 0,
               "nationality": "Ukraine",
               "country_code": "UA"
             }
@@ -797,7 +806,7 @@
                 "division": "featherweight",
                 "rank": 1,
                 "is_champion": false,
-                "movement": 1,
+                "movement": 0,
                 "nationality": "Brazil",
                 "country_code": "BR"
               }
@@ -815,8 +824,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-147",
-            "fighter_2": "120",
+            "fighter_1": "-152",
+            "fighter_2": "125",
             "status": "consensus_odds"
           }
         },
@@ -836,7 +845,7 @@
                 "division": "light-heavyweight",
                 "rank": 4,
                 "is_champion": false,
-                "movement": -1,
+                "movement": 0,
                 "nationality": "Brazil",
                 "country_code": "BR"
               },
@@ -889,8 +898,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "162",
-            "fighter_2": "-198",
+            "fighter_1": "152",
+            "fighter_2": "-184",
             "status": "consensus_odds"
           }
         },
@@ -950,8 +959,46 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-229",
-            "fighter_2": "184",
+            "fighter_1": "-239",
+            "fighter_2": "193",
+            "status": "consensus_odds"
+          }
+        },
+        {
+          "id": "95584",
+          "card_position": "main_card",
+          "weight_class": "Catchweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "King Green",
+            "nickname": "King",
+            "record": "36-18-1",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [],
+            "image": "",
+            "dob": "1986-09-09",
+            "image_credit": null,
+            "height": "5' 10\"",
+            "weight": "155 lbs"
+          },
+          "fighter_2": {
+            "name": "Jared Gordon",
+            "nickname": "Flash",
+            "record": "21-10-0",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [],
+            "image": "",
+            "dob": "1988-09-06",
+            "image_credit": null,
+            "height": "5' 9\"",
+            "weight": "155 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "-243",
+            "fighter_2": "197",
             "status": "consensus_odds"
           }
         },
@@ -988,14 +1035,14 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-950",
-            "fighter_2": "583",
+            "fighter_1": "-930",
+            "fighter_2": "596",
             "status": "consensus_odds"
           }
         },
         {
           "id": "93848",
-          "card_position": "main_card",
+          "card_position": "prelim",
           "weight_class": "Bantamweight",
           "title_fight": false,
           "fighter_1": {
@@ -1027,7 +1074,7 @@
           "odds": {
             "format": "American",
             "fighter_1": "222",
-            "fighter_2": "-279",
+            "fighter_2": "-278",
             "status": "consensus_odds"
           }
         },
@@ -1064,8 +1111,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "190",
-            "fighter_2": "-237",
+            "fighter_1": "152",
+            "fighter_2": "-185",
             "status": "consensus_odds"
           }
         },
@@ -1102,14 +1149,14 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "255",
-            "fighter_2": "-330",
+            "fighter_1": "265",
+            "fighter_2": "-337",
             "status": "consensus_odds"
           }
         },
         {
           "id": "93487",
-          "card_position": "early_prelim",
+          "card_position": "prelim",
           "weight_class": "Light Heavyweight",
           "title_fight": false,
           "fighter_1": {
@@ -1140,8 +1187,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-364",
-            "fighter_2": "279",
+            "fighter_1": "-346",
+            "fighter_2": "272",
             "status": "consensus_odds"
           }
         },
@@ -1196,8 +1243,93 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "125",
-            "fighter_2": "-151",
+            "fighter_1": "132",
+            "fighter_2": "-159",
+            "status": "consensus_odds"
+          }
+        },
+        {
+          "id": "95569",
+          "card_position": "early_prelim",
+          "weight_class": "Featherweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "Malcolm Wellmaker",
+            "nickname": "The Machine",
+            "record": "10-3-0",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [],
+            "image": "",
+            "dob": "1994-06-04",
+            "image_credit": null,
+            "height": "5' 10\"",
+            "weight": "145 lbs"
+          },
+          "fighter_2": {
+            "name": "John Yannis",
+            "nickname": "",
+            "record": "10-5-0",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [],
+            "image": "",
+            "dob": "1994-07-07",
+            "image_credit": null,
+            "height": "5' 7\"",
+            "weight": "145 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "-157",
+            "fighter_2": "130",
+            "status": "consensus_odds"
+          }
+        },
+        {
+          "id": "95585",
+          "card_position": "early_prelim",
+          "weight_class": "Women's Strawweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "Angela Hill",
+            "nickname": "Overkill",
+            "record": "19-16-0",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [
+              {
+                "division": "womens-strawweight",
+                "rank": 14,
+                "is_champion": false,
+                "movement": 0,
+                "nationality": "United States",
+                "country_code": "US"
+              }
+            ],
+            "image": "",
+            "dob": "1985-01-12",
+            "image_credit": null,
+            "height": "5' 3\"",
+            "weight": "115 lbs"
+          },
+          "fighter_2": {
+            "name": "Shanelle Dyer",
+            "nickname": "The Nightmare",
+            "record": "8-1-0",
+            "country": "England",
+            "flag": "",
+            "rankings": [],
+            "image": "",
+            "dob": "2001-04-23",
+            "image_credit": null,
+            "height": "5' 6\"",
+            "weight": "115 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "201",
+            "fighter_2": "-249",
             "status": "consensus_odds"
           }
         },
@@ -1234,8 +1366,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-235",
-            "fighter_2": "188",
+            "fighter_1": "-222",
+            "fighter_2": "180",
             "status": "consensus_odds"
           }
         }
@@ -1275,7 +1407,7 @@
                 "division": "featherweight",
                 "rank": 8,
                 "is_champion": false,
-                "movement": -1,
+                "movement": 0,
                 "nationality": "Mexico",
                 "country_code": "MX"
               }
@@ -1892,7 +2024,7 @@
           "odds": {
             "format": "American",
             "fighter_1": "-157",
-            "fighter_2": "127",
+            "fighter_2": "126",
             "status": "consensus_odds"
           }
         },
@@ -1912,7 +2044,7 @@
                 "division": "featherweight",
                 "rank": 13,
                 "is_champion": false,
-                "movement": 2,
+                "movement": 0,
                 "nationality": "United States",
                 "country_code": "US"
               }
@@ -2366,7 +2498,7 @@
                 "division": "flyweight",
                 "rank": 1,
                 "is_champion": false,
-                "movement": 1,
+                "movement": 0,
                 "nationality": "Angola",
                 "country_code": "AO"
               }
@@ -2450,8 +2582,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-175",
-            "fighter_2": "141",
+            "fighter_1": "-179",
+            "fighter_2": "144",
             "status": "consensus_odds"
           }
         },
@@ -2580,44 +2712,6 @@
           }
         },
         {
-          "id": "93846",
-          "card_position": "main_card",
-          "weight_class": "Bantamweight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "Serhiy Sidey",
-            "nickname": "",
-            "record": "12-2-0",
-            "country": "Canada",
-            "flag": "🇨🇦",
-            "rankings": [],
-            "image": "",
-            "dob": "1996-07-04",
-            "image_credit": null,
-            "height": "5' 11\"",
-            "weight": "135 lbs"
-          },
-          "fighter_2": {
-            "name": "Louis Lee Scott",
-            "nickname": "Lightning",
-            "record": "10-0-0",
-            "country": "England",
-            "flag": "",
-            "rankings": [],
-            "image": "",
-            "dob": "2000-02-26",
-            "image_credit": null,
-            "height": "5' 8\"",
-            "weight": "135 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "",
-            "fighter_2": "",
-            "status": "not_available"
-          }
-        },
-        {
           "id": "94144",
           "card_position": "main_card",
           "weight_class": "Heavyweight",
@@ -2652,6 +2746,44 @@
             "image_credit": null,
             "height": "6' 0\"",
             "weight": "265 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "",
+            "fighter_2": "",
+            "status": "not_available"
+          }
+        },
+        {
+          "id": "93846",
+          "card_position": "main_card",
+          "weight_class": "Bantamweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "Serhiy Sidey",
+            "nickname": "",
+            "record": "12-2-0",
+            "country": "Canada",
+            "flag": "🇨🇦",
+            "rankings": [],
+            "image": "",
+            "dob": "1996-07-04",
+            "image_credit": null,
+            "height": "5' 11\"",
+            "weight": "135 lbs"
+          },
+          "fighter_2": {
+            "name": "Louis Lee Scott",
+            "nickname": "Lightning",
+            "record": "10-0-0",
+            "country": "England",
+            "flag": "",
+            "rankings": [],
+            "image": "",
+            "dob": "2000-02-26",
+            "image_credit": null,
+            "height": "5' 8\"",
+            "weight": "135 lbs"
           },
           "odds": {
             "format": "American",
@@ -3058,9 +3190,9 @@
             "rankings": [
               {
                 "division": "middleweight",
-                "rank": 13,
+                "rank": 14,
                 "is_champion": false,
-                "movement": 1,
+                "movement": -1,
                 "nationality": "United States",
                 "country_code": "US"
               }
