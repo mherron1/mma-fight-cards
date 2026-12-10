@@ -824,8 +824,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-152",
-            "fighter_2": "125",
+            "fighter_1": "-153",
+            "fighter_2": "127",
             "status": "consensus_odds"
           }
         },
@@ -898,8 +898,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "152",
-            "fighter_2": "-184",
+            "fighter_1": "149",
+            "fighter_2": "-180",
             "status": "consensus_odds"
           }
         },
@@ -959,8 +959,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-239",
-            "fighter_2": "193",
+            "fighter_1": "-240",
+            "fighter_2": "194",
             "status": "consensus_odds"
           }
         },
@@ -997,8 +997,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-243",
-            "fighter_2": "197",
+            "fighter_1": "-237",
+            "fighter_2": "192",
             "status": "consensus_odds"
           }
         },
@@ -1035,8 +1035,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-930",
-            "fighter_2": "596",
+            "fighter_1": "-1363",
+            "fighter_2": "760",
             "status": "consensus_odds"
           }
         },
@@ -1073,8 +1073,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "222",
-            "fighter_2": "-278",
+            "fighter_1": "226",
+            "fighter_2": "-283",
             "status": "consensus_odds"
           }
         },
@@ -1111,8 +1111,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "152",
-            "fighter_2": "-185",
+            "fighter_1": "153",
+            "fighter_2": "-186",
             "status": "consensus_odds"
           }
         },
@@ -1149,8 +1149,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "265",
-            "fighter_2": "-337",
+            "fighter_1": "272",
+            "fighter_2": "-348",
             "status": "consensus_odds"
           }
         },
@@ -1187,8 +1187,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-346",
-            "fighter_2": "272",
+            "fighter_1": "-352",
+            "fighter_2": "274",
             "status": "consensus_odds"
           }
         },
@@ -1243,8 +1243,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "132",
-            "fighter_2": "-159",
+            "fighter_1": "134",
+            "fighter_2": "-162",
             "status": "consensus_odds"
           }
         },
@@ -1281,8 +1281,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-157",
-            "fighter_2": "130",
+            "fighter_1": "-159",
+            "fighter_2": "132",
             "status": "consensus_odds"
           }
         },
@@ -1328,8 +1328,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "201",
-            "fighter_2": "-249",
+            "fighter_1": "213",
+            "fighter_2": "-265",
             "status": "consensus_odds"
           }
         },
@@ -1366,8 +1366,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-222",
-            "fighter_2": "180",
+            "fighter_1": "-217",
+            "fighter_2": "177",
             "status": "consensus_odds"
           }
         }
@@ -2516,8 +2516,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-133",
-            "fighter_2": "107",
+            "fighter_1": "-128",
+            "fighter_2": "103",
             "status": "consensus_odds"
           }
         },
@@ -3010,7 +3010,7 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "117",
+            "fighter_1": "116",
             "fighter_2": "-144",
             "status": "consensus_odds"
           }
@@ -3206,6 +3206,239 @@
               "source_page": "https://commons.wikimedia.org/wiki/File:Bo_Nickal_(52791819473).jpg"
             },
             "height": "6' 1\"",
+            "weight": "185 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "",
+            "fighter_2": "",
+            "status": "not_available"
+          }
+        },
+        {
+          "id": "95599",
+          "card_position": "main_card",
+          "weight_class": "Bantamweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "Cody Garbrandt",
+            "nickname": "No Love",
+            "record": "15-8-0",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [],
+            "image": "https://d33t2v9cbr12gb.cloudfront.net/commons/a64d443a56ce825e0df08b1008cba0517224b5c344cd63c48a53a1e03b178308.webp",
+            "dob": "1991-07-07",
+            "image_credit": {
+              "artist": "MiggyTube TV",
+              "license": "CC BY 3.0",
+              "license_url": "https://creativecommons.org/licenses/by/3.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Cody_Garbrandt.png"
+            },
+            "height": "5' 8\"",
+            "weight": "135 lbs"
+          },
+          "fighter_2": {
+            "name": "Carlos Vera",
+            "nickname": "Pequeno",
+            "record": "12-4-0",
+            "country": "Ecuador",
+            "flag": "🇪🇨",
+            "rankings": [],
+            "image": "",
+            "dob": "1987-11-05",
+            "image_credit": null,
+            "height": "5' 6\"",
+            "weight": "135 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "",
+            "fighter_2": "",
+            "status": "not_available"
+          }
+        },
+        {
+          "id": "95600",
+          "card_position": "main_card",
+          "weight_class": "Heavyweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "Jovan Leka",
+            "nickname": "",
+            "record": "14-2-0",
+            "country": "Serbia",
+            "flag": "🇷🇸",
+            "rankings": [],
+            "image": "",
+            "dob": "2002-03-15",
+            "image_credit": null,
+            "height": "6' 4\"",
+            "weight": "263 lbs"
+          },
+          "fighter_2": {
+            "name": "Thomas Petersen",
+            "nickname": "The Train",
+            "record": "12-5-0",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [],
+            "image": "",
+            "dob": "1995-03-30",
+            "image_credit": null,
+            "height": "6' 1\"",
+            "weight": "250 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "",
+            "fighter_2": "",
+            "status": "not_available"
+          }
+        },
+        {
+          "id": "95601",
+          "card_position": "main_card",
+          "weight_class": "Featherweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "Taner Trembley",
+            "nickname": "Killemquick",
+            "record": "7-1-0",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [],
+            "image": "",
+            "dob": "1994-12-28",
+            "image_credit": null,
+            "height": "5' 9\"",
+            "weight": "145 lbs"
+          },
+          "fighter_2": {
+            "name": "Manolo Zecchini",
+            "nickname": "Angelo Veneziano",
+            "record": "11-5-0",
+            "country": "Italy",
+            "flag": "🇮🇹",
+            "rankings": [],
+            "image": "",
+            "dob": "1996-10-22",
+            "image_credit": null,
+            "height": "5' 8\"",
+            "weight": "145 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "",
+            "fighter_2": "",
+            "status": "not_available"
+          }
+        },
+        {
+          "id": "95602",
+          "card_position": "main_card",
+          "weight_class": "Flyweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "Mitch Raposo",
+            "nickname": "",
+            "record": "12-3-0",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [],
+            "image": "",
+            "dob": "1998-10-16",
+            "image_credit": null,
+            "height": "5' 5\"",
+            "weight": "125 lbs"
+          },
+          "fighter_2": {
+            "name": "Alex Perez",
+            "nickname": "",
+            "record": "26-11-0",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [],
+            "image": "",
+            "dob": "1992-03-21",
+            "image_credit": null,
+            "height": "5' 6\"",
+            "weight": "125 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "",
+            "fighter_2": "",
+            "status": "not_available"
+          }
+        },
+        {
+          "id": "95603",
+          "card_position": "main_card",
+          "weight_class": "Featherweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "Sean King",
+            "nickname": "The King of New Orleans",
+            "record": "7-0-0",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [],
+            "image": "",
+            "dob": "2003-10-17",
+            "image_credit": null,
+            "height": "5' 11\"",
+            "weight": "145 lbs"
+          },
+          "fighter_2": {
+            "name": "Ollie Schmid",
+            "nickname": "The Hungarian Stallion",
+            "record": "5-3-0",
+            "country": "New Zealand",
+            "flag": "🇳🇿",
+            "rankings": [],
+            "image": "",
+            "dob": "2000-12-28",
+            "image_credit": null,
+            "height": "6' 0\"",
+            "weight": "145 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "",
+            "fighter_2": "",
+            "status": "not_available"
+          }
+        },
+        {
+          "id": "95604",
+          "card_position": "main_card",
+          "weight_class": "Middleweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "Cezary Oleksiejczuk",
+            "nickname": "",
+            "record": "17-3-0",
+            "country": "Poland",
+            "flag": "🇵🇱",
+            "rankings": [],
+            "image": "",
+            "dob": "2000-01-06",
+            "image_credit": null,
+            "height": "6' 3\"",
+            "weight": "185 lbs"
+          },
+          "fighter_2": {
+            "name": "Ryan Loder",
+            "nickname": "Man of Steel",
+            "record": "8-3-0",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [],
+            "image": "",
+            "dob": "1991-06-05",
+            "image_credit": null,
+            "height": "6' 2\"",
             "weight": "185 lbs"
           },
           "odds": {

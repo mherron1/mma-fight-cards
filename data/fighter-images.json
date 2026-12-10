@@ -2748,5 +2748,104 @@
     "fullBodySource": "ESPN (temporary)",
     "espnId": "5157674",
     "matchStatus": "matched"
+  },
+  "cody-garbrandt": {
+    "id": 465,
+    "slug": "cody-garbrandt",
+    "name": "Cody Garbrandt",
+    "headshot": "https://a.espncdn.com/combiner/i?img=/i/headshots/mma/players/full/3163637.png&w=600&h=436",
+    "headshotSource": "ESPN Combiner (temporary)",
+    "fullBody": "https://a.espncdn.com/i/headshots/mma/players/full/3163637.png",
+    "fullBodySource": "ESPN (temporary)",
+    "espnId": "3163637",
+    "matchStatus": "matched"
+  },
+  "carlos-vera": {
+    "id": 2853,
+    "slug": "carlos-vera",
+    "name": "Carlos Vera",
+    "headshot": "https://a.espncdn.com/combiner/i?img=/i/headshots/mma/players/full/4684059.png&w=600&h=436",
+    "headshotSource": "ESPN Combiner (temporary)",
+    "fullBody": "https://a.espncdn.com/i/headshots/mma/players/full/4684059.png",
+    "fullBodySource": "ESPN (temporary)",
+    "espnId": "4684059",
+    "matchStatus": "matched"
+  },
+  "jovan-leka": {
+    "id": 2990,
+    "slug": "jovan-leka",
+    "name": "Jovan Leka",
+    "headshot": "https://a.espncdn.com/combiner/i?img=/i/headshots/mma/players/full/5312090.png&w=600&h=436",
+    "headshotSource": "ESPN Combiner (temporary)",
+    "fullBody": "https://a.espncdn.com/i/headshots/mma/players/full/5312090.png",
+    "fullBodySource": "ESPN (temporary)",
+    "espnId": "5312090",
+    "matchStatus": "matched"
+  },
+  "taner-trembley": {
+    "id": 43468,
+    "slug": "taner-trembley",
+    "name": "Taner Trembley",
+    "headshot": "https://a.espncdn.com/combiner/i?img=/i/headshots/mma/players/full/5369439.png&w=600&h=436",
+    "headshotSource": "ESPN Combiner (temporary)",
+    "fullBody": "https://a.espncdn.com/i/headshots/mma/players/full/5369439.png",
+    "fullBodySource": "ESPN (temporary)",
+    "espnId": "5369439",
+    "matchStatus": "matched"
+  },
+  "manolo-zecchini": {
+    "id": 593,
+    "slug": "manolo-zecchini",
+    "name": "Manolo Zecchini",
+    "headshot": "https://a.espncdn.com/combiner/i?img=/i/headshots/mma/players/full/5157247.png&w=600&h=436",
+    "headshotSource": "ESPN Combiner (temporary)",
+    "fullBody": "https://a.espncdn.com/i/headshots/mma/players/full/5157247.png",
+    "fullBodySource": "ESPN (temporary)",
+    "espnId": "5157247",
+    "matchStatus": "matched"
+  },
+  "alex-perez": {
+    "id": 61,
+    "slug": "alex-perez",
+    "name": "Alex Perez",
+    "headshot": "https://a.espncdn.com/combiner/i?img=/i/headshots/mma/players/full/3155425.png&w=600&h=436",
+    "headshotSource": "ESPN Combiner (temporary)",
+    "fullBody": "https://a.espncdn.com/i/headshots/mma/players/full/3155425.png",
+    "fullBodySource": "ESPN (temporary)",
+    "espnId": "3155425",
+    "matchStatus": "matched"
+  },
+  "sean-king": {
+    "id": 56135,
+    "slug": "sean-king",
+    "name": "Sean King",
+    "headshot": null,
+    "headshotSource": null,
+    "fullBody": null,
+    "fullBodySource": null,
+    "espnId": null,
+    "matchStatus": "not-found"
+  },
+  "cezary-oleksiejczuk": {
+    "id": 349,
+    "slug": "cezary-oleksiejczuk",
+    "name": "Cezary Oleksiejczuk",
+    "headshot": "https://a.espncdn.com/combiner/i?img=/i/headshots/mma/players/full/5216978.png&w=600&h=436",
+    "headshotSource": "ESPN Combiner (temporary)",
+    "fullBody": "https://a.espncdn.com/i/headshots/mma/players/full/5216978.png",
+    "fullBodySource": "ESPN (temporary)",
+    "espnId": "5216978",
+    "matchStatus": "matched"
+  },
+  "ryan-loder": {
+    "id": 370,
+    "slug": "ryan-loder",
+    "name": "Ryan Loder",
+    "headshot": "https://a.espncdn.com/combiner/i?img=/i/headshots/mma/players/full/5204226.png&w=600&h=436",
+    "headshotSource": "ESPN Combiner (temporary)",
+    "fullBody": "https://a.espncdn.com/i/headshots/mma/players/full/5204226.png",
+    "fullBodySource": "ESPN (temporary)",
+    "espnId": "5204226",
+    "matchStatus": "matched"
   }
 }
