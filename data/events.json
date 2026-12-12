@@ -824,8 +824,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-153",
-            "fighter_2": "127",
+            "fighter_1": "-155",
+            "fighter_2": "130",
             "status": "consensus_odds"
           }
         },
@@ -898,8 +898,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "149",
-            "fighter_2": "-180",
+            "fighter_1": "148",
+            "fighter_2": "-176",
             "status": "consensus_odds"
           }
         },
@@ -959,15 +959,15 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-240",
-            "fighter_2": "194",
+            "fighter_1": "-252",
+            "fighter_2": "207",
             "status": "consensus_odds"
           }
         },
         {
           "id": "95584",
           "card_position": "main_card",
-          "weight_class": "Catchweight",
+          "weight_class": "Catch Weight",
           "title_fight": false,
           "fighter_1": {
             "name": "King Green",
@@ -997,8 +997,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-237",
-            "fighter_2": "192",
+            "fighter_1": "-222",
+            "fighter_2": "184",
             "status": "consensus_odds"
           }
         },
@@ -1030,13 +1030,13 @@
             "image": "",
             "dob": "1993-09-06",
             "image_credit": null,
-            "height": "6' 0\"",
+            "height": "6' 1\"",
             "weight": "185 lbs"
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-1363",
-            "fighter_2": "760",
+            "fighter_1": "-1112",
+            "fighter_2": "689",
             "status": "consensus_odds"
           }
         },
@@ -1073,8 +1073,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "226",
-            "fighter_2": "-283",
+            "fighter_1": "217",
+            "fighter_2": "-266",
             "status": "consensus_odds"
           }
         },
@@ -1111,8 +1111,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "153",
-            "fighter_2": "-186",
+            "fighter_1": "147",
+            "fighter_2": "-175",
             "status": "consensus_odds"
           }
         },
@@ -1149,15 +1149,15 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "272",
-            "fighter_2": "-348",
+            "fighter_1": "304",
+            "fighter_2": "-390",
             "status": "consensus_odds"
           }
         },
         {
           "id": "93487",
           "card_position": "prelim",
-          "weight_class": "Light Heavyweight",
+          "weight_class": "Catch Weight",
           "title_fight": false,
           "fighter_1": {
             "name": "Quentin Pasley",
@@ -1187,8 +1187,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-352",
-            "fighter_2": "274",
+            "fighter_1": "-364",
+            "fighter_2": "287",
             "status": "consensus_odds"
           }
         },
@@ -1243,7 +1243,7 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "134",
+            "fighter_1": "137",
             "fighter_2": "-162",
             "status": "consensus_odds"
           }
@@ -1281,7 +1281,7 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-159",
+            "fighter_1": "-156",
             "fighter_2": "132",
             "status": "consensus_odds"
           }
@@ -1328,8 +1328,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "213",
-            "fighter_2": "-265",
+            "fighter_1": "234",
+            "fighter_2": "-289",
             "status": "consensus_odds"
           }
         },
@@ -1366,8 +1366,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-217",
-            "fighter_2": "177",
+            "fighter_1": "-215",
+            "fighter_2": "178",
             "status": "consensus_odds"
           }
         }
