@@ -71,9 +71,9 @@
         },
         "odds": {
           "format": "American",
-          "fighter_1": "-155",
-          "fighter_2": "130",
-          "status": "consensus_odds"
+          "fighter_1": "",
+          "fighter_2": "",
+          "status": "not_available"
         },
         "result": {
           "winner": "Diego Lopes",
@@ -156,9 +156,9 @@
         },
         "odds": {
           "format": "American",
-          "fighter_1": "148",
-          "fighter_2": "-176",
-          "status": "consensus_odds"
+          "fighter_1": "",
+          "fighter_2": "",
+          "status": "not_available"
         },
         "result": {
           "winner": "Alex Pereira",
@@ -228,9 +228,9 @@
         },
         "odds": {
           "format": "American",
-          "fighter_1": "-252",
-          "fighter_2": "207",
-          "status": "consensus_odds"
+          "fighter_1": "",
+          "fighter_2": "",
+          "status": "not_available"
         },
         "result": {
           "winner": "Brandon Moreno",
@@ -277,9 +277,9 @@
         },
         "odds": {
           "format": "American",
-          "fighter_1": "-222",
-          "fighter_2": "184",
-          "status": "consensus_odds"
+          "fighter_1": "",
+          "fighter_2": "",
+          "status": "not_available"
         },
         "result": {
           "winner": "Jared Gordon",
@@ -326,9 +326,9 @@
         },
         "odds": {
           "format": "American",
-          "fighter_1": "-1112",
-          "fighter_2": "689",
-          "status": "consensus_odds"
+          "fighter_1": "",
+          "fighter_2": "",
+          "status": "not_available"
         },
         "result": {
           "winner": "Damian Pinas",
@@ -375,9 +375,9 @@
         },
         "odds": {
           "format": "American",
-          "fighter_1": "217",
-          "fighter_2": "-266",
-          "status": "consensus_odds"
+          "fighter_1": "",
+          "fighter_2": "",
+          "status": "not_available"
         },
         "result": {
           "winner": "Ethyn Ewing",
@@ -424,9 +424,9 @@
         },
         "odds": {
           "format": "American",
-          "fighter_1": "147",
-          "fighter_2": "-175",
-          "status": "consensus_odds"
+          "fighter_1": "",
+          "fighter_2": "",
+          "status": "not_available"
         },
         "result": {
           "winner": "",
@@ -473,9 +473,9 @@
         },
         "odds": {
           "format": "American",
-          "fighter_1": "304",
-          "fighter_2": "-390",
-          "status": "consensus_odds"
+          "fighter_1": "",
+          "fighter_2": "",
+          "status": "not_available"
         },
         "result": {
           "winner": "Cody Haddon",
@@ -522,9 +522,9 @@
         },
         "odds": {
           "format": "American",
-          "fighter_1": "-364",
-          "fighter_2": "287",
-          "status": "consensus_odds"
+          "fighter_1": "",
+          "fighter_2": "",
+          "status": "not_available"
         },
         "result": {
           "winner": "Junior Tafa",
@@ -589,9 +589,9 @@
         },
         "odds": {
           "format": "American",
-          "fighter_1": "137",
-          "fighter_2": "-162",
-          "status": "consensus_odds"
+          "fighter_1": "",
+          "fighter_2": "",
+          "status": "not_available"
         },
         "result": {
           "winner": "Michelle Montague",
@@ -638,9 +638,9 @@
         },
         "odds": {
           "format": "American",
-          "fighter_1": "-156",
-          "fighter_2": "132",
-          "status": "consensus_odds"
+          "fighter_1": "",
+          "fighter_2": "",
+          "status": "not_available"
         },
         "result": {
           "winner": "John Yannis",
@@ -696,9 +696,9 @@
         },
         "odds": {
           "format": "American",
-          "fighter_1": "234",
-          "fighter_2": "-289",
-          "status": "consensus_odds"
+          "fighter_1": "",
+          "fighter_2": "",
+          "status": "not_available"
         },
         "result": {
           "winner": "Angela Hill",
@@ -745,9 +745,9 @@
         },
         "odds": {
           "format": "American",
-          "fighter_1": "-215",
-          "fighter_2": "178",
-          "status": "consensus_odds"
+          "fighter_1": "",
+          "fighter_2": "",
+          "status": "not_available"
         },
         "result": {
           "winner": "Roque Conceição",
@@ -1832,7 +1832,7 @@
       "promotion": "UFC",
       "name": "UFC 336: Van vs Kape",
       "date": "2027-01-30",
-      "start_time": "2027-01-30T22:00:00.000Z",
+      "start_time": "2027-01-30T21:00:00.000Z",
       "location": "Toronto, ON, Canada",
       "venue": "Scotiabank Arena",
       "sport": "MMA",
@@ -1974,7 +1974,7 @@
           "odds": {
             "format": "American",
             "fighter_1": "-179",
-            "fighter_2": "144",
+            "fighter_2": "143",
             "status": "consensus_odds"
           }
         },
@@ -2261,9 +2261,9 @@
         }
       ],
       "schedule": {
-        "main_card_start_time": "2027-01-31T02:00:00.000Z",
-        "prelims_start_time": "2027-01-31T00:00:00.000Z",
-        "early_prelims_start_time": "2027-01-30T22:00:00.000Z",
+        "main_card_start_time": "2027-01-31T01:00:00.000Z",
+        "prelims_start_time": "2027-01-30T23:00:00.000Z",
+        "early_prelims_start_time": "2027-01-30T21:00:00.000Z",
         "timezone": "America/Toronto",
         "time_note": "Times are supplied by UFCalendar; check local broadcaster listings."
       }
