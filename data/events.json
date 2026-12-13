@@ -1,199 +1,240 @@
 {
   "latest_completed_event": {
-    "id": "ufc-fight-night-2026-12-05",
+    "id": "ufc-335-2026-12-13",
     "promotion": "UFC",
-    "name": "UFC Fight Night: Adesanya vs Kopylov",
-    "date": "2026-12-05",
-    "start_time": "2026-12-05T15:00:00.000Z",
-    "location": "Riyadh, Riyadh, Saudi Arabia",
-    "venue": "The Venue",
+    "name": "UFC 335: Oliveira vs Lopes",
+    "date": "2026-12-12",
+    "start_time": "2026-12-12T22:00:00.000Z",
+    "location": "Las Vegas, NV, United States",
+    "venue": "T-Mobile Arena",
     "sport": "MMA",
     "status": "completed",
     "fights": [
       {
-        "id": "95547",
+        "id": "93366",
         "card_position": "main_event",
-        "weight_class": "Middleweight",
+        "weight_class": "Lightweight",
         "title_fight": false,
         "fighter_1": {
-          "name": "Israel Adesanya",
-          "nickname": "The Last Stylebender",
-          "record": "24-6-0",
-          "country": "Nigeria",
-          "flag": "🇳🇬",
+          "name": "Charles Oliveira",
+          "nickname": "Do Bronxs",
+          "record": "37-12-0",
+          "country": "Brazil",
+          "flag": "🇧🇷",
           "rankings": [
             {
-              "division": "middleweight",
-              "rank": 13,
+              "division": "lightweight",
+              "rank": 3,
               "is_champion": false,
-              "movement": -4,
-              "nationality": "Nigeria",
-              "country_code": "NG"
+              "movement": 0,
+              "nationality": "Brazil",
+              "country_code": "BR"
             }
           ],
-          "image": "https://d33t2v9cbr12gb.cloudfront.net/commons/4967ccdfeee233426df77c9f5509f18615ccfff8fd5355b896684c4225871348.webp",
-          "dob": "1989-07-22",
+          "image": "https://d33t2v9cbr12gb.cloudfront.net/commons/0fc102ad743e47c77a4df4ddbc5136c036411dd5b108470daa54ace044daab06.webp",
+          "dob": "1989-10-17",
           "image_credit": {
-            "artist": "Ewornod",
-            "license": "CC BY-SA 4.0",
-            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-            "source_page": "https://commons.wikimedia.org/wiki/File:Israel_Adesanya_2014.jpg"
+            "artist": "Renan Silva",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source_page": "https://commons.wikimedia.org/wiki/File:Charles_Oliveira_do_Bronxs.jpg"
           },
-          "height": "6' 4\"",
-          "weight": "185 lbs"
+          "height": "5' 10\"",
+          "weight": "155 lbs"
         },
         "fighter_2": {
-          "name": "Roman Kopylov",
+          "name": "Diego Lopes",
           "nickname": "",
-          "record": "16-5-0",
+          "record": "29-8-0",
+          "country": "Brazil",
+          "flag": "🇧🇷",
+          "rankings": [
+            {
+              "division": "featherweight",
+              "rank": 1,
+              "is_champion": false,
+              "movement": 0,
+              "nationality": "Brazil",
+              "country_code": "BR"
+            }
+          ],
+          "image": "https://d33t2v9cbr12gb.cloudfront.net/commons/bf22491d2cfd83daae4c33d4d5080454f70a9859c0eafe79dcc637a4bdc6ac90.webp",
+          "dob": "1994-12-30",
+          "image_credit": {
+            "artist": "Sexto Round",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0",
+            "source_page": "https://commons.wikimedia.org/wiki/File:Diego_Lopes_2025.jpg"
+          },
+          "height": "5' 11\"",
+          "weight": "145 lbs"
+        },
+        "odds": {
+          "format": "American",
+          "fighter_1": "-155",
+          "fighter_2": "130",
+          "status": "consensus_odds"
+        },
+        "result": {
+          "winner": "Diego Lopes",
+          "winner_fighter_id": 111,
+          "method": "KO/TKO",
+          "method_normalized": "ko_tko",
+          "finish_detail": "Punches",
+          "round": 1,
+          "time": "0:58",
+          "time_seconds": 58,
+          "details": "Punch to Head At Distance"
+        }
+      },
+      {
+        "id": "93367",
+        "card_position": "main_card",
+        "weight_class": "Heavyweight",
+        "title_fight": false,
+        "fighter_1": {
+          "name": "Alex Pereira",
+          "nickname": "Poatan",
+          "record": "14-4-0",
+          "country": "Brazil",
+          "flag": "🇧🇷",
+          "rankings": [
+            {
+              "division": "light-heavyweight",
+              "rank": 4,
+              "is_champion": false,
+              "movement": 0,
+              "nationality": "Brazil",
+              "country_code": "BR"
+            },
+            {
+              "division": "mens-pound-for-pound",
+              "rank": 11,
+              "is_champion": false,
+              "movement": 0,
+              "nationality": "Brazil",
+              "country_code": "BR"
+            }
+          ],
+          "image": "https://d33t2v9cbr12gb.cloudfront.net/commons/5eea322677071ecd1e50dc6dd155626526b52c1d7acc7f6e5567d2a3136c6256.webp",
+          "dob": "1987-07-07",
+          "image_credit": {
+            "artist": "The White House",
+            "license": "Public domain",
+            "license_url": "",
+            "source_page": "https://commons.wikimedia.org/wiki/File:Alex_Pereira_in_the_Oval_Office_(while_President_Donald_J._Trump_is_holding_a_meeting_with_UFC_fighters).jpg"
+          },
+          "height": "6' 4\"",
+          "weight": "251 lbs"
+        },
+        "fighter_2": {
+          "name": "Sergei Pavlovich",
+          "nickname": "",
+          "record": "21-4-0",
           "country": "Russia",
           "flag": "🇷🇺",
           "rankings": [
             {
-              "division": "middleweight",
-              "rank": 10,
+              "division": "heavyweight",
+              "rank": 3,
               "is_champion": false,
               "movement": 0,
               "nationality": "Russia",
               "country_code": "RU"
             }
           ],
-          "image": "",
-          "dob": "1992-05-04",
-          "image_credit": null,
-          "height": "6' 0\"",
-          "weight": "185 lbs"
-        },
-        "odds": {
-          "format": "American",
-          "fighter_1": "",
-          "fighter_2": "",
-          "status": "not_available"
-        },
-        "result": {
-          "winner": "Roman Kopylov",
-          "winner_fighter_id": 19,
-          "method": "Decision - Unanimous",
-          "method_normalized": "decision_unanimous",
-          "finish_detail": "Unanimous",
-          "round": 5,
-          "time": "5:00",
-          "time_seconds": 300,
-          "details": "46 - 49. 47 - 48. 47 - 48."
-        }
-      },
-      {
-        "id": "93762",
-        "card_position": "main_card",
-        "weight_class": "Welterweight",
-        "title_fight": false,
-        "fighter_1": {
-          "name": "Ian Machado Garry",
-          "nickname": "The Future",
-          "record": "18-2-0",
-          "country": "Ireland",
-          "flag": "🇮🇪",
-          "rankings": [
-            {
-              "division": "welterweight",
-              "rank": 1,
-              "is_champion": false,
-              "movement": 0,
-              "nationality": "Ireland",
-              "country_code": "IE"
-            }
-          ],
-          "image": "https://d33t2v9cbr12gb.cloudfront.net/commons/ee9c27cceb4643442503c044aea6fe14424f10b966f668399ed636193b1c9eb4.webp",
-          "dob": "1997-11-17",
+          "image": "https://d33t2v9cbr12gb.cloudfront.net/commons/da253782a3cfbf1b1d9806214d45af9fd2fec52422b51a799d53f5c271745ccd.webp",
+          "dob": "1992-05-13",
           "image_credit": {
-            "artist": "Oisinvg",
-            "license": "CC BY-SA 4.0",
-            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-            "source_page": "https://commons.wikimedia.org/wiki/File:IanGarry.jpg"
+            "artist": "Страна FM",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0",
+            "source_page": "https://commons.wikimedia.org/wiki/File:SergeiPavlovich2018.png"
           },
           "height": "6' 3\"",
-          "weight": "170 lbs"
-        },
-        "fighter_2": {
-          "name": "Yaroslav Amosov",
-          "nickname": "",
-          "record": "30-2-0",
-          "country": "Ukraine",
-          "flag": "🇺🇦",
-          "rankings": [
-            {
-              "division": "welterweight",
-              "rank": 12,
-              "is_champion": false,
-              "movement": 0,
-              "nationality": "Ukraine",
-              "country_code": "UA"
-            }
-          ],
-          "image": "",
-          "dob": "1993-09-09",
-          "image_credit": null,
-          "height": "6' 0\"",
-          "weight": "170 lbs"
+          "weight": "257 lbs"
         },
         "odds": {
           "format": "American",
-          "fighter_1": "",
-          "fighter_2": "",
-          "status": "not_available"
+          "fighter_1": "148",
+          "fighter_2": "-176",
+          "status": "consensus_odds"
         },
         "result": {
-          "winner": "Ian Machado Garry",
-          "winner_fighter_id": 387,
+          "winner": "Alex Pereira",
+          "winner_fighter_id": 101,
           "method": "KO/TKO",
           "method_normalized": "ko_tko",
           "finish_detail": "Punches",
-          "round": 4,
-          "time": "3:48",
-          "time_seconds": 228,
-          "details": "Punches to Head On Ground"
+          "round": 2,
+          "time": "2:28",
+          "time_seconds": 148,
+          "details": "Punches to Head At Distance"
         }
       },
       {
-        "id": "94124",
+        "id": "93444",
         "card_position": "main_card",
-        "weight_class": "Featherweight",
+        "weight_class": "Flyweight",
         "title_fight": false,
         "fighter_1": {
-          "name": "Luke Riley",
-          "nickname": "",
-          "record": "15-0-0",
-          "country": "England",
-          "flag": "",
-          "rankings": [],
-          "image": "",
-          "dob": "1999-06-30",
-          "image_credit": null,
-          "height": "5' 9\"",
-          "weight": "145 lbs"
+          "name": "Brandon Moreno",
+          "nickname": "The Assassin Baby",
+          "record": "25-10-2",
+          "country": "Mexico",
+          "flag": "🇲🇽",
+          "rankings": [
+            {
+              "division": "flyweight",
+              "rank": 8,
+              "is_champion": false,
+              "movement": 0,
+              "nationality": "Mexico",
+              "country_code": "MX"
+            }
+          ],
+          "image": "https://d33t2v9cbr12gb.cloudfront.net/commons/a3f7d71775e6f1abbc4638d7046f959244becb8359703db20a6da82a24cabb21.webp",
+          "dob": "1993-12-07",
+          "image_credit": {
+            "artist": "DiarioMMA",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source_page": "https://commons.wikimedia.org/wiki/File:Brandon_Moreno_February_2021.jpg"
+          },
+          "height": "5' 7\"",
+          "weight": "125 lbs"
         },
         "fighter_2": {
-          "name": "Gabriel Santos",
-          "nickname": "Mosquitinho",
-          "record": "12-3-0",
-          "country": "Brazil",
-          "flag": "🇧🇷",
-          "rankings": [],
+          "name": "Charles Johnson",
+          "nickname": "Inner G",
+          "record": "20-10-0",
+          "country": "United States",
+          "flag": "🇺🇸",
+          "rankings": [
+            {
+              "division": "flyweight",
+              "rank": 14,
+              "is_champion": false,
+              "movement": 0,
+              "nationality": "United States",
+              "country_code": "US"
+            }
+          ],
           "image": "",
-          "dob": "1996-11-28",
+          "dob": "1991-01-10",
           "image_credit": null,
           "height": "5' 9\"",
-          "weight": "145 lbs"
+          "weight": "125 lbs"
         },
         "odds": {
           "format": "American",
-          "fighter_1": "",
-          "fighter_2": "",
-          "status": "not_available"
+          "fighter_1": "-252",
+          "fighter_2": "207",
+          "status": "consensus_odds"
         },
         "result": {
-          "winner": "Luke Riley",
-          "winner_fighter_id": 377,
+          "winner": "Brandon Moreno",
+          "winner_fighter_id": 362,
           "method": "Decision - Unanimous",
           "method_normalized": "decision_unanimous",
           "finish_detail": "Unanimous",
@@ -204,339 +245,464 @@
         }
       },
       {
-        "id": "93764",
+        "id": "95584",
         "card_position": "main_card",
-        "weight_class": "Welterweight",
+        "weight_class": "Catch Weight",
         "title_fight": false,
         "fighter_1": {
-          "name": "Levan Chokheli",
-          "nickname": "",
-          "record": "16-3-0",
-          "country": "Georgia",
-          "flag": "🇬🇪",
+          "name": "King Green",
+          "nickname": "King",
+          "record": "36-19-1",
+          "country": "United States",
+          "flag": "🇺🇸",
           "rankings": [],
           "image": "",
-          "dob": "1996-10-02",
+          "dob": "1986-09-09",
           "image_credit": null,
-          "height": "5' 11\"",
-          "weight": "170 lbs"
-        },
-        "fighter_2": {
-          "name": "Islam Dulatov",
-          "nickname": "The Ripper",
-          "record": "12-2-0",
-          "country": "Germany",
-          "flag": "🇩🇪",
-          "rankings": [],
-          "image": "",
-          "dob": "1998-08-02",
-          "image_credit": null,
-          "height": "6' 3\"",
-          "weight": "170 lbs"
-        },
-        "odds": {
-          "format": "American",
-          "fighter_1": "",
-          "fighter_2": "",
-          "status": "not_available"
-        },
-        "result": {
-          "winner": "Levan Chokheli",
-          "winner_fighter_id": 22100,
-          "method": "Decision - Split",
-          "method_normalized": "decision_split",
-          "finish_detail": "Split",
-          "round": 3,
-          "time": "5:00",
-          "time_seconds": 300,
-          "details": "29 - 28. 27 - 30. 28 - 29."
-        }
-      },
-      {
-        "id": "93765",
-        "card_position": "main_card",
-        "weight_class": "Lightweight",
-        "title_fight": false,
-        "fighter_1": {
-          "name": "Mairon Santos",
-          "nickname": "The Legend",
-          "record": "19-1-0",
-          "country": "Brazil",
-          "flag": "🇧🇷",
-          "rankings": [],
-          "image": "",
-          "dob": "2000-06-10",
-          "image_credit": null,
-          "height": "5' 7\"",
+          "height": "5' 10\"",
           "weight": "155 lbs"
         },
         "fighter_2": {
-          "name": "Akbar Abdullaev",
-          "nickname": "Bakal",
-          "record": "14-1-0",
-          "country": "Kyrgyzstan",
-          "flag": "🇰🇬",
+          "name": "Jared Gordon",
+          "nickname": "Flash",
+          "record": "22-10-0",
+          "country": "United States",
+          "flag": "🇺🇸",
           "rankings": [],
           "image": "",
-          "dob": "1997-09-21",
+          "dob": "1988-09-06",
           "image_credit": null,
           "height": "5' 9\"",
           "weight": "155 lbs"
         },
         "odds": {
           "format": "American",
-          "fighter_1": "",
-          "fighter_2": "",
-          "status": "not_available"
+          "fighter_1": "-222",
+          "fighter_2": "184",
+          "status": "consensus_odds"
         },
         "result": {
-          "winner": "Mairon Santos",
-          "winner_fighter_id": 306,
-          "method": "KO/TKO",
-          "method_normalized": "ko_tko",
-          "finish_detail": "Head Kick",
-          "round": 2,
-          "time": "0:44",
-          "time_seconds": 44,
-          "details": "Kick to Head At Distance"
+          "winner": "Jared Gordon",
+          "winner_fighter_id": 18,
+          "method": "Decision - Unanimous",
+          "method_normalized": "decision_unanimous",
+          "finish_detail": "Unanimous",
+          "round": 3,
+          "time": "5:00",
+          "time_seconds": 300,
+          "details": "27 - 29. 27 - 29. 27 - 29."
         }
       },
       {
-        "id": "93766",
+        "id": "95548",
         "card_position": "main_card",
         "weight_class": "Light Heavyweight",
         "title_fight": false,
         "fighter_1": {
-          "name": "Magomed Tuchalov",
-          "nickname": "Tiger",
-          "record": "8-0-0",
-          "country": "United Arab Emirates",
-          "flag": "🇦🇪",
+          "name": "Damian Pinas",
+          "nickname": "The Baba Yaga",
+          "record": "12-1-0",
+          "country": "Aruba",
+          "flag": "🇸🇷",
           "rankings": [],
           "image": "",
-          "dob": "1999-12-30",
-          "image_credit": null,
-          "height": "6' 3\"",
-          "weight": "205 lbs"
-        },
-        "fighter_2": {
-          "name": "Ion Cuțelaba",
-          "nickname": "The Hulk",
-          "record": "20-13-1",
-          "country": "Moldova",
-          "flag": "🇲🇩",
-          "rankings": [],
-          "image": "",
-          "dob": "1993-12-14",
+          "dob": "2002-03-12",
           "image_credit": null,
           "height": "6' 1\"",
-          "weight": "205 lbs"
+          "weight": "185 lbs"
+        },
+        "fighter_2": {
+          "name": "Christopher Ewert",
+          "nickname": "El Tanke",
+          "record": "9-3-0",
+          "country": "Chile",
+          "flag": "🇨🇱",
+          "rankings": [],
+          "image": "",
+          "dob": "1993-09-06",
+          "image_credit": null,
+          "height": "6' 1\"",
+          "weight": "185 lbs"
         },
         "odds": {
           "format": "American",
-          "fighter_1": "",
-          "fighter_2": "",
-          "status": "not_available"
+          "fighter_1": "-1112",
+          "fighter_2": "689",
+          "status": "consensus_odds"
         },
         "result": {
-          "winner": "Magomed Tuchalov",
-          "winner_fighter_id": 11127,
-          "method": "Decision - Split",
-          "method_normalized": "decision_split",
-          "finish_detail": "Split",
-          "round": 3,
-          "time": "5:00",
-          "time_seconds": 300,
-          "details": "28 - 29. 29 - 28. 28 - 29."
+          "winner": "Damian Pinas",
+          "winner_fighter_id": 458,
+          "method": "KO/TKO",
+          "method_normalized": "ko_tko",
+          "finish_detail": "Punches",
+          "round": 1,
+          "time": "2:31",
+          "time_seconds": 151,
+          "details": "Punch to Head At Distance"
         }
       },
       {
-        "id": "93768",
+        "id": "93848",
         "card_position": "prelim",
-        "weight_class": "Light Heavyweight",
+        "weight_class": "Bantamweight",
         "title_fight": false,
         "fighter_1": {
-          "name": "Uran Satybaldiev",
-          "nickname": "Gorilla",
-          "record": "11-1-0",
-          "country": "Kyrgyzstan",
-          "flag": "🇰🇬",
+          "name": "Kyler Phillips",
+          "nickname": "The Matrix",
+          "record": "12-6-0",
+          "country": "United States",
+          "flag": "🇺🇸",
           "rankings": [],
           "image": "",
-          "dob": "1994-08-10",
+          "dob": "1995-06-12",
+          "image_credit": null,
+          "height": "5' 8\"",
+          "weight": "135 lbs"
+        },
+        "fighter_2": {
+          "name": "Ethyn Ewing",
+          "nickname": "The Professor Finesser",
+          "record": "11-2-0",
+          "country": "United States",
+          "flag": "🇺🇸",
+          "rankings": [],
+          "image": "",
+          "dob": "1996-02-19",
+          "image_credit": null,
+          "height": "5' 6\"",
+          "weight": "135 lbs"
+        },
+        "odds": {
+          "format": "American",
+          "fighter_1": "217",
+          "fighter_2": "-266",
+          "status": "consensus_odds"
+        },
+        "result": {
+          "winner": "Ethyn Ewing",
+          "winner_fighter_id": 392,
+          "method": "Decision - Unanimous",
+          "method_normalized": "decision_unanimous",
+          "finish_detail": "Unanimous",
+          "round": 3,
+          "time": "5:00",
+          "time_seconds": 300,
+          "details": "28 - 29. 28 - 29. 27 - 30."
+        }
+      },
+      {
+        "id": "94734",
+        "card_position": "prelim",
+        "weight_class": "Lightweight",
+        "title_fight": false,
+        "fighter_1": {
+          "name": "Chase Hooper",
+          "nickname": "The Dream",
+          "record": "17-5-1",
+          "country": "United States",
+          "flag": "🇺🇸",
+          "rankings": [],
+          "image": "",
+          "dob": "1999-09-13",
+          "image_credit": null,
+          "height": "6' 1\"",
+          "weight": "155 lbs"
+        },
+        "fighter_2": {
+          "name": "Chris Padilla",
+          "nickname": "Taco",
+          "record": "18-6-1",
+          "country": "United States",
+          "flag": "🇺🇸",
+          "rankings": [],
+          "image": "",
+          "dob": "1995-09-14",
+          "image_credit": null,
+          "height": "5' 9\"",
+          "weight": "155 lbs"
+        },
+        "odds": {
+          "format": "American",
+          "fighter_1": "147",
+          "fighter_2": "-175",
+          "status": "consensus_odds"
+        },
+        "result": {
+          "winner": "",
+          "winner_fighter_id": null,
+          "method": "Could Not Continue",
+          "method_normalized": "no_contest",
+          "finish_detail": "",
+          "round": 2,
+          "time": "1:28",
+          "time_seconds": 88,
+          "details": "Low Blows by Hooper"
+        }
+      },
+      {
+        "id": "94735",
+        "card_position": "prelim",
+        "weight_class": "Bantamweight",
+        "title_fight": false,
+        "fighter_1": {
+          "name": "Chris Gutierrez",
+          "nickname": "El Guapo",
+          "record": "22-8-2",
+          "country": "United States",
+          "flag": "🇺🇸",
+          "rankings": [],
+          "image": "",
+          "dob": "1991-04-22",
+          "image_credit": null,
+          "height": "5' 9\"",
+          "weight": "135 lbs"
+        },
+        "fighter_2": {
+          "name": "Cody Haddon",
+          "nickname": "",
+          "record": "10-1-0",
+          "country": "Australia",
+          "flag": "🇦🇺",
+          "rankings": [],
+          "image": "",
+          "dob": "1998-09-08",
+          "image_credit": null,
+          "height": "5' 7\"",
+          "weight": "135 lbs"
+        },
+        "odds": {
+          "format": "American",
+          "fighter_1": "304",
+          "fighter_2": "-390",
+          "status": "consensus_odds"
+        },
+        "result": {
+          "winner": "Cody Haddon",
+          "winner_fighter_id": 70,
+          "method": "Submission",
+          "method_normalized": "submission",
+          "finish_detail": "Rear-Naked Choke",
+          "round": 2,
+          "time": "1:36",
+          "time_seconds": 96,
+          "details": "Rear Naked Choke"
+        }
+      },
+      {
+        "id": "93487",
+        "card_position": "prelim",
+        "weight_class": "Catch Weight",
+        "title_fight": false,
+        "fighter_1": {
+          "name": "Quentin Pasley",
+          "nickname": "",
+          "record": "4-1-0",
+          "country": "United States",
+          "flag": "🇺🇸",
+          "rankings": [],
+          "image": "",
+          "dob": "2001-10-15",
           "image_credit": null,
           "height": "6' 4\"",
           "weight": "205 lbs"
         },
         "fighter_2": {
-          "name": "Ivan Gnizditskiy",
-          "nickname": "Samurai",
-          "record": "7-1-0",
-          "country": "Russia",
-          "flag": "🇷🇺",
+          "name": "Junior Tafa",
+          "nickname": "The Juggernaut",
+          "record": "8-6-0",
+          "country": "New Zealand",
+          "flag": "🇳🇿",
           "rankings": [],
           "image": "",
-          "dob": "1996-05-10",
+          "dob": "1996-09-21",
           "image_credit": null,
-          "height": "6' 1\"",
+          "height": "6' 3\"",
           "weight": "205 lbs"
         },
         "odds": {
           "format": "American",
-          "fighter_1": "",
-          "fighter_2": "",
-          "status": "not_available"
+          "fighter_1": "-364",
+          "fighter_2": "287",
+          "status": "consensus_odds"
         },
         "result": {
-          "winner": "Uran Satybaldiev",
-          "winner_fighter_id": 143,
+          "winner": "Junior Tafa",
+          "winner_fighter_id": 322,
           "method": "KO/TKO",
           "method_normalized": "ko_tko",
           "finish_detail": "Punches",
-          "round": 2,
-          "time": "4:03",
-          "time_seconds": 243,
-          "details": "Punches to Head On Ground"
+          "round": 1,
+          "time": "3:54",
+          "time_seconds": 234,
+          "details": "Punch to Head At Distance"
         }
       },
       {
-        "id": "93772",
-        "card_position": "prelim",
-        "weight_class": "Bantamweight",
+        "id": "94146",
+        "card_position": "early_prelim",
+        "weight_class": "Women's Bantamweight",
         "title_fight": false,
         "fighter_1": {
-          "name": "Abdul Hussein",
-          "nickname": "King",
-          "record": "17-2-0",
-          "country": "Finland",
-          "flag": "🇫🇮",
-          "rankings": [],
+          "name": "Jacqueline Cavalcanti",
+          "nickname": "The Nightmare",
+          "record": "10-3-0",
+          "country": "Portugal",
+          "flag": "🇵🇹",
+          "rankings": [
+            {
+              "division": "womens-bantamweight",
+              "rank": 9,
+              "is_champion": false,
+              "movement": 0,
+              "nationality": "Portugal",
+              "country_code": "PT"
+            }
+          ],
           "image": "",
-          "dob": "1997-08-02",
+          "dob": "1997-08-29",
           "image_credit": null,
-          "height": "5' 7\"",
+          "height": "5' 8\"",
           "weight": "135 lbs"
         },
         "fighter_2": {
-          "name": "Hecher Sosa",
-          "nickname": "Guanche Warrior",
-          "record": "15-2-0",
-          "country": "Spain",
-          "flag": "🇪🇸",
-          "rankings": [],
+          "name": "Michelle Montague",
+          "nickname": "The Wild One",
+          "record": "9-0-0",
+          "country": "New Zealand",
+          "flag": "🇳🇿",
+          "rankings": [
+            {
+              "division": "womens-bantamweight",
+              "rank": 11,
+              "is_champion": false,
+              "movement": 0,
+              "nationality": "New Zealand",
+              "country_code": "NZ"
+            }
+          ],
           "image": "",
-          "dob": "1995-08-25",
+          "dob": "1993-11-25",
           "image_credit": null,
           "height": "5' 9\"",
           "weight": "135 lbs"
         },
         "odds": {
           "format": "American",
-          "fighter_1": "",
-          "fighter_2": "",
-          "status": "not_available"
+          "fighter_1": "137",
+          "fighter_2": "-162",
+          "status": "consensus_odds"
         },
         "result": {
-          "winner": "Abdul Hussein",
-          "winner_fighter_id": 13875,
-          "method": "Decision - Unanimous",
-          "method_normalized": "decision_unanimous",
-          "finish_detail": "Unanimous",
-          "round": 3,
-          "time": "5:00",
-          "time_seconds": 300,
-          "details": "28 - 29. 28 - 29. 28 - 29."
+          "winner": "Michelle Montague",
+          "winner_fighter_id": 218,
+          "method": "Could Not Continue",
+          "method_normalized": "no_contest",
+          "finish_detail": "",
+          "round": 2,
+          "time": "2:20",
+          "time_seconds": 140,
+          "details": "Kimura Standing (Technical Submission)"
         }
       },
       {
-        "id": "94125",
-        "card_position": "prelim",
-        "weight_class": "Lightweight",
+        "id": "95569",
+        "card_position": "early_prelim",
+        "weight_class": "Featherweight",
         "title_fight": false,
         "fighter_1": {
-          "name": "Mateusz Rębecki",
-          "nickname": "",
-          "record": "21-6-0",
-          "country": "Poland",
-          "flag": "🇵🇱",
+          "name": "Malcolm Wellmaker",
+          "nickname": "The Machine",
+          "record": "10-4-0",
+          "country": "United States",
+          "flag": "🇺🇸",
           "rankings": [],
           "image": "",
-          "dob": "1992-10-03",
-          "image_credit": null,
-          "height": "5' 7\"",
-          "weight": "155 lbs"
-        },
-        "fighter_2": {
-          "name": "Elves Brener",
-          "nickname": "",
-          "record": "18-6-0",
-          "country": "Brazil",
-          "flag": "🇧🇷",
-          "rankings": [],
-          "image": "",
-          "dob": "1997-09-27",
+          "dob": "1994-06-04",
           "image_credit": null,
           "height": "5' 10\"",
-          "weight": "155 lbs"
+          "weight": "145 lbs"
+        },
+        "fighter_2": {
+          "name": "John Yannis",
+          "nickname": "",
+          "record": "11-5-0",
+          "country": "United States",
+          "flag": "🇺🇸",
+          "rankings": [],
+          "image": "",
+          "dob": "1994-07-07",
+          "image_credit": null,
+          "height": "5' 7\"",
+          "weight": "145 lbs"
         },
         "odds": {
           "format": "American",
-          "fighter_1": "",
-          "fighter_2": "",
-          "status": "not_available"
+          "fighter_1": "-156",
+          "fighter_2": "132",
+          "status": "consensus_odds"
         },
         "result": {
-          "winner": "Elves Brener",
-          "winner_fighter_id": 2765,
-          "method": "KO/TKO",
-          "method_normalized": "ko_tko",
-          "finish_detail": "Punches",
-          "round": 2,
-          "time": "4:01",
-          "time_seconds": 241,
-          "details": "Punches to Head From Back Control"
+          "winner": "John Yannis",
+          "winner_fighter_id": 543,
+          "method": "Decision - Split",
+          "method_normalized": "decision_split",
+          "finish_detail": "Split",
+          "round": 3,
+          "time": "5:00",
+          "time_seconds": 300,
+          "details": "28 - 29. 29 - 28. 28 - 29."
         }
       },
       {
-        "id": "93771",
-        "card_position": "prelim",
-        "weight_class": "Middleweight",
+        "id": "95585",
+        "card_position": "early_prelim",
+        "weight_class": "Women's Strawweight",
         "title_fight": false,
         "fighter_1": {
-          "name": "Modestino Rodrigues",
-          "nickname": "The Slenderman",
-          "record": "8-2-0",
-          "country": "Brazil",
-          "flag": "🇧🇷",
-          "rankings": [],
+          "name": "Angela Hill",
+          "nickname": "Overkill",
+          "record": "20-16-0",
+          "country": "United States",
+          "flag": "🇺🇸",
+          "rankings": [
+            {
+              "division": "womens-strawweight",
+              "rank": 14,
+              "is_champion": false,
+              "movement": 0,
+              "nationality": "United States",
+              "country_code": "US"
+            }
+          ],
           "image": "",
-          "dob": "2003-10-09",
+          "dob": "1985-01-12",
           "image_credit": null,
-          "height": "6' 3\"",
-          "weight": "185 lbs"
+          "height": "5' 3\"",
+          "weight": "115 lbs"
         },
         "fighter_2": {
-          "name": "Matthieu Duclos",
-          "nickname": "",
-          "record": "12-3-0",
-          "country": "France",
-          "flag": "🇫🇷",
+          "name": "Shanelle Dyer",
+          "nickname": "The Nightmare",
+          "record": "8-2-0",
+          "country": "England",
+          "flag": "",
           "rankings": [],
           "image": "",
-          "dob": "1995-04-04",
+          "dob": "2001-04-23",
           "image_credit": null,
-          "height": "6' 3\"",
-          "weight": "185 lbs"
+          "height": "5' 6\"",
+          "weight": "115 lbs"
         },
         "odds": {
           "format": "American",
-          "fighter_1": "",
-          "fighter_2": "",
-          "status": "not_available"
+          "fighter_1": "234",
+          "fighter_2": "-289",
+          "status": "consensus_odds"
         },
         "result": {
-          "winner": "Matthieu Duclos",
-          "winner_fighter_id": 32933,
+          "winner": "Angela Hill",
+          "winner_fighter_id": 73,
           "method": "Decision - Unanimous",
           "method_normalized": "decision_unanimous",
           "finish_detail": "Unanimous",
@@ -547,839 +713,64 @@
         }
       },
       {
-        "id": "93767",
-        "card_position": "prelim",
+        "id": "94147",
+        "card_position": "early_prelim",
         "weight_class": "Flyweight",
         "title_fight": false,
         "fighter_1": {
-          "name": "Bruno Silva",
-          "nickname": "Bulldog",
-          "record": "15-10-2",
-          "country": "Brazil",
-          "flag": "🇧🇷",
-          "rankings": [],
-          "image": "",
-          "dob": "1990-03-16",
-          "image_credit": null,
-          "height": "5' 4\"",
-          "weight": "125 lbs"
-        },
-        "fighter_2": {
-          "name": "Jafel Filho",
-          "nickname": "Pastor",
-          "record": "18-5-0",
-          "country": "Brazil",
-          "flag": "🇧🇷",
-          "rankings": [],
-          "image": "",
-          "dob": "1993-05-05",
-          "image_credit": null,
-          "height": "5' 7\"",
-          "weight": "125 lbs"
-        },
-        "odds": {
-          "format": "American",
-          "fighter_1": "",
-          "fighter_2": "",
-          "status": "not_available"
-        },
-        "result": {
-          "winner": "Jafel Filho",
-          "winner_fighter_id": 170,
-          "method": "Submission",
-          "method_normalized": "submission",
-          "finish_detail": "Triangle Choke",
-          "round": 1,
-          "time": "3:23",
-          "time_seconds": 203,
-          "details": "Triangle Choke From Bottom Guard"
-        }
-      },
-      {
-        "id": "93770",
-        "card_position": "prelim",
-        "weight_class": "Bantamweight",
-        "title_fight": false,
-        "fighter_1": {
-          "name": "Pavel Andrusca",
-          "nickname": "",
-          "record": "10-0-0",
-          "country": "Moldova",
-          "flag": "🇲🇩",
-          "rankings": [],
-          "image": "",
-          "dob": "2002-05-08",
-          "image_credit": null,
-          "height": "5' 7\"",
-          "weight": "135 lbs"
-        },
-        "fighter_2": {
-          "name": "Mehemmedeli Osmanli",
-          "nickname": "The Ineffable",
+          "name": "Roque Conceição",
+          "nickname": "Moreira Junior",
           "record": "13-3-0",
-          "country": "Azerbaijan",
-          "flag": "🇦🇿",
-          "rankings": [],
-          "image": "",
-          "dob": "2004-08-05",
-          "image_credit": null,
-          "height": "",
-          "weight": "135 lbs"
-        },
-        "odds": {
-          "format": "American",
-          "fighter_1": "",
-          "fighter_2": "",
-          "status": "not_available"
-        },
-        "result": {
-          "winner": "Pavel Andrusca",
-          "winner_fighter_id": 13256,
-          "method": "Decision - Split",
-          "method_normalized": "decision_split",
-          "finish_detail": "Split",
-          "round": 3,
-          "time": "5:00",
-          "time_seconds": 300,
-          "details": "28 - 29. 29 - 28. 28 - 29."
-        }
-      },
-      {
-        "id": "93769",
-        "card_position": "prelim",
-        "weight_class": "Middleweight",
-        "title_fight": false,
-        "fighter_1": {
-          "name": "Marco Tulio",
-          "nickname": "Matuto",
-          "record": "14-4-0",
           "country": "Brazil",
           "flag": "🇧🇷",
           "rankings": [],
           "image": "",
-          "dob": "1994-06-13",
+          "dob": "1999-10-27",
           "image_credit": null,
-          "height": "6' 0\"",
-          "weight": "185 lbs"
+          "height": "5' 5\"",
+          "weight": "125 lbs"
         },
         "fighter_2": {
-          "name": "JunYong Park",
-          "nickname": "The Iron Turtle",
-          "record": "20-7-0",
-          "country": "South Korea",
-          "flag": "🇰🇷",
+          "name": "Nilson Rojas",
+          "nickname": "El Rayo",
+          "record": "9-2-0",
+          "country": "Peru",
+          "flag": "🇵🇪",
           "rankings": [],
           "image": "",
-          "dob": "1991-02-27",
+          "dob": "1999-04-21",
           "image_credit": null,
-          "height": "5' 10\"",
-          "weight": "185 lbs"
+          "height": "5' 6\"",
+          "weight": "125 lbs"
         },
         "odds": {
           "format": "American",
-          "fighter_1": "",
-          "fighter_2": "",
-          "status": "not_available"
+          "fighter_1": "-215",
+          "fighter_2": "178",
+          "status": "consensus_odds"
         },
         "result": {
-          "winner": "JunYong Park",
-          "winner_fighter_id": 439,
-          "method": "Decision - Split",
-          "method_normalized": "decision_split",
-          "finish_detail": "Split",
-          "round": 3,
-          "time": "5:00",
-          "time_seconds": 300,
-          "details": "28 - 29. 29 - 28. 28 - 29."
-        }
-      },
-      {
-        "id": "94736",
-        "card_position": "prelim",
-        "weight_class": "Middleweight",
-        "title_fight": false,
-        "fighter_1": {
-          "name": "Anvarbek Daniyalbekov",
-          "nickname": "The Destroyer",
-          "record": "15-1-0",
-          "country": "Russia",
-          "flag": "🇷🇺",
-          "rankings": [],
-          "image": "",
-          "dob": "1995-05-27",
-          "image_credit": null,
-          "height": "5' 10\"",
-          "weight": "185 lbs"
-        },
-        "fighter_2": {
-          "name": "Robert Bryczek",
-          "nickname": "",
-          "record": "18-9-0",
-          "country": "Poland",
-          "flag": "🇵🇱",
-          "rankings": [],
-          "image": "",
-          "dob": "1990-07-04",
-          "image_credit": null,
-          "height": "6' 0\"",
-          "weight": "185 lbs"
-        },
-        "odds": {
-          "format": "American",
-          "fighter_1": "",
-          "fighter_2": "",
-          "status": "not_available"
-        },
-        "result": {
-          "winner": "Anvarbek Daniyalbekov",
-          "winner_fighter_id": 10601,
+          "winner": "Roque Conceição",
+          "winner_fighter_id": 31848,
           "method": "Decision - Unanimous",
           "method_normalized": "decision_unanimous",
           "finish_detail": "Unanimous",
           "round": 3,
           "time": "5:00",
           "time_seconds": 300,
-          "details": "27 - 30. 27 - 30. 26 - 30."
+          "details": "27 - 30. 27 - 29. 27 - 29."
         }
       }
     ],
     "schedule": {
-      "main_card_start_time": "2026-12-05T18:00:00.000Z",
-      "prelims_start_time": "2026-12-05T15:00:00.000Z",
-      "early_prelims_start_time": null,
-      "timezone": "Asia/Riyadh",
+      "main_card_start_time": "2026-12-13T02:00:00.000Z",
+      "prelims_start_time": "2026-12-13T00:00:00.000Z",
+      "early_prelims_start_time": "2026-12-12T22:00:00.000Z",
+      "timezone": "America/Los_Angeles",
       "time_note": "Times are supplied by UFCalendar; check local broadcaster listings."
     }
   },
   "events": [
-    {
-      "id": "ufc-335-2026-12-13",
-      "promotion": "UFC",
-      "name": "UFC 335: Oliveira vs Lopes",
-      "date": "2026-12-12",
-      "start_time": "2026-12-12T22:00:00.000Z",
-      "location": "Las Vegas, NV, United States",
-      "venue": "T-Mobile Arena",
-      "sport": "MMA",
-      "status": "announced",
-      "fights": [
-        {
-          "id": "93366",
-          "card_position": "main_event",
-          "weight_class": "Lightweight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "Charles Oliveira",
-            "nickname": "Do Bronxs",
-            "record": "37-11-0",
-            "country": "Brazil",
-            "flag": "🇧🇷",
-            "rankings": [
-              {
-                "division": "lightweight",
-                "rank": 3,
-                "is_champion": false,
-                "movement": 0,
-                "nationality": "Brazil",
-                "country_code": "BR"
-              }
-            ],
-            "image": "https://d33t2v9cbr12gb.cloudfront.net/commons/0fc102ad743e47c77a4df4ddbc5136c036411dd5b108470daa54ace044daab06.webp",
-            "dob": "1989-10-17",
-            "image_credit": {
-              "artist": "Renan Silva",
-              "license": "CC0",
-              "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-              "source_page": "https://commons.wikimedia.org/wiki/File:Charles_Oliveira_do_Bronxs.jpg"
-            },
-            "height": "5' 10\"",
-            "weight": "155 lbs"
-          },
-          "fighter_2": {
-            "name": "Diego Lopes",
-            "nickname": "",
-            "record": "28-8-0",
-            "country": "Brazil",
-            "flag": "🇧🇷",
-            "rankings": [
-              {
-                "division": "featherweight",
-                "rank": 1,
-                "is_champion": false,
-                "movement": 0,
-                "nationality": "Brazil",
-                "country_code": "BR"
-              }
-            ],
-            "image": "https://d33t2v9cbr12gb.cloudfront.net/commons/bf22491d2cfd83daae4c33d4d5080454f70a9859c0eafe79dcc637a4bdc6ac90.webp",
-            "dob": "1994-12-30",
-            "image_credit": {
-              "artist": "Sexto Round",
-              "license": "CC BY 3.0",
-              "license_url": "https://creativecommons.org/licenses/by/3.0",
-              "source_page": "https://commons.wikimedia.org/wiki/File:Diego_Lopes_2025.jpg"
-            },
-            "height": "5' 11\"",
-            "weight": "145 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "-155",
-            "fighter_2": "130",
-            "status": "consensus_odds"
-          }
-        },
-        {
-          "id": "93367",
-          "card_position": "main_card",
-          "weight_class": "Heavyweight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "Alex Pereira",
-            "nickname": "Poatan",
-            "record": "13-4-0",
-            "country": "Brazil",
-            "flag": "🇧🇷",
-            "rankings": [
-              {
-                "division": "light-heavyweight",
-                "rank": 4,
-                "is_champion": false,
-                "movement": 0,
-                "nationality": "Brazil",
-                "country_code": "BR"
-              },
-              {
-                "division": "mens-pound-for-pound",
-                "rank": 11,
-                "is_champion": false,
-                "movement": 0,
-                "nationality": "Brazil",
-                "country_code": "BR"
-              }
-            ],
-            "image": "https://d33t2v9cbr12gb.cloudfront.net/commons/5eea322677071ecd1e50dc6dd155626526b52c1d7acc7f6e5567d2a3136c6256.webp",
-            "dob": "1987-07-07",
-            "image_credit": {
-              "artist": "The White House",
-              "license": "Public domain",
-              "license_url": "",
-              "source_page": "https://commons.wikimedia.org/wiki/File:Alex_Pereira_in_the_Oval_Office_(while_President_Donald_J._Trump_is_holding_a_meeting_with_UFC_fighters).jpg"
-            },
-            "height": "6' 4\"",
-            "weight": "251 lbs"
-          },
-          "fighter_2": {
-            "name": "Sergei Pavlovich",
-            "nickname": "",
-            "record": "21-3-0",
-            "country": "Russia",
-            "flag": "🇷🇺",
-            "rankings": [
-              {
-                "division": "heavyweight",
-                "rank": 3,
-                "is_champion": false,
-                "movement": 0,
-                "nationality": "Russia",
-                "country_code": "RU"
-              }
-            ],
-            "image": "https://d33t2v9cbr12gb.cloudfront.net/commons/da253782a3cfbf1b1d9806214d45af9fd2fec52422b51a799d53f5c271745ccd.webp",
-            "dob": "1992-05-13",
-            "image_credit": {
-              "artist": "Страна FM",
-              "license": "CC BY 3.0",
-              "license_url": "https://creativecommons.org/licenses/by/3.0",
-              "source_page": "https://commons.wikimedia.org/wiki/File:SergeiPavlovich2018.png"
-            },
-            "height": "6' 3\"",
-            "weight": "257 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "148",
-            "fighter_2": "-176",
-            "status": "consensus_odds"
-          }
-        },
-        {
-          "id": "93444",
-          "card_position": "main_card",
-          "weight_class": "Flyweight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "Brandon Moreno",
-            "nickname": "The Assassin Baby",
-            "record": "24-10-2",
-            "country": "Mexico",
-            "flag": "🇲🇽",
-            "rankings": [
-              {
-                "division": "flyweight",
-                "rank": 8,
-                "is_champion": false,
-                "movement": 0,
-                "nationality": "Mexico",
-                "country_code": "MX"
-              }
-            ],
-            "image": "https://d33t2v9cbr12gb.cloudfront.net/commons/a3f7d71775e6f1abbc4638d7046f959244becb8359703db20a6da82a24cabb21.webp",
-            "dob": "1993-12-07",
-            "image_credit": {
-              "artist": "DiarioMMA",
-              "license": "CC BY-SA 4.0",
-              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-              "source_page": "https://commons.wikimedia.org/wiki/File:Brandon_Moreno_February_2021.jpg"
-            },
-            "height": "5' 7\"",
-            "weight": "125 lbs"
-          },
-          "fighter_2": {
-            "name": "Charles Johnson",
-            "nickname": "Inner G",
-            "record": "20-9-0",
-            "country": "United States",
-            "flag": "🇺🇸",
-            "rankings": [
-              {
-                "division": "flyweight",
-                "rank": 14,
-                "is_champion": false,
-                "movement": 0,
-                "nationality": "United States",
-                "country_code": "US"
-              }
-            ],
-            "image": "",
-            "dob": "1991-01-10",
-            "image_credit": null,
-            "height": "5' 9\"",
-            "weight": "125 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "-252",
-            "fighter_2": "207",
-            "status": "consensus_odds"
-          }
-        },
-        {
-          "id": "95584",
-          "card_position": "main_card",
-          "weight_class": "Catch Weight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "King Green",
-            "nickname": "King",
-            "record": "36-18-1",
-            "country": "United States",
-            "flag": "🇺🇸",
-            "rankings": [],
-            "image": "",
-            "dob": "1986-09-09",
-            "image_credit": null,
-            "height": "5' 10\"",
-            "weight": "155 lbs"
-          },
-          "fighter_2": {
-            "name": "Jared Gordon",
-            "nickname": "Flash",
-            "record": "21-10-0",
-            "country": "United States",
-            "flag": "🇺🇸",
-            "rankings": [],
-            "image": "",
-            "dob": "1988-09-06",
-            "image_credit": null,
-            "height": "5' 9\"",
-            "weight": "155 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "-222",
-            "fighter_2": "184",
-            "status": "consensus_odds"
-          }
-        },
-        {
-          "id": "95548",
-          "card_position": "main_card",
-          "weight_class": "Light Heavyweight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "Damian Pinas",
-            "nickname": "The Baba Yaga",
-            "record": "11-1-0",
-            "country": "Aruba",
-            "flag": "🇸🇷",
-            "rankings": [],
-            "image": "",
-            "dob": "2002-03-12",
-            "image_credit": null,
-            "height": "6' 1\"",
-            "weight": "185 lbs"
-          },
-          "fighter_2": {
-            "name": "Christopher Ewert",
-            "nickname": "El Tanke",
-            "record": "9-2-0",
-            "country": "Chile",
-            "flag": "🇨🇱",
-            "rankings": [],
-            "image": "",
-            "dob": "1993-09-06",
-            "image_credit": null,
-            "height": "6' 1\"",
-            "weight": "185 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "-1112",
-            "fighter_2": "689",
-            "status": "consensus_odds"
-          }
-        },
-        {
-          "id": "93848",
-          "card_position": "prelim",
-          "weight_class": "Bantamweight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "Kyler Phillips",
-            "nickname": "The Matrix",
-            "record": "12-5-0",
-            "country": "United States",
-            "flag": "🇺🇸",
-            "rankings": [],
-            "image": "",
-            "dob": "1995-06-12",
-            "image_credit": null,
-            "height": "5' 8\"",
-            "weight": "135 lbs"
-          },
-          "fighter_2": {
-            "name": "Ethyn Ewing",
-            "nickname": "The Professor Finesser",
-            "record": "10-2-0",
-            "country": "United States",
-            "flag": "🇺🇸",
-            "rankings": [],
-            "image": "",
-            "dob": "1996-02-19",
-            "image_credit": null,
-            "height": "5' 6\"",
-            "weight": "135 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "217",
-            "fighter_2": "-266",
-            "status": "consensus_odds"
-          }
-        },
-        {
-          "id": "94734",
-          "card_position": "prelim",
-          "weight_class": "Lightweight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "Chase Hooper",
-            "nickname": "The Dream",
-            "record": "17-5-1",
-            "country": "United States",
-            "flag": "🇺🇸",
-            "rankings": [],
-            "image": "",
-            "dob": "1999-09-13",
-            "image_credit": null,
-            "height": "6' 1\"",
-            "weight": "155 lbs"
-          },
-          "fighter_2": {
-            "name": "Chris Padilla",
-            "nickname": "Taco",
-            "record": "18-6-1",
-            "country": "United States",
-            "flag": "🇺🇸",
-            "rankings": [],
-            "image": "",
-            "dob": "1995-09-14",
-            "image_credit": null,
-            "height": "5' 9\"",
-            "weight": "155 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "147",
-            "fighter_2": "-175",
-            "status": "consensus_odds"
-          }
-        },
-        {
-          "id": "94735",
-          "card_position": "prelim",
-          "weight_class": "Bantamweight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "Chris Gutierrez",
-            "nickname": "El Guapo",
-            "record": "22-7-2",
-            "country": "United States",
-            "flag": "🇺🇸",
-            "rankings": [],
-            "image": "",
-            "dob": "1991-04-22",
-            "image_credit": null,
-            "height": "5' 9\"",
-            "weight": "135 lbs"
-          },
-          "fighter_2": {
-            "name": "Cody Haddon",
-            "nickname": "",
-            "record": "9-1-0",
-            "country": "Australia",
-            "flag": "🇦🇺",
-            "rankings": [],
-            "image": "",
-            "dob": "1998-09-08",
-            "image_credit": null,
-            "height": "5' 7\"",
-            "weight": "135 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "304",
-            "fighter_2": "-390",
-            "status": "consensus_odds"
-          }
-        },
-        {
-          "id": "93487",
-          "card_position": "prelim",
-          "weight_class": "Catch Weight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "Quentin Pasley",
-            "nickname": "",
-            "record": "4-0-0",
-            "country": "United States",
-            "flag": "🇺🇸",
-            "rankings": [],
-            "image": "",
-            "dob": "2001-10-15",
-            "image_credit": null,
-            "height": "6' 4\"",
-            "weight": "205 lbs"
-          },
-          "fighter_2": {
-            "name": "Junior Tafa",
-            "nickname": "The Juggernaut",
-            "record": "7-6-0",
-            "country": "New Zealand",
-            "flag": "🇳🇿",
-            "rankings": [],
-            "image": "",
-            "dob": "1996-09-21",
-            "image_credit": null,
-            "height": "6' 3\"",
-            "weight": "205 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "-364",
-            "fighter_2": "287",
-            "status": "consensus_odds"
-          }
-        },
-        {
-          "id": "94146",
-          "card_position": "early_prelim",
-          "weight_class": "Women's Bantamweight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "Jacqueline Cavalcanti",
-            "nickname": "The Nightmare",
-            "record": "10-2-0",
-            "country": "Portugal",
-            "flag": "🇵🇹",
-            "rankings": [
-              {
-                "division": "womens-bantamweight",
-                "rank": 9,
-                "is_champion": false,
-                "movement": 0,
-                "nationality": "Portugal",
-                "country_code": "PT"
-              }
-            ],
-            "image": "",
-            "dob": "1997-08-29",
-            "image_credit": null,
-            "height": "5' 8\"",
-            "weight": "135 lbs"
-          },
-          "fighter_2": {
-            "name": "Michelle Montague",
-            "nickname": "The Wild One",
-            "record": "8-0-0",
-            "country": "New Zealand",
-            "flag": "🇳🇿",
-            "rankings": [
-              {
-                "division": "womens-bantamweight",
-                "rank": 11,
-                "is_champion": false,
-                "movement": 0,
-                "nationality": "New Zealand",
-                "country_code": "NZ"
-              }
-            ],
-            "image": "",
-            "dob": "1993-11-25",
-            "image_credit": null,
-            "height": "5' 9\"",
-            "weight": "135 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "137",
-            "fighter_2": "-162",
-            "status": "consensus_odds"
-          }
-        },
-        {
-          "id": "95569",
-          "card_position": "early_prelim",
-          "weight_class": "Featherweight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "Malcolm Wellmaker",
-            "nickname": "The Machine",
-            "record": "10-3-0",
-            "country": "United States",
-            "flag": "🇺🇸",
-            "rankings": [],
-            "image": "",
-            "dob": "1994-06-04",
-            "image_credit": null,
-            "height": "5' 10\"",
-            "weight": "145 lbs"
-          },
-          "fighter_2": {
-            "name": "John Yannis",
-            "nickname": "",
-            "record": "10-5-0",
-            "country": "United States",
-            "flag": "🇺🇸",
-            "rankings": [],
-            "image": "",
-            "dob": "1994-07-07",
-            "image_credit": null,
-            "height": "5' 7\"",
-            "weight": "145 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "-156",
-            "fighter_2": "132",
-            "status": "consensus_odds"
-          }
-        },
-        {
-          "id": "95585",
-          "card_position": "early_prelim",
-          "weight_class": "Women's Strawweight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "Angela Hill",
-            "nickname": "Overkill",
-            "record": "19-16-0",
-            "country": "United States",
-            "flag": "🇺🇸",
-            "rankings": [
-              {
-                "division": "womens-strawweight",
-                "rank": 14,
-                "is_champion": false,
-                "movement": 0,
-                "nationality": "United States",
-                "country_code": "US"
-              }
-            ],
-            "image": "",
-            "dob": "1985-01-12",
-            "image_credit": null,
-            "height": "5' 3\"",
-            "weight": "115 lbs"
-          },
-          "fighter_2": {
-            "name": "Shanelle Dyer",
-            "nickname": "The Nightmare",
-            "record": "8-1-0",
-            "country": "England",
-            "flag": "",
-            "rankings": [],
-            "image": "",
-            "dob": "2001-04-23",
-            "image_credit": null,
-            "height": "5' 6\"",
-            "weight": "115 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "234",
-            "fighter_2": "-289",
-            "status": "consensus_odds"
-          }
-        },
-        {
-          "id": "94147",
-          "card_position": "early_prelim",
-          "weight_class": "Flyweight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "Roque Conceição",
-            "nickname": "Moreira Junior",
-            "record": "12-3-0",
-            "country": "Brazil",
-            "flag": "🇧🇷",
-            "rankings": [],
-            "image": "",
-            "dob": "1999-10-27",
-            "image_credit": null,
-            "height": "5' 5\"",
-            "weight": "125 lbs"
-          },
-          "fighter_2": {
-            "name": "Nilson Rojas",
-            "nickname": "El Rayo",
-            "record": "9-1-0",
-            "country": "Peru",
-            "flag": "🇵🇪",
-            "rankings": [],
-            "image": "",
-            "dob": "1999-04-21",
-            "image_credit": null,
-            "height": "5' 6\"",
-            "weight": "125 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "-215",
-            "fighter_2": "178",
-            "status": "consensus_odds"
-          }
-        }
-      ],
-      "schedule": {
-        "main_card_start_time": "2026-12-13T02:00:00.000Z",
-        "prelims_start_time": "2026-12-13T00:00:00.000Z",
-        "early_prelims_start_time": "2026-12-12T22:00:00.000Z",
-        "timezone": "America/Los_Angeles",
-        "time_note": "Times are supplied by UFCalendar; check local broadcaster listings."
-      }
-    },
     {
       "id": "ufc-fight-night-2027-01-17",
       "promotion": "UFC",

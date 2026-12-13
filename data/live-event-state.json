@@ -862,5 +862,217 @@
         }
       }
     }
+  },
+  "ufc-335-2026-12-13": {
+    "fighters": {
+      "charles-oliveira": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 37,
+          "losses": 11,
+          "draws": 0
+        }
+      },
+      "diego-lopes": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 28,
+          "losses": 8,
+          "draws": 0
+        }
+      },
+      "alex-pereira": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 13,
+          "losses": 4,
+          "draws": 0
+        }
+      },
+      "sergei-pavlovich": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 21,
+          "losses": 3,
+          "draws": 0
+        }
+      },
+      "brandon-moreno": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 24,
+          "losses": 10,
+          "draws": 2
+        }
+      },
+      "charles-johnson": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 20,
+          "losses": 9,
+          "draws": 0
+        }
+      },
+      "king-green": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 36,
+          "losses": 18,
+          "draws": 1
+        }
+      },
+      "jared-gordon": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 21,
+          "losses": 10,
+          "draws": 0
+        }
+      },
+      "damian-pinas": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 11,
+          "losses": 1,
+          "draws": 0
+        }
+      },
+      "christopher-ewert": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 9,
+          "losses": 2,
+          "draws": 0
+        }
+      },
+      "kyler-phillips": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 12,
+          "losses": 5,
+          "draws": 0
+        }
+      },
+      "ethyn-ewing": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 10,
+          "losses": 2,
+          "draws": 0
+        }
+      },
+      "chase-hooper": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 17,
+          "losses": 5,
+          "draws": 1
+        }
+      },
+      "chris-padilla": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 18,
+          "losses": 6,
+          "draws": 1
+        }
+      },
+      "chris-gutierrez": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 22,
+          "losses": 7,
+          "draws": 2
+        }
+      },
+      "cody-haddon": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 9,
+          "losses": 1,
+          "draws": 0
+        }
+      },
+      "quentin-pasley": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 4,
+          "losses": 0,
+          "draws": 0
+        }
+      },
+      "junior-tafa": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 7,
+          "losses": 6,
+          "draws": 0
+        }
+      },
+      "jacqueline-cavalcanti": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 10,
+          "losses": 2,
+          "draws": 0
+        }
+      },
+      "michelle-montague": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 8,
+          "losses": 0,
+          "draws": 0
+        }
+      },
+      "malcolm-wellmaker": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 10,
+          "losses": 3,
+          "draws": 0
+        }
+      },
+      "john-yannis": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 10,
+          "losses": 5,
+          "draws": 0
+        }
+      },
+      "angela-hill": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 19,
+          "losses": 16,
+          "draws": 0
+        }
+      },
+      "shanelle-dyer": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 8,
+          "losses": 1,
+          "draws": 0
+        }
+      },
+      "roque-conceicao": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 12,
+          "losses": 3,
+          "draws": 0
+        }
+      },
+      "nilson-rojas": {
+        "record_key": "pro_mma",
+        "base": {
+          "wins": 9,
+          "losses": 1,
+          "draws": 0
+        }
+      }
+    }
   }
 }
