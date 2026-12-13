@@ -596,9 +596,9 @@
         "result": {
           "winner": "Michelle Montague",
           "winner_fighter_id": 218,
-          "method": "Could Not Continue",
-          "method_normalized": "no_contest",
-          "finish_detail": "",
+          "method": "Submission",
+          "method_normalized": "submission",
+          "finish_detail": "Kimura",
           "round": 2,
           "time": "2:20",
           "time_seconds": 140,
@@ -1973,7 +1973,7 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-179",
+            "fighter_1": "-178",
             "fighter_2": "143",
             "status": "consensus_odds"
           }
@@ -2853,15 +2853,128 @@
       "promotion": "UFC",
       "name": "UFC 337",
       "date": "2027-02-20",
-      "start_time": "2027-02-20T20:00:00.000Z",
+      "start_time": "2027-02-20T23:00:00.000Z",
       "location": "Orlando, FL, United States",
       "venue": "Kia Center",
       "sport": "MMA",
       "status": "announced",
-      "fights": [],
+      "fights": [
+        {
+          "id": "95655",
+          "card_position": "main_event",
+          "weight_class": "Middleweight",
+          "title_fight": true,
+          "fighter_1": {
+            "name": "Sean Strickland",
+            "nickname": "",
+            "record": "31-7-0",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [
+              {
+                "division": "mens-pound-for-pound",
+                "rank": 7,
+                "is_champion": false,
+                "movement": 0,
+                "nationality": "United States",
+                "country_code": "US"
+              },
+              {
+                "division": "middleweight",
+                "rank": 0,
+                "is_champion": true,
+                "movement": 0,
+                "nationality": "United States",
+                "country_code": "US"
+              }
+            ],
+            "image": "https://d33t2v9cbr12gb.cloudfront.net/commons/94a1f0f55f3af9b7b4f28faf741e56110a1a33a34a4032fed46dd2dbc412f8a5.webp",
+            "dob": "1991-02-27",
+            "image_credit": {
+              "artist": "MMAnytt",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Sean_Strickland_at_UFN_200.png"
+            },
+            "height": "6' 1\"",
+            "weight": "185 lbs"
+          },
+          "fighter_2": {
+            "name": "Nassourdine Imavov",
+            "nickname": "The Sniper",
+            "record": "17-4-0",
+            "country": "France",
+            "flag": "🇫🇷",
+            "rankings": [
+              {
+                "division": "middleweight",
+                "rank": 3,
+                "is_champion": false,
+                "movement": 0,
+                "nationality": "France",
+                "country_code": "FR"
+              }
+            ],
+            "image": "",
+            "dob": "1996-03-01",
+            "image_credit": null,
+            "height": "6' 3\"",
+            "weight": "185 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "",
+            "fighter_2": "",
+            "status": "not_available"
+          }
+        },
+        {
+          "id": "95656",
+          "card_position": "main_card",
+          "weight_class": "Welterweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "Jorge Masvidal",
+            "nickname": "Gamebred",
+            "record": "35-17-0",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [],
+            "image": "https://d33t2v9cbr12gb.cloudfront.net/commons/cd21e34f57ede2e0806e377bf92104f97b4739d3c682cc3662816482cb0ff187.webp",
+            "dob": "1984-11-12",
+            "image_credit": {
+              "artist": "Miami Beach Police Department",
+              "license": "Public domain",
+              "license_url": "",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Jorge_Masvidal_2022.png"
+            },
+            "height": "5' 11\"",
+            "weight": "170 lbs"
+          },
+          "fighter_2": {
+            "name": "Mike Perry",
+            "nickname": "",
+            "record": "",
+            "country": "",
+            "flag": "",
+            "rankings": [],
+            "image": "",
+            "dob": "",
+            "image_credit": null,
+            "height": "",
+            "weight": ""
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "",
+            "fighter_2": "",
+            "status": "not_available"
+          }
+        }
+      ],
       "schedule": {
-        "main_card_start_time": "2027-02-20T22:00:00.000Z",
-        "prelims_start_time": "2027-02-20T20:00:00.000Z",
+        "main_card_start_time": "2027-02-21T01:00:00.000Z",
+        "prelims_start_time": "2027-02-20T23:00:00.000Z",
         "early_prelims_start_time": null,
         "timezone": "America/New_York",
         "time_note": "Times are supplied by UFCalendar; check local broadcaster listings."

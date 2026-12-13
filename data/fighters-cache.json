@@ -44586,5 +44586,603 @@
       "source": "native"
     },
     "_cache_updated_at": "2026-12-10T23:44:51.673Z"
+  },
+  "sean-strickland": {
+    "id": 2,
+    "slug": "sean-strickland",
+    "name": "Sean Strickland",
+    "nickname": null,
+    "nationality": "United States",
+    "country_code": "US",
+    "second_nationality": null,
+    "height_inches": 73,
+    "weight_lbs": 185,
+    "reach_inches": 76,
+    "stance": "Orthodox",
+    "dob": "1991-02-27",
+    "team": "Xtreme Couture",
+    "birthplace": "United States",
+    "roster": [
+      {
+        "org": "ufc",
+        "status": "active",
+        "since": null,
+        "checked_at": "2026-12-13T03:40:54.480Z"
+      }
+    ],
+    "aliases": [],
+    "records": {
+      "pro_mma": {
+        "value": "31-7-0",
+        "wins": 31,
+        "losses": 7,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "pro-mma"
+      },
+      "pro_submission_grappling": {
+        "value": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "pro-submission-grappling"
+      },
+      "ufc": {
+        "value": "18-7-0",
+        "wins": 18,
+        "losses": 7,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "ufc-stats",
+        "scope": "ufc-only"
+      }
+    },
+    "stats": {
+      "values": {
+        "slpm": 5.98,
+        "str_acc": 0.43,
+        "sapm": 4.53,
+        "str_def": 0.61,
+        "td_avg": 0.66,
+        "td_acc": 0.62,
+        "td_def": 0.69,
+        "sub_avg": 0.1
+      },
+      "slpm": "5.98",
+      "str_acc": "43%",
+      "sapm": "4.53",
+      "str_def": "61%",
+      "td_avg": "0.66",
+      "td_acc": "62%",
+      "td_def": "69%",
+      "sub_avg": "0.1",
+      "basis": {
+        "bouts": 25,
+        "orgs": [
+          "ufc"
+        ],
+        "source": "ufcalendar",
+        "scope": "pro-mma"
+      }
+    },
+    "career_stats": [
+      {
+        "scope": "pro-mma",
+        "source": "public-records",
+        "record": "31-7-0",
+        "slpm": "5.98",
+        "str_acc": "43%",
+        "sapm": "4.53",
+        "str_def": "61%",
+        "td_avg": "0.66",
+        "td_acc": "62%",
+        "td_def": "69%",
+        "sub_avg": "0.1"
+      },
+      {
+        "scope": "pro-submission-grappling",
+        "source": "public-records",
+        "record": "0-1",
+        "slpm": null,
+        "str_acc": null,
+        "sapm": null,
+        "str_def": null,
+        "td_avg": null,
+        "td_acc": null,
+        "td_def": null,
+        "sub_avg": null
+      },
+      {
+        "scope": "ufc-only",
+        "source": "ufc-stats",
+        "record": "18-7-0",
+        "slpm": "5.98",
+        "str_acc": "43%",
+        "sapm": "4.53",
+        "str_def": "61%",
+        "td_avg": "0.66",
+        "td_acc": "62%",
+        "td_def": "69%",
+        "sub_avg": "0.1"
+      }
+    ],
+    "power_index": {
+      "rating": 1842,
+      "peak": 1876,
+      "peak_at": "2016-06-05T02:00:00.000Z",
+      "peak_date": "2016-06-05",
+      "fights_rated": 38,
+      "last_fought_at": "2026-05-09T21:00:00.000Z",
+      "last_fought_date": "2026-05-09"
+    },
+    "images": [
+      {
+        "url": "https://d33t2v9cbr12gb.cloudfront.net/commons/94a1f0f55f3af9b7b4f28faf741e56110a1a33a34a4032fed46dd2dbc412f8a5.webp",
+        "width": 450,
+        "height": 646,
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "MMAnytt",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Sean_Strickland_at_UFN_200.png"
+      },
+      {
+        "url": "https://d33t2v9cbr12gb.cloudfront.net/commons/42bf6eeb788f9ff2315c7d5c7dd46ef4b90c9096a7f6c803449e4ca3a8dc1e5a.webp",
+        "width": 442,
+        "height": 608,
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "artist": "MMAnytt",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Sean_Strickland_2022.jpg"
+      }
+    ],
+    "next_fight": {
+      "fight_id": 95655,
+      "event_id": 3608,
+      "event_title": "UFC 337",
+      "event_slug": "ufc-337-2027-02-20",
+      "org_slug": "ufc",
+      "date": "2027-02-20",
+      "opponent_id": 252,
+      "opponent_name": "Nassourdine Imavov",
+      "opponent_slug": "nassourdine-imavov",
+      "result": null,
+      "method": null,
+      "round": null,
+      "time": null,
+      "weight_class": "Middleweight",
+      "is_title": true,
+      "sport": "mma",
+      "source": "native"
+    },
+    "last_fight": {
+      "fight_id": 66050,
+      "event_id": 12,
+      "event_title": "UFC 328: Chimaev vs Strickland",
+      "event_slug": "ufc-328-2026-05-09",
+      "org_slug": "ufc",
+      "date": "2026-05-09",
+      "opponent_id": 1,
+      "opponent_name": "Khamzat Chimaev",
+      "opponent_slug": "khamzat-chimaev",
+      "result": "win",
+      "method": "Decision - Split",
+      "round": 5,
+      "time": "5:00",
+      "weight_class": "Middleweight",
+      "is_title": true,
+      "sport": "mma",
+      "source": "native"
+    },
+    "_cache_updated_at": "2026-12-13T22:31:08.921Z"
+  },
+  "nassourdine-imavov": {
+    "id": 252,
+    "slug": "nassourdine-imavov",
+    "name": "Nassourdine Imavov",
+    "nickname": "The Sniper",
+    "nationality": "France",
+    "country_code": "FR",
+    "second_nationality": null,
+    "height_inches": 75,
+    "weight_lbs": 185,
+    "reach_inches": 75,
+    "stance": "Orthodox",
+    "dob": "1996-03-01",
+    "team": "MMA Factory",
+    "birthplace": "Dagestan, Russia",
+    "roster": [
+      {
+        "org": "ufc",
+        "status": "active",
+        "since": null,
+        "checked_at": "2026-12-13T04:16:17.730Z"
+      }
+    ],
+    "aliases": [],
+    "records": {
+      "pro_mma": {
+        "value": "17-4-0",
+        "wins": 17,
+        "losses": 4,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "pro-mma"
+      },
+      "ufc": {
+        "value": "9-2-0 (1 NC)",
+        "wins": 9,
+        "losses": 2,
+        "draws": 0,
+        "no_contests": 1,
+        "source": "ufc-stats",
+        "scope": "ufc-only"
+      }
+    },
+    "stats": {
+      "values": {
+        "slpm": 4.28,
+        "str_acc": 0.55,
+        "sapm": 3.17,
+        "str_def": 0.59,
+        "td_avg": 0.74,
+        "td_acc": 0.32,
+        "td_def": 0.81,
+        "sub_avg": 1
+      },
+      "slpm": "4.28",
+      "str_acc": "55%",
+      "sapm": "3.17",
+      "str_def": "59%",
+      "td_avg": "0.74",
+      "td_acc": "32%",
+      "td_def": "81%",
+      "sub_avg": "1.0",
+      "basis": {
+        "bouts": 12,
+        "orgs": [
+          "ufc"
+        ],
+        "source": "ufcalendar",
+        "scope": "pro-mma"
+      }
+    },
+    "career_stats": [
+      {
+        "scope": "pro-mma",
+        "source": "public-records",
+        "record": "17-4-0",
+        "slpm": "4.28",
+        "str_acc": "55%",
+        "sapm": "3.17",
+        "str_def": "59%",
+        "td_avg": "0.74",
+        "td_acc": "32%",
+        "td_def": "81%",
+        "sub_avg": "1.0"
+      },
+      {
+        "scope": "ufc-only",
+        "source": "ufc-stats",
+        "record": "9-2-0 (1 NC)",
+        "slpm": "4.28",
+        "str_acc": "55%",
+        "sapm": "3.17",
+        "str_def": "59%",
+        "td_avg": "0.74",
+        "td_acc": "32%",
+        "td_def": "81%",
+        "sub_avg": "1.0"
+      }
+    ],
+    "power_index": {
+      "rating": 1864,
+      "peak": 1864,
+      "peak_at": "2025-09-06T16:00:00.000Z",
+      "peak_date": "2025-09-06",
+      "fights_rated": 21,
+      "last_fought_at": "2025-09-06T16:00:00.000Z",
+      "last_fought_date": "2025-09-06"
+    },
+    "images": [],
+    "next_fight": {
+      "fight_id": 95655,
+      "event_id": 3608,
+      "event_title": "UFC 337",
+      "event_slug": "ufc-337-2027-02-20",
+      "org_slug": "ufc",
+      "date": "2027-02-20",
+      "opponent_id": 2,
+      "opponent_name": "Sean Strickland",
+      "opponent_slug": "sean-strickland",
+      "result": null,
+      "method": null,
+      "round": null,
+      "time": null,
+      "weight_class": "Middleweight",
+      "is_title": true,
+      "sport": "mma",
+      "source": "native"
+    },
+    "last_fight": {
+      "fight_id": 60471,
+      "event_id": 15,
+      "event_title": "UFC Fight Night: Imavov vs Borralho",
+      "event_slug": "ufc-fight-night-2025-09-06",
+      "org_slug": "ufc",
+      "date": "2025-09-06",
+      "opponent_id": 253,
+      "opponent_name": "Caio Borralho",
+      "opponent_slug": "caio-borralho",
+      "result": "win",
+      "method": "Decision - Unanimous",
+      "round": 5,
+      "time": "5:00",
+      "weight_class": "Middleweight",
+      "is_title": false,
+      "sport": "mma",
+      "source": "native"
+    },
+    "_cache_updated_at": "2026-12-13T22:31:15.249Z"
+  },
+  "jorge-masvidal": {
+    "id": 1108,
+    "slug": "jorge-masvidal",
+    "name": "Jorge Masvidal",
+    "nickname": "Gamebred",
+    "nationality": "United States",
+    "country_code": "US",
+    "second_nationality": null,
+    "height_inches": 71,
+    "weight_lbs": 170,
+    "reach_inches": 74,
+    "stance": "Orthodox",
+    "dob": "1984-11-12",
+    "team": "American Top Team",
+    "birthplace": "Miami, Florida, United States",
+    "roster": [
+      {
+        "org": "ufc",
+        "status": "retired",
+        "since": null,
+        "checked_at": "2026-12-13T03:55:20.166Z"
+      }
+    ],
+    "aliases": [],
+    "records": {
+      "pro_boxing": {
+        "value": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "pro-boxing"
+      },
+      "pro_mma": {
+        "value": "35-17-0",
+        "wins": 35,
+        "losses": 17,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "pro-mma"
+      },
+      "pro_submission_grappling": {
+        "value": "0-0-1",
+        "wins": 0,
+        "losses": 0,
+        "draws": 1,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "pro-submission-grappling"
+      },
+      "ufc": {
+        "value": "12-10-0",
+        "wins": 12,
+        "losses": 10,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "ufc-stats",
+        "scope": "ufc-only"
+      }
+    },
+    "stats": {
+      "values": {
+        "slpm": 3.98,
+        "str_acc": 0.49,
+        "sapm": 3.07,
+        "str_def": 0.57,
+        "td_avg": 0.87,
+        "td_acc": 0.53,
+        "td_def": 0.7,
+        "sub_avg": 0.4
+      },
+      "slpm": "3.98",
+      "str_acc": "49%",
+      "sapm": "3.07",
+      "str_def": "57%",
+      "td_avg": "0.87",
+      "td_acc": "53%",
+      "td_def": "70%",
+      "sub_avg": "0.4",
+      "basis": {
+        "bouts": 22,
+        "orgs": [
+          "ufc"
+        ],
+        "source": "ufcalendar",
+        "scope": "pro-mma"
+      }
+    },
+    "career_stats": [
+      {
+        "scope": "pro-boxing",
+        "source": "public-records",
+        "record": "0-1",
+        "slpm": null,
+        "str_acc": null,
+        "sapm": null,
+        "str_def": null,
+        "td_avg": null,
+        "td_acc": null,
+        "td_def": null,
+        "sub_avg": null
+      },
+      {
+        "scope": "pro-mma",
+        "source": "public-records",
+        "record": "35-17-0",
+        "slpm": "3.98",
+        "str_acc": "49%",
+        "sapm": "3.07",
+        "str_def": "57%",
+        "td_avg": "0.87",
+        "td_acc": "53%",
+        "td_def": "70%",
+        "sub_avg": "0.4"
+      },
+      {
+        "scope": "pro-submission-grappling",
+        "source": "public-records",
+        "record": "0-0-1",
+        "slpm": null,
+        "str_acc": null,
+        "sapm": null,
+        "str_def": null,
+        "td_avg": null,
+        "td_acc": null,
+        "td_def": null,
+        "sub_avg": null
+      },
+      {
+        "scope": "ufc-only",
+        "source": "ufc-stats",
+        "record": "12-10-0",
+        "slpm": "3.98",
+        "str_acc": "49%",
+        "sapm": "3.07",
+        "str_def": "57%",
+        "td_avg": "0.87",
+        "td_acc": "53%",
+        "td_def": "70%",
+        "sub_avg": "0.4"
+      }
+    ],
+    "power_index": {
+      "rating": 1795,
+      "peak": 1847,
+      "peak_at": "2017-01-28T20:30:00.000Z",
+      "peak_date": "2017-01-28",
+      "fights_rated": 52,
+      "last_fought_at": "2023-04-08T22:00:00.000Z",
+      "last_fought_date": "2023-04-08"
+    },
+    "images": [
+      {
+        "url": "https://d33t2v9cbr12gb.cloudfront.net/commons/cd21e34f57ede2e0806e377bf92104f97b4739d3c682cc3662816482cb0ff187.webp",
+        "width": 1673,
+        "height": 1175,
+        "license": "Public domain",
+        "license_url": null,
+        "artist": "Miami Beach Police Department",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Jorge_Masvidal_2022.png"
+      },
+      {
+        "url": "https://d33t2v9cbr12gb.cloudfront.net/commons/23915c31c635dd5e6490072d71da81bf758c1b5634caff2f246b8488e5d2bd0e.webp",
+        "width": 812,
+        "height": 1048,
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "artist": "Chamatkar Sandhu",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Jorge_Masvidal_2023.jpg"
+      }
+    ],
+    "next_fight": {
+      "fight_id": 95656,
+      "event_id": 3608,
+      "event_title": "UFC 337",
+      "event_slug": "ufc-337-2027-02-20",
+      "org_slug": "ufc",
+      "date": "2027-02-20",
+      "opponent_id": 311870,
+      "opponent_name": "Mike Perry",
+      "opponent_slug": "mike-perry-3",
+      "result": null,
+      "method": null,
+      "round": null,
+      "time": null,
+      "weight_class": "Welterweight",
+      "is_title": false,
+      "sport": "mma",
+      "source": "native"
+    },
+    "last_fight": {
+      "fight_id": 53827,
+      "event_id": 618,
+      "event_title": "UFC 287: Pereira vs Adesanya 2",
+      "event_slug": "ufc-287-2023-04-08",
+      "org_slug": "ufc",
+      "date": "2023-04-08",
+      "opponent_id": 569,
+      "opponent_name": "Gilbert Burns",
+      "opponent_slug": "gilbert-burns",
+      "result": "loss",
+      "method": "Decision - Unanimous",
+      "round": 3,
+      "time": "5:00",
+      "weight_class": "Welterweight",
+      "is_title": false,
+      "sport": "mma",
+      "source": "native"
+    },
+    "_cache_updated_at": "2026-12-13T22:31:21.748Z"
+  },
+  "mike-perry-3": {
+    "id": 311870,
+    "slug": "mike-perry-3",
+    "name": "Mike Perry",
+    "nickname": null,
+    "nationality": null,
+    "country_code": null,
+    "second_nationality": null,
+    "height_inches": null,
+    "weight_lbs": null,
+    "reach_inches": null,
+    "stance": null,
+    "dob": null,
+    "team": null,
+    "birthplace": null,
+    "roster": [],
+    "aliases": [],
+    "records": {},
+    "stats": null,
+    "career_stats": [],
+    "power_index": null,
+    "images": [],
+    "next_fight": {
+      "fight_id": 95656,
+      "event_id": 3608,
+      "event_title": "UFC 337",
+      "event_slug": "ufc-337-2027-02-20",
+      "org_slug": "ufc",
+      "date": "2027-02-20",
+      "opponent_id": 1108,
+      "opponent_name": "Jorge Masvidal",
+      "opponent_slug": "jorge-masvidal",
+      "result": null,
+      "method": null,
+      "round": null,
+      "time": null,
+      "weight_class": "Welterweight",
+      "is_title": false,
+      "sport": "mma",
+      "source": "native"
+    },
+    "last_fight": null,
+    "_cache_updated_at": "2026-12-13T22:31:28.248Z"
   }
 }

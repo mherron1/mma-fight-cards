@@ -2847,5 +2847,49 @@
     "fullBodySource": "ESPN (temporary)",
     "espnId": "5204226",
     "matchStatus": "matched"
+  },
+  "sean-strickland": {
+    "id": 2,
+    "slug": "sean-strickland",
+    "name": "Sean Strickland",
+    "headshot": "https://a.espncdn.com/combiner/i?img=/i/headshots/mma/players/full/3093653.png&w=600&h=436",
+    "headshotSource": "ESPN Combiner (temporary)",
+    "fullBody": "https://a.espncdn.com/i/headshots/mma/players/full/3093653.png",
+    "fullBodySource": "ESPN (temporary)",
+    "espnId": "3093653",
+    "matchStatus": "matched"
+  },
+  "nassourdine-imavov": {
+    "id": 252,
+    "slug": "nassourdine-imavov",
+    "name": "Nassourdine Imavov",
+    "headshot": "https://a.espncdn.com/combiner/i?img=/i/headshots/mma/players/full/4690539.png&w=600&h=436",
+    "headshotSource": "ESPN Combiner (temporary)",
+    "fullBody": "https://a.espncdn.com/i/headshots/mma/players/full/4690539.png",
+    "fullBodySource": "ESPN (temporary)",
+    "espnId": "4690539",
+    "matchStatus": "matched"
+  },
+  "jorge-masvidal": {
+    "id": 1108,
+    "slug": "jorge-masvidal",
+    "name": "Jorge Masvidal",
+    "headshot": "https://a.espncdn.com/combiner/i?img=/i/headshots/mma/players/full/2500857.png&w=600&h=436",
+    "headshotSource": "ESPN Combiner (temporary)",
+    "fullBody": "https://a.espncdn.com/i/headshots/mma/players/full/2500857.png",
+    "fullBodySource": "ESPN (temporary)",
+    "espnId": "2500857",
+    "matchStatus": "matched"
+  },
+  "mike-perry-3": {
+    "id": 311870,
+    "slug": "mike-perry-3",
+    "name": "Mike Perry",
+    "headshot": null,
+    "headshotSource": null,
+    "fullBody": null,
+    "fullBodySource": null,
+    "espnId": null,
+    "matchStatus": "not-found"
   }
 }
