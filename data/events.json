@@ -901,49 +901,6 @@
           }
         },
         {
-          "id": "93875",
-          "card_position": "main_card",
-          "weight_class": "Welterweight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "Geoff Neal",
-            "nickname": "Handz of Steel",
-            "record": "16-8-0",
-            "country": "United States",
-            "flag": "🇺🇸",
-            "rankings": [],
-            "image": "https://d33t2v9cbr12gb.cloudfront.net/commons/339ec3fe54912f6bce31533d53d75f533cef7d3e9ec216cd7b16dd02e0aa04aa.webp",
-            "dob": "1990-08-28",
-            "image_credit": {
-              "artist": "MMAnytt",
-              "license": "CC BY 3.0",
-              "license_url": "https://creativecommons.org/licenses/by/3.0",
-              "source_page": "https://commons.wikimedia.org/wiki/File:Geoff_Neal_at_UFC_228.jpg"
-            },
-            "height": "5' 11\"",
-            "weight": "170 lbs"
-          },
-          "fighter_2": {
-            "name": "Chris Curtis",
-            "nickname": "Action-Man",
-            "record": "32-13-0",
-            "country": "United States",
-            "flag": "🇺🇸",
-            "rankings": [],
-            "image": "",
-            "dob": "1987-07-15",
-            "image_credit": null,
-            "height": "5' 10\"",
-            "weight": "170 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "",
-            "fighter_2": "",
-            "status": "not_available"
-          }
-        },
-        {
           "id": "93825",
           "card_position": "main_card",
           "weight_class": "Welterweight",
@@ -982,149 +939,40 @@
           }
         },
         {
-          "id": "93876",
+          "id": "93875",
           "card_position": "main_card",
-          "weight_class": "Heavyweight",
+          "weight_class": "Welterweight",
           "title_fight": false,
           "fighter_1": {
-            "name": "Ryan Spann",
-            "nickname": "Superman",
-            "record": "24-12-0",
+            "name": "Geoff Neal",
+            "nickname": "Handz of Steel",
+            "record": "16-8-0",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [],
+            "image": "https://d33t2v9cbr12gb.cloudfront.net/commons/339ec3fe54912f6bce31533d53d75f533cef7d3e9ec216cd7b16dd02e0aa04aa.webp",
+            "dob": "1990-08-28",
+            "image_credit": {
+              "artist": "MMAnytt",
+              "license": "CC BY 3.0",
+              "license_url": "https://creativecommons.org/licenses/by/3.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Geoff_Neal_at_UFC_228.jpg"
+            },
+            "height": "5' 11\"",
+            "weight": "170 lbs"
+          },
+          "fighter_2": {
+            "name": "Chris Curtis",
+            "nickname": "Action-Man",
+            "record": "32-13-0",
             "country": "United States",
             "flag": "🇺🇸",
             "rankings": [],
             "image": "",
-            "dob": "1991-08-24",
+            "dob": "1987-07-15",
             "image_credit": null,
-            "height": "6' 5\"",
-            "weight": "264 lbs"
-          },
-          "fighter_2": {
-            "name": "Louie Sutherland",
-            "nickname": "Vanilla Gorilla",
-            "record": "11-6-0",
-            "country": "Scotland",
-            "flag": "",
-            "rankings": [],
-            "image": "",
-            "dob": "1994-02-08",
-            "image_credit": null,
-            "height": "6' 3\"",
-            "weight": "258 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "",
-            "fighter_2": "",
-            "status": "not_available"
-          }
-        },
-        {
-          "id": "93877",
-          "card_position": "main_card",
-          "weight_class": "Heavyweight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "Kennedy Nzechukwu",
-            "nickname": "Chosen",
-            "record": "14-7-1",
-            "country": "Nigeria",
-            "flag": "🇳🇬",
-            "rankings": [],
-            "image": "",
-            "dob": "1992-06-13",
-            "image_credit": null,
-            "height": "6' 5\"",
-            "weight": "244 lbs"
-          },
-          "fighter_2": {
-            "name": "Elisha Ellison",
-            "nickname": "The Snack Panther",
-            "record": "5-3-0",
-            "country": "United States",
-            "flag": "🇺🇸",
-            "rankings": [],
-            "image": "",
-            "dob": "1997-03-05",
-            "image_credit": null,
-            "height": "6' 0\"",
-            "weight": "238 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "",
-            "fighter_2": "",
-            "status": "not_available"
-          }
-        },
-        {
-          "id": "93878",
-          "card_position": "main_card",
-          "weight_class": "Middleweight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "Gilbert Urbina",
-            "nickname": "The RGV Bad Boy",
-            "record": "8-5-0",
-            "country": "United States",
-            "flag": "🇺🇸",
-            "rankings": [],
-            "image": "",
-            "dob": "1996-04-05",
-            "image_credit": null,
-            "height": "6' 3\"",
-            "weight": "185 lbs"
-          },
-          "fighter_2": {
-            "name": "Robert Valentin",
-            "nickname": "Robzilla",
-            "record": "13-6-0 (1 NC)",
-            "country": "Switzerland",
-            "flag": "🇨🇭",
-            "rankings": [],
-            "image": "",
-            "dob": "1995-03-31",
-            "image_credit": null,
-            "height": "6' 2\"",
-            "weight": "185 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "",
-            "fighter_2": "",
-            "status": "not_available"
-          }
-        },
-        {
-          "id": "93879",
-          "card_position": "main_card",
-          "weight_class": "Flyweight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "Alden Coria",
-            "nickname": "Cobra",
-            "record": "13-4-0",
-            "country": "United States",
-            "flag": "🇺🇸",
-            "rankings": [],
-            "image": "",
-            "dob": "1998-04-24",
-            "image_credit": null,
-            "height": "5' 8\"",
-            "weight": "125 lbs"
-          },
-          "fighter_2": {
-            "name": "Michael Aljarouj",
-            "nickname": "The Soldier",
-            "record": "13-4-0",
-            "country": "France",
-            "flag": "🇫🇷",
-            "rankings": [],
-            "image": "",
-            "dob": "1997-08-21",
-            "image_credit": null,
-            "height": "5' 5\"",
-            "weight": "125 lbs"
+            "height": "5' 10\"",
+            "weight": "170 lbs"
           },
           "odds": {
             "format": "American",
@@ -1215,46 +1063,8 @@
           }
         },
         {
-          "id": "93882",
-          "card_position": "main_card",
-          "weight_class": "Bantamweight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "John Garza",
-            "nickname": "Mowgli",
-            "record": "6-2-0",
-            "country": "United States",
-            "flag": "🇺🇸",
-            "rankings": [],
-            "image": "",
-            "dob": "2002-10-30",
-            "image_credit": null,
-            "height": "5' 7\"",
-            "weight": "135 lbs"
-          },
-          "fighter_2": {
-            "name": "Toshiomi Kazama",
-            "nickname": "",
-            "record": "11-5-0",
-            "country": "Japan",
-            "flag": "🇯🇵",
-            "rankings": [],
-            "image": "",
-            "dob": "1997-05-15",
-            "image_credit": null,
-            "height": "5' 7\"",
-            "weight": "135 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "",
-            "fighter_2": "",
-            "status": "not_available"
-          }
-        },
-        {
           "id": "93883",
-          "card_position": "main_card",
+          "card_position": "prelim",
           "weight_class": "Heavyweight",
           "title_fight": false,
           "fighter_1": {
@@ -1291,8 +1101,160 @@
           }
         },
         {
+          "id": "93878",
+          "card_position": "prelim",
+          "weight_class": "Middleweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "Gilbert Urbina",
+            "nickname": "The RGV Bad Boy",
+            "record": "8-5-0",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [],
+            "image": "",
+            "dob": "1996-04-05",
+            "image_credit": null,
+            "height": "6' 3\"",
+            "weight": "185 lbs"
+          },
+          "fighter_2": {
+            "name": "Robert Valentin",
+            "nickname": "Robzilla",
+            "record": "13-6-0 (1 NC)",
+            "country": "Switzerland",
+            "flag": "🇨🇭",
+            "rankings": [],
+            "image": "",
+            "dob": "1995-03-31",
+            "image_credit": null,
+            "height": "6' 2\"",
+            "weight": "185 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "",
+            "fighter_2": "",
+            "status": "not_available"
+          }
+        },
+        {
+          "id": "93876",
+          "card_position": "prelim",
+          "weight_class": "Heavyweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "Ryan Spann",
+            "nickname": "Superman",
+            "record": "24-12-0",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [],
+            "image": "",
+            "dob": "1991-08-24",
+            "image_credit": null,
+            "height": "6' 5\"",
+            "weight": "264 lbs"
+          },
+          "fighter_2": {
+            "name": "Louie Sutherland",
+            "nickname": "Vanilla Gorilla",
+            "record": "11-6-0",
+            "country": "Scotland",
+            "flag": "",
+            "rankings": [],
+            "image": "",
+            "dob": "1994-02-08",
+            "image_credit": null,
+            "height": "6' 3\"",
+            "weight": "258 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "",
+            "fighter_2": "",
+            "status": "not_available"
+          }
+        },
+        {
+          "id": "93879",
+          "card_position": "prelim",
+          "weight_class": "Flyweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "Alden Coria",
+            "nickname": "Cobra",
+            "record": "13-4-0",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [],
+            "image": "",
+            "dob": "1998-04-24",
+            "image_credit": null,
+            "height": "5' 8\"",
+            "weight": "125 lbs"
+          },
+          "fighter_2": {
+            "name": "Michael Aljarouj",
+            "nickname": "The Soldier",
+            "record": "13-4-0",
+            "country": "France",
+            "flag": "🇫🇷",
+            "rankings": [],
+            "image": "",
+            "dob": "1997-08-21",
+            "image_credit": null,
+            "height": "5' 5\"",
+            "weight": "125 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "",
+            "fighter_2": "",
+            "status": "not_available"
+          }
+        },
+        {
+          "id": "93877",
+          "card_position": "prelim",
+          "weight_class": "Heavyweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "Kennedy Nzechukwu",
+            "nickname": "Chosen",
+            "record": "14-7-1",
+            "country": "Nigeria",
+            "flag": "🇳🇬",
+            "rankings": [],
+            "image": "",
+            "dob": "1992-06-13",
+            "image_credit": null,
+            "height": "6' 5\"",
+            "weight": "244 lbs"
+          },
+          "fighter_2": {
+            "name": "Elisha Ellison",
+            "nickname": "The Snack Panther",
+            "record": "5-3-0",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [],
+            "image": "",
+            "dob": "1997-03-05",
+            "image_credit": null,
+            "height": "6' 0\"",
+            "weight": "238 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "",
+            "fighter_2": "",
+            "status": "not_available"
+          }
+        },
+        {
           "id": "93884",
-          "card_position": "main_card",
+          "card_position": "prelim",
           "weight_class": "Women's Strawweight",
           "title_fight": false,
           "fighter_1": {
@@ -1325,6 +1287,44 @@
             },
             "height": "5' 3\"",
             "weight": "115 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "",
+            "fighter_2": "",
+            "status": "not_available"
+          }
+        },
+        {
+          "id": "93882",
+          "card_position": "prelim",
+          "weight_class": "Bantamweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "John Garza",
+            "nickname": "Mowgli",
+            "record": "6-2-0",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [],
+            "image": "",
+            "dob": "2002-10-30",
+            "image_credit": null,
+            "height": "5' 7\"",
+            "weight": "135 lbs"
+          },
+          "fighter_2": {
+            "name": "Toshiomi Kazama",
+            "nickname": "",
+            "record": "11-5-0",
+            "country": "Japan",
+            "flag": "🇯🇵",
+            "rankings": [],
+            "image": "",
+            "dob": "1997-05-15",
+            "image_credit": null,
+            "height": "5' 7\"",
+            "weight": "135 lbs"
           },
           "odds": {
             "format": "American",
@@ -1907,15 +1907,15 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-128",
-            "fighter_2": "103",
+            "fighter_1": "-133",
+            "fighter_2": "107",
             "status": "consensus_odds"
           }
         },
         {
           "id": "93575",
           "card_position": "main_card",
-          "weight_class": "Welterweight Interim",
+          "weight_class": "Interim Welterweight",
           "title_fight": true,
           "fighter_1": {
             "name": "Carlos Prates",
@@ -1979,6 +1979,49 @@
           }
         },
         {
+          "id": "94144",
+          "card_position": "main_card",
+          "weight_class": "Heavyweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "Gable Steveson",
+            "nickname": "",
+            "record": "4-1-0",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [],
+            "image": "https://d33t2v9cbr12gb.cloudfront.net/commons/82c38ece53059882c338472cc115e4729205a24276d89ae5b36d4d589fa1a877.webp",
+            "dob": "2000-05-31",
+            "image_credit": {
+              "artist": "F4WOnline",
+              "license": "CC BY 3.0",
+              "license_url": "https://creativecommons.org/licenses/by/3.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:GableSteveson.jpg"
+            },
+            "height": "5' 11\"",
+            "weight": "249 lbs"
+          },
+          "fighter_2": {
+            "name": "Terrance Chatman",
+            "nickname": "The Answer",
+            "record": "5-2-0",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [],
+            "image": "",
+            "dob": "1997-05-05",
+            "image_credit": null,
+            "height": "6' 0\"",
+            "weight": "265 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "",
+            "fighter_2": "",
+            "status": "not_available"
+          }
+        },
+        {
           "id": "93845",
           "card_position": "main_card",
           "weight_class": "Lightweight",
@@ -2013,44 +2056,6 @@
             },
             "height": "5' 10\"",
             "weight": "155 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "",
-            "fighter_2": "",
-            "status": "not_available"
-          }
-        },
-        {
-          "id": "94142",
-          "card_position": "main_card",
-          "weight_class": "Heavyweight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "Tanner Boser",
-            "nickname": "The Bulldozer",
-            "record": "23-11-1",
-            "country": "Canada",
-            "flag": "🇨🇦",
-            "rankings": [],
-            "image": "",
-            "dob": "1991-08-02",
-            "image_credit": null,
-            "height": "6' 2\"",
-            "weight": "245 lbs"
-          },
-          "fighter_2": {
-            "name": "Jose Montanha",
-            "nickname": "Montanha",
-            "record": "7-1-0",
-            "country": "Brazil",
-            "flag": "🇧🇷",
-            "rankings": [],
-            "image": "",
-            "dob": "1996-08-25",
-            "image_credit": null,
-            "height": "6' 4\"",
-            "weight": "259 lbs"
           },
           "odds": {
             "format": "American",
@@ -2103,49 +2108,6 @@
           }
         },
         {
-          "id": "94144",
-          "card_position": "main_card",
-          "weight_class": "Heavyweight",
-          "title_fight": false,
-          "fighter_1": {
-            "name": "Gable Steveson",
-            "nickname": "",
-            "record": "4-1-0",
-            "country": "United States",
-            "flag": "🇺🇸",
-            "rankings": [],
-            "image": "https://d33t2v9cbr12gb.cloudfront.net/commons/82c38ece53059882c338472cc115e4729205a24276d89ae5b36d4d589fa1a877.webp",
-            "dob": "2000-05-31",
-            "image_credit": {
-              "artist": "F4WOnline",
-              "license": "CC BY 3.0",
-              "license_url": "https://creativecommons.org/licenses/by/3.0",
-              "source_page": "https://commons.wikimedia.org/wiki/File:GableSteveson.jpg"
-            },
-            "height": "5' 11\"",
-            "weight": "249 lbs"
-          },
-          "fighter_2": {
-            "name": "Terrance Chatman",
-            "nickname": "The Answer",
-            "record": "5-2-0",
-            "country": "United States",
-            "flag": "🇺🇸",
-            "rankings": [],
-            "image": "",
-            "dob": "1997-05-05",
-            "image_credit": null,
-            "height": "6' 0\"",
-            "weight": "265 lbs"
-          },
-          "odds": {
-            "format": "American",
-            "fighter_1": "",
-            "fighter_2": "",
-            "status": "not_available"
-          }
-        },
-        {
           "id": "93846",
           "card_position": "main_card",
           "weight_class": "Bantamweight",
@@ -2175,6 +2137,44 @@
             "image_credit": null,
             "height": "5' 8\"",
             "weight": "135 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "",
+            "fighter_2": "",
+            "status": "not_available"
+          }
+        },
+        {
+          "id": "94142",
+          "card_position": "main_card",
+          "weight_class": "Heavyweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "Tanner Boser",
+            "nickname": "The Bulldozer",
+            "record": "23-11-1",
+            "country": "Canada",
+            "flag": "🇨🇦",
+            "rankings": [],
+            "image": "",
+            "dob": "1991-08-02",
+            "image_credit": null,
+            "height": "6' 2\"",
+            "weight": "245 lbs"
+          },
+          "fighter_2": {
+            "name": "Jose Montanha",
+            "nickname": "Montanha",
+            "record": "7-1-0",
+            "country": "Brazil",
+            "flag": "🇧🇷",
+            "rankings": [],
+            "image": "",
+            "dob": "1996-08-25",
+            "image_credit": null,
+            "height": "6' 4\"",
+            "weight": "259 lbs"
           },
           "odds": {
             "format": "American",
@@ -2340,8 +2340,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-341",
-            "fighter_2": "258",
+            "fighter_1": "-337",
+            "fighter_2": "256",
             "status": "consensus_odds"
           }
         },
@@ -2401,7 +2401,7 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "116",
+            "fighter_1": "117",
             "fighter_2": "-144",
             "status": "consensus_odds"
           }
@@ -2641,6 +2641,75 @@
             "image_credit": null,
             "height": "5' 6\"",
             "weight": "135 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "",
+            "fighter_2": "",
+            "status": "not_available"
+          }
+        },
+        {
+          "id": "95678",
+          "card_position": "main_card",
+          "weight_class": "Women's Flyweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "Manon Fiorot",
+            "nickname": "The Beast",
+            "record": "13-3-0",
+            "country": "France",
+            "flag": "🇫🇷",
+            "rankings": [
+              {
+                "division": "womens-flyweight",
+                "rank": 3,
+                "is_champion": false,
+                "movement": 0,
+                "nationality": "France",
+                "country_code": "FR"
+              },
+              {
+                "division": "womens-pound-for-pound",
+                "rank": 8,
+                "is_champion": false,
+                "movement": 0,
+                "nationality": "France",
+                "country_code": "FR"
+              }
+            ],
+            "image": "https://d33t2v9cbr12gb.cloudfront.net/commons/a5de71ef4ef6d291438737919b872dd4b5193ff14889235d9b93f804217ba3d7.webp",
+            "dob": "1990-02-17",
+            "image_credit": {
+              "artist": "Lucie Bertaud",
+              "license": "CC BY 3.0",
+              "license_url": "https://creativecommons.org/licenses/by/3.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:MANON_FIOROT_ET_ALDRIC_CASSATA,_LE_COUPLE_GOAL_DU_MMA_-_MMA_EXTRA_ROUND_-22_-_YouTube_-_0-28-31_(cropped).jpg"
+            },
+            "height": "5' 7\"",
+            "weight": "125 lbs"
+          },
+          "fighter_2": {
+            "name": "Wang Cong",
+            "nickname": "The Joker",
+            "record": "10-2-0",
+            "country": "China",
+            "flag": "🇨🇳",
+            "rankings": [
+              {
+                "division": "womens-flyweight",
+                "rank": 8,
+                "is_champion": false,
+                "movement": 0,
+                "nationality": "China",
+                "country_code": "CN"
+              }
+            ],
+            "image": "",
+            "dob": "1992-05-15",
+            "image_credit": null,
+            "height": "5' 6\"",
+            "weight": "125 lbs"
           },
           "odds": {
             "format": "American",
@@ -2923,9 +2992,9 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "",
-            "fighter_2": "",
-            "status": "not_available"
+            "fighter_1": "-137",
+            "fighter_2": "113",
+            "status": "consensus_odds"
           }
         },
         {
@@ -2953,16 +3022,64 @@
           },
           "fighter_2": {
             "name": "Mike Perry",
-            "nickname": "",
-            "record": "",
-            "country": "",
-            "flag": "",
+            "nickname": "Platinum",
+            "record": "15-9-0",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [],
+            "image": "https://d33t2v9cbr12gb.cloudfront.net/commons/c93a1a7f56c728f5eebe2ee1bbd69801a5506afa92d711035498b7eb4590bcb7.webp",
+            "dob": "1991-09-15",
+            "image_credit": {
+              "artist": "David V. Faison",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:ED8A3538.jpg"
+            },
+            "height": "5' 10\"",
+            "weight": "170 lbs"
+          },
+          "odds": {
+            "format": "American",
+            "fighter_1": "146",
+            "fighter_2": "-178",
+            "status": "consensus_odds"
+          }
+        },
+        {
+          "id": "95677",
+          "card_position": "main_card",
+          "weight_class": "Bantamweight",
+          "title_fight": false,
+          "fighter_1": {
+            "name": "Charles Jourdain",
+            "nickname": "Air",
+            "record": "18-9-1",
+            "country": "Canada",
+            "flag": "🇨🇦",
             "rankings": [],
             "image": "",
-            "dob": "",
+            "dob": "1995-11-27",
             "image_credit": null,
-            "height": "",
-            "weight": ""
+            "height": "5' 9\"",
+            "weight": "135 lbs"
+          },
+          "fighter_2": {
+            "name": "Rob Font",
+            "nickname": "",
+            "record": "22-10-0",
+            "country": "United States",
+            "flag": "🇺🇸",
+            "rankings": [],
+            "image": "https://d33t2v9cbr12gb.cloudfront.net/commons/4cf7d60e8835df95a0c867dcf12065cd090498bb40c38789243de7a46bb29723.webp",
+            "dob": "1987-06-25",
+            "image_credit": {
+              "artist": "Matchmakermike",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:FONT.jpg"
+            },
+            "height": "5' 8\"",
+            "weight": "135 lbs"
           },
           "odds": {
             "format": "American",

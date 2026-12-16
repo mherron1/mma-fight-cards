@@ -45184,5 +45184,1001 @@
     },
     "last_fight": null,
     "_cache_updated_at": "2026-12-13T22:31:28.248Z"
+  },
+  "manon-fiorot": {
+    "id": 153,
+    "slug": "manon-fiorot",
+    "name": "Manon Fiorot",
+    "nickname": "The Beast",
+    "nationality": "France",
+    "country_code": "FR",
+    "second_nationality": null,
+    "height_inches": 67,
+    "weight_lbs": 125,
+    "reach_inches": 65,
+    "stance": "Orthodox",
+    "dob": "1990-02-17",
+    "team": "Boxing Squad",
+    "birthplace": "Nice, France",
+    "roster": [
+      {
+        "org": "ufc",
+        "status": "active",
+        "since": null,
+        "checked_at": "2026-12-15T04:10:36.503Z"
+      }
+    ],
+    "aliases": [],
+    "records": {
+      "amateur_mma": {
+        "value": "3-2",
+        "wins": 3,
+        "losses": 2,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "amateur-mma"
+      },
+      "pro_mma": {
+        "value": "13-3-0",
+        "wins": 13,
+        "losses": 3,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "pro-mma"
+      },
+      "ufc": {
+        "value": "8-2-0",
+        "wins": 8,
+        "losses": 2,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "ufc-stats",
+        "scope": "ufc-only"
+      }
+    },
+    "stats": {
+      "values": {
+        "slpm": 5.57,
+        "str_acc": 0.41,
+        "sapm": 3.76,
+        "str_def": 0.66,
+        "td_avg": 0.94,
+        "td_acc": 0.29,
+        "td_def": 0.88,
+        "sub_avg": 0
+      },
+      "slpm": "5.57",
+      "str_acc": "41%",
+      "sapm": "3.76",
+      "str_def": "66%",
+      "td_avg": "0.94",
+      "td_acc": "29%",
+      "td_def": "88%",
+      "sub_avg": "0.0",
+      "basis": {
+        "bouts": 10,
+        "orgs": [
+          "ufc"
+        ],
+        "source": "ufcalendar",
+        "scope": "pro-mma"
+      }
+    },
+    "career_stats": [
+      {
+        "scope": "amateur-mma",
+        "source": "public-records",
+        "record": "3-2",
+        "slpm": null,
+        "str_acc": null,
+        "sapm": null,
+        "str_def": null,
+        "td_avg": null,
+        "td_acc": null,
+        "td_def": null,
+        "sub_avg": null
+      },
+      {
+        "scope": "pro-mma",
+        "source": "public-records",
+        "record": "13-3-0",
+        "slpm": "5.57",
+        "str_acc": "41%",
+        "sapm": "3.76",
+        "str_def": "66%",
+        "td_avg": "0.94",
+        "td_acc": "29%",
+        "td_def": "88%",
+        "sub_avg": "0.0"
+      },
+      {
+        "scope": "ufc-only",
+        "source": "ufc-stats",
+        "record": "8-2-0",
+        "slpm": "5.57",
+        "str_acc": "41%",
+        "sapm": "3.76",
+        "str_def": "66%",
+        "td_avg": "0.94",
+        "td_acc": "29%",
+        "td_def": "88%",
+        "sub_avg": "0.0"
+      }
+    ],
+    "power_index": {
+      "rating": 1824,
+      "peak": 1860,
+      "peak_at": "2024-03-30T23:00:00.000Z",
+      "peak_date": "2024-03-30",
+      "fights_rated": 16,
+      "last_fought_at": "2026-09-12T18:00:00.000Z",
+      "last_fought_date": "2026-09-12"
+    },
+    "images": [
+      {
+        "url": "https://d33t2v9cbr12gb.cloudfront.net/commons/a5de71ef4ef6d291438737919b872dd4b5193ff14889235d9b93f804217ba3d7.webp",
+        "width": 912,
+        "height": 795,
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "artist": "Lucie Bertaud",
+        "source_page": "https://commons.wikimedia.org/wiki/File:MANON_FIOROT_ET_ALDRIC_CASSATA,_LE_COUPLE_GOAL_DU_MMA_-_MMA_EXTRA_ROUND_-22_-_YouTube_-_0-28-31_(cropped).jpg"
+      }
+    ],
+    "next_fight": {
+      "fight_id": 95678,
+      "event_id": 3604,
+      "event_title": "UFC Fight Night: Pyfer vs Nickal",
+      "event_slug": "ufc-fight-night-2027-02-13",
+      "org_slug": "ufc",
+      "date": "2027-02-13",
+      "opponent_id": 500,
+      "opponent_name": "Wang Cong",
+      "opponent_slug": "wang-cong",
+      "result": null,
+      "method": null,
+      "round": null,
+      "time": null,
+      "weight_class": "Women's Flyweight",
+      "is_title": false,
+      "sport": "mma",
+      "source": "native"
+    },
+    "last_fight": {
+      "fight_id": 83214,
+      "event_id": 2523,
+      "event_title": "Noche UFC: Silva vs Delgado",
+      "event_slug": "ufc-fight-night-2026-09-12",
+      "org_slug": "ufc",
+      "date": "2026-09-12",
+      "opponent_id": 524,
+      "opponent_name": "Alexa Grasso",
+      "opponent_slug": "alexa-grasso",
+      "result": "loss",
+      "method": "Decision - Unanimous",
+      "round": 3,
+      "time": "5:00",
+      "weight_class": "Women's Flyweight",
+      "is_title": false,
+      "sport": "mma",
+      "source": "native"
+    },
+    "_cache_updated_at": "2026-12-16T02:45:46.357Z"
+  },
+  "wang-cong": {
+    "id": 500,
+    "slug": "wang-cong",
+    "name": "Wang Cong",
+    "nickname": "The Joker",
+    "nationality": "China",
+    "country_code": "CN",
+    "second_nationality": null,
+    "height_inches": 66,
+    "weight_lbs": 125,
+    "reach_inches": 65,
+    "stance": "Southpaw",
+    "dob": "1992-05-15",
+    "team": "Team Alpha Male",
+    "birthplace": "Dalian, Liaoning, China",
+    "roster": [
+      {
+        "org": "ufc",
+        "status": "active",
+        "since": null,
+        "checked_at": "2026-12-15T03:57:58.534Z"
+      }
+    ],
+    "aliases": [],
+    "records": {
+      "pro_kickboxing": {
+        "value": "8-0-1",
+        "wins": 8,
+        "losses": 0,
+        "draws": 1,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "pro-kickboxing"
+      },
+      "pro_mma": {
+        "value": "10-2-0",
+        "wins": 10,
+        "losses": 2,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "pro-mma"
+      },
+      "ufc": {
+        "value": "6-2-0",
+        "wins": 6,
+        "losses": 2,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "ufc-stats",
+        "scope": "ufc-only"
+      }
+    },
+    "stats": {
+      "values": {
+        "slpm": 6.08,
+        "str_acc": 0.56,
+        "sapm": 3.15,
+        "str_def": 0.57,
+        "td_avg": 0.46,
+        "td_acc": 0.75,
+        "td_def": 0.79,
+        "sub_avg": 0.5
+      },
+      "slpm": "6.08",
+      "str_acc": "56%",
+      "sapm": "3.15",
+      "str_def": "57%",
+      "td_avg": "0.46",
+      "td_acc": "75%",
+      "td_def": "79%",
+      "sub_avg": "0.5",
+      "basis": {
+        "bouts": 8,
+        "orgs": [
+          "ufc"
+        ],
+        "source": "ufcalendar",
+        "scope": "pro-mma"
+      }
+    },
+    "career_stats": [
+      {
+        "scope": "pro-kickboxing",
+        "source": "public-records",
+        "record": "8-0-1",
+        "slpm": null,
+        "str_acc": null,
+        "sapm": null,
+        "str_def": null,
+        "td_avg": null,
+        "td_acc": null,
+        "td_def": null,
+        "sub_avg": null
+      },
+      {
+        "scope": "pro-mma",
+        "source": "public-records",
+        "record": "10-2-0",
+        "slpm": "6.08",
+        "str_acc": "56%",
+        "sapm": "3.15",
+        "str_def": "57%",
+        "td_avg": "0.46",
+        "td_acc": "75%",
+        "td_def": "79%",
+        "sub_avg": "0.5"
+      },
+      {
+        "scope": "ufc-only",
+        "source": "ufc-stats",
+        "record": "6-2-0",
+        "slpm": "6.08",
+        "str_acc": "56%",
+        "sapm": "3.15",
+        "str_def": "57%",
+        "td_avg": "0.46",
+        "td_acc": "75%",
+        "td_def": "79%",
+        "sub_avg": "0.5"
+      }
+    ],
+    "power_index": {
+      "rating": 1744,
+      "peak": 1776,
+      "peak_at": "2026-07-11T21:00:00.000Z",
+      "peak_date": "2026-07-11",
+      "fights_rated": 12,
+      "last_fought_at": "2026-10-03T20:00:00.000Z",
+      "last_fought_date": "2026-10-03"
+    },
+    "images": [],
+    "next_fight": {
+      "fight_id": 95678,
+      "event_id": 3604,
+      "event_title": "UFC Fight Night: Pyfer vs Nickal",
+      "event_slug": "ufc-fight-night-2027-02-13",
+      "org_slug": "ufc",
+      "date": "2027-02-13",
+      "opponent_id": 153,
+      "opponent_name": "Manon Fiorot",
+      "opponent_slug": "manon-fiorot",
+      "result": null,
+      "method": null,
+      "round": null,
+      "time": null,
+      "weight_class": "Women's Flyweight",
+      "is_title": false,
+      "sport": "mma",
+      "source": "native"
+    },
+    "last_fight": {
+      "fight_id": 92978,
+      "event_id": 2545,
+      "event_title": "UFC 332: Silva vs Wang",
+      "event_slug": "ufc-332-2026-10-04",
+      "org_slug": "ufc",
+      "date": "2026-10-03",
+      "opponent_id": 332,
+      "opponent_name": "Natalia Silva",
+      "opponent_slug": "natalia-silva",
+      "result": "loss",
+      "method": "Decision - Unanimous",
+      "round": 5,
+      "time": "5:00",
+      "weight_class": "Women's Flyweight",
+      "is_title": true,
+      "sport": "mma",
+      "source": "native"
+    },
+    "_cache_updated_at": "2026-12-16T02:45:52.894Z"
+  },
+  "mike-perry": {
+    "id": 2487,
+    "slug": "mike-perry",
+    "name": "Mike Perry",
+    "nickname": "Platinum",
+    "nationality": "United States",
+    "country_code": "US",
+    "second_nationality": null,
+    "height_inches": 70,
+    "weight_lbs": 170,
+    "reach_inches": 71,
+    "stance": "Orthodox",
+    "dob": "1991-09-15",
+    "team": "MMA Masters",
+    "birthplace": "Flint, Michigan, United States",
+    "roster": [
+      {
+        "org": "ufc",
+        "status": "active",
+        "since": null,
+        "checked_at": "2026-12-15T03:38:57.360Z"
+      }
+    ],
+    "aliases": [],
+    "records": {
+      "amateur_mma": {
+        "value": "8-2",
+        "wins": 8,
+        "losses": 2,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "amateur-mma"
+      },
+      "bkfc": {
+        "value": "6-0-0",
+        "wins": 6,
+        "losses": 0,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "bkfc-official",
+        "scope": "bkfc-only"
+      },
+      "pro_boxing": {
+        "value": "0-2",
+        "wins": 0,
+        "losses": 2,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "pro-boxing"
+      },
+      "pro_knuckle": {
+        "value": "6-0",
+        "wins": 6,
+        "losses": 0,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "pro-knuckle"
+      },
+      "pro_mma": {
+        "value": "15-9-0",
+        "wins": 15,
+        "losses": 9,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "pro-mma"
+      },
+      "pro_submission_grappling": {
+        "value": "2-0",
+        "wins": 2,
+        "losses": 0,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "pro-submission-grappling"
+      },
+      "ufc": {
+        "value": "7-8-0",
+        "wins": 7,
+        "losses": 8,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "ufc-stats",
+        "scope": "ufc-only"
+      }
+    },
+    "stats": {
+      "values": {
+        "slpm": 4.32,
+        "str_acc": 0.47,
+        "sapm": 5.16,
+        "str_def": 0.53,
+        "td_avg": 0.81,
+        "td_acc": 0.41,
+        "td_def": 0.79,
+        "sub_avg": 0.2
+      },
+      "slpm": "4.32",
+      "str_acc": "47%",
+      "sapm": "5.16",
+      "str_def": "53%",
+      "td_avg": "0.81",
+      "td_acc": "41%",
+      "td_def": "79%",
+      "sub_avg": "0.2",
+      "basis": {
+        "bouts": 15,
+        "orgs": [
+          "ufc"
+        ],
+        "source": "ufcalendar",
+        "scope": "pro-mma"
+      }
+    },
+    "career_stats": [
+      {
+        "scope": "amateur-mma",
+        "source": "public-records",
+        "record": "8-2",
+        "slpm": null,
+        "str_acc": null,
+        "sapm": null,
+        "str_def": null,
+        "td_avg": null,
+        "td_acc": null,
+        "td_def": null,
+        "sub_avg": null
+      },
+      {
+        "scope": "bkfc-only",
+        "source": "bkfc-official",
+        "record": "6-0-0",
+        "slpm": null,
+        "str_acc": null,
+        "sapm": null,
+        "str_def": null,
+        "td_avg": null,
+        "td_acc": null,
+        "td_def": null,
+        "sub_avg": null
+      },
+      {
+        "scope": "pro-boxing",
+        "source": "public-records",
+        "record": "0-2",
+        "slpm": null,
+        "str_acc": null,
+        "sapm": null,
+        "str_def": null,
+        "td_avg": null,
+        "td_acc": null,
+        "td_def": null,
+        "sub_avg": null
+      },
+      {
+        "scope": "pro-knuckle",
+        "source": "public-records",
+        "record": "6-0",
+        "slpm": "12.28",
+        "str_acc": "57%",
+        "sapm": "9.04",
+        "str_def": "44%",
+        "td_avg": null,
+        "td_acc": null,
+        "td_def": null,
+        "sub_avg": null
+      },
+      {
+        "scope": "pro-mma",
+        "source": "public-records",
+        "record": "15-9-0",
+        "slpm": "4.32",
+        "str_acc": "47%",
+        "sapm": "5.16",
+        "str_def": "53%",
+        "td_avg": "0.81",
+        "td_acc": "41%",
+        "td_def": "79%",
+        "sub_avg": "0.2"
+      },
+      {
+        "scope": "pro-submission-grappling",
+        "source": "public-records",
+        "record": "2-0",
+        "slpm": null,
+        "str_acc": null,
+        "sapm": null,
+        "str_def": null,
+        "td_avg": null,
+        "td_acc": null,
+        "td_def": null,
+        "sub_avg": null
+      },
+      {
+        "scope": "ufc-only",
+        "source": "ufc-stats",
+        "record": "7-8-0",
+        "slpm": "4.32",
+        "str_acc": "47%",
+        "sapm": "5.16",
+        "str_def": "53%",
+        "td_avg": "0.81",
+        "td_acc": "41%",
+        "td_def": "79%",
+        "sub_avg": "0.2"
+      }
+    ],
+    "power_index": {
+      "rating": 1625,
+      "peak": 1837,
+      "peak_at": "2017-09-16T20:00:00.000Z",
+      "peak_date": "2017-09-16",
+      "fights_rated": 24,
+      "last_fought_at": "2026-08-29T00:00:00.000Z",
+      "last_fought_date": "2026-08-29"
+    },
+    "images": [
+      {
+        "url": "https://d33t2v9cbr12gb.cloudfront.net/commons/c93a1a7f56c728f5eebe2ee1bbd69801a5506afa92d711035498b7eb4590bcb7.webp",
+        "width": 1584,
+        "height": 2198,
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "David V. Faison",
+        "source_page": "https://commons.wikimedia.org/wiki/File:ED8A3538.jpg"
+      },
+      {
+        "url": "https://d33t2v9cbr12gb.cloudfront.net/commons/4feb772f8d88f7a2fc6515d889da84c51f4e2032d3f25e0079bf6881db630d88.webp",
+        "width": 736,
+        "height": 924,
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "artist": "MMAnytt",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mike_Perry_at_UFC_229.jpg"
+      },
+      {
+        "url": "https://d33t2v9cbr12gb.cloudfront.net/commons/cfcd06a6984023c1434116d4f1a7490e1b7a44f002e3e0e24c3ae142433b310b.webp",
+        "width": 5760,
+        "height": 3840,
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "David V Faison, In Focus Photograpy LLC",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mike_Perry_vs._Kenneth_McNeil_Jr.jpg"
+      }
+    ],
+    "next_fight": {
+      "fight_id": 95656,
+      "event_id": 3608,
+      "event_title": "UFC 337",
+      "event_slug": "ufc-337-2027-02-20",
+      "org_slug": "ufc",
+      "date": "2027-02-20",
+      "opponent_id": 1108,
+      "opponent_name": "Jorge Masvidal",
+      "opponent_slug": "jorge-masvidal",
+      "result": null,
+      "method": null,
+      "round": null,
+      "time": null,
+      "weight_class": "Welterweight",
+      "is_title": false,
+      "sport": "mma",
+      "source": "native"
+    },
+    "last_fight": {
+      "fight_id": 84419,
+      "event_id": 2660,
+      "event_title": "BKFC 82 Newark: Perry vs Stephens",
+      "event_slug": "bkfc-82-2025-10-04",
+      "org_slug": "bkfc",
+      "date": "2025-10-04",
+      "opponent_id": 10,
+      "opponent_name": "Jeremy Stephens",
+      "opponent_slug": "jeremy-stephens",
+      "result": "win",
+      "method": "TKO",
+      "round": 5,
+      "time": "01:35",
+      "weight_class": "Middleweight",
+      "is_title": false,
+      "sport": "bare-knuckle-boxing",
+      "source": "native"
+    },
+    "_cache_updated_at": "2026-12-16T02:45:59.356Z"
+  },
+  "charles-jourdain": {
+    "id": 154,
+    "slug": "charles-jourdain",
+    "name": "Charles Jourdain",
+    "nickname": "Air",
+    "nationality": "Canada",
+    "country_code": "CA",
+    "second_nationality": null,
+    "height_inches": 69,
+    "weight_lbs": 135,
+    "reach_inches": 69,
+    "stance": "Switch",
+    "dob": "1995-11-27",
+    "team": "Brazilian Top Team Canada",
+    "birthplace": "Longueuil, Canada",
+    "roster": [
+      {
+        "org": "ufc",
+        "status": "active",
+        "since": null,
+        "checked_at": "2026-12-15T03:30:19.504Z"
+      }
+    ],
+    "aliases": [],
+    "records": {
+      "amateur_mma": {
+        "value": "8-2",
+        "wins": 8,
+        "losses": 2,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "amateur-mma"
+      },
+      "pro_mma": {
+        "value": "18-9-1",
+        "wins": 18,
+        "losses": 9,
+        "draws": 1,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "pro-mma"
+      },
+      "ufc": {
+        "value": "9-8-1",
+        "wins": 9,
+        "losses": 8,
+        "draws": 1,
+        "no_contests": 0,
+        "source": "ufc-stats",
+        "scope": "ufc-only"
+      }
+    },
+    "stats": {
+      "values": {
+        "slpm": 5.44,
+        "str_acc": 0.5,
+        "sapm": 4.22,
+        "str_def": 0.56,
+        "td_avg": 0.36,
+        "td_acc": 0.21,
+        "td_def": 0.45,
+        "sub_avg": 0.6
+      },
+      "slpm": "5.44",
+      "str_acc": "50%",
+      "sapm": "4.22",
+      "str_def": "56%",
+      "td_avg": "0.36",
+      "td_acc": "21%",
+      "td_def": "45%",
+      "sub_avg": "0.6",
+      "basis": {
+        "bouts": 18,
+        "orgs": [
+          "ufc"
+        ],
+        "source": "ufcalendar",
+        "scope": "pro-mma"
+      }
+    },
+    "career_stats": [
+      {
+        "scope": "amateur-mma",
+        "source": "public-records",
+        "record": "8-2",
+        "slpm": null,
+        "str_acc": null,
+        "sapm": null,
+        "str_def": null,
+        "td_avg": null,
+        "td_acc": null,
+        "td_def": null,
+        "sub_avg": null
+      },
+      {
+        "scope": "pro-mma",
+        "source": "public-records",
+        "record": "18-9-1",
+        "slpm": "5.44",
+        "str_acc": "50%",
+        "sapm": "4.22",
+        "str_def": "56%",
+        "td_avg": "0.36",
+        "td_acc": "21%",
+        "td_def": "45%",
+        "sub_avg": "0.6"
+      },
+      {
+        "scope": "ufc-only",
+        "source": "ufc-stats",
+        "record": "9-8-1",
+        "slpm": "5.44",
+        "str_acc": "50%",
+        "sapm": "4.22",
+        "str_def": "56%",
+        "td_avg": "0.36",
+        "td_acc": "21%",
+        "td_def": "45%",
+        "sub_avg": "0.6"
+      }
+    ],
+    "power_index": {
+      "rating": 1770,
+      "peak": 1788,
+      "peak_at": "2026-04-18T21:00:00.000Z",
+      "peak_date": "2026-04-18",
+      "fights_rated": 28,
+      "last_fought_at": "2026-09-19T21:30:00.000Z",
+      "last_fought_date": "2026-09-19"
+    },
+    "images": [],
+    "next_fight": {
+      "fight_id": 95677,
+      "event_id": 3608,
+      "event_title": "UFC 337",
+      "event_slug": "ufc-337-2027-02-20",
+      "org_slug": "ufc",
+      "date": "2027-02-20",
+      "opponent_id": 237,
+      "opponent_name": "Rob Font",
+      "opponent_slug": "rob-font",
+      "result": null,
+      "method": null,
+      "round": null,
+      "time": null,
+      "weight_class": "Bantamweight",
+      "is_title": false,
+      "sport": "mma",
+      "source": "native"
+    },
+    "last_fight": {
+      "fight_id": 83418,
+      "event_id": 2536,
+      "event_title": "Crypto.com UFC 331",
+      "event_slug": "ufc-2026-09-20",
+      "org_slug": "ufc",
+      "date": "2026-09-19",
+      "opponent_id": 152,
+      "opponent_name": "Marlon Vera",
+      "opponent_slug": "marlon-vera",
+      "result": "loss",
+      "method": "KO/TKO",
+      "round": 3,
+      "time": "2:02",
+      "weight_class": "Bantamweight",
+      "is_title": false,
+      "sport": "mma",
+      "source": "native"
+    },
+    "_cache_updated_at": "2026-12-16T02:46:05.898Z"
+  },
+  "rob-font": {
+    "id": 237,
+    "slug": "rob-font",
+    "name": "Rob Font",
+    "nickname": null,
+    "nationality": "United States",
+    "country_code": "US",
+    "second_nationality": null,
+    "height_inches": 68,
+    "weight_lbs": 135,
+    "reach_inches": 71,
+    "stance": "Orthodox",
+    "dob": "1987-06-25",
+    "team": "New England Cartel",
+    "birthplace": "Tampa, Florida",
+    "roster": [
+      {
+        "org": "ufc",
+        "status": "active",
+        "since": null,
+        "checked_at": "2026-12-15T03:35:47.139Z"
+      }
+    ],
+    "aliases": [],
+    "records": {
+      "amateur_mma": {
+        "value": "3-1",
+        "wins": 3,
+        "losses": 1,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "amateur-mma"
+      },
+      "pro_mma": {
+        "value": "22-10-0",
+        "wins": 22,
+        "losses": 10,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "pro-mma"
+      },
+      "ufc": {
+        "value": "12-9-0",
+        "wins": 12,
+        "losses": 9,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "ufc-stats",
+        "scope": "ufc-only"
+      }
+    },
+    "stats": {
+      "values": {
+        "slpm": 5.11,
+        "str_acc": 0.45,
+        "sapm": 3.53,
+        "str_def": 0.58,
+        "td_avg": 0.7,
+        "td_acc": 0.3,
+        "td_def": 0.37,
+        "sub_avg": 0.3
+      },
+      "slpm": "5.11",
+      "str_acc": "45%",
+      "sapm": "3.53",
+      "str_def": "58%",
+      "td_avg": "0.70",
+      "td_acc": "30%",
+      "td_def": "37%",
+      "sub_avg": "0.3",
+      "basis": {
+        "bouts": 21,
+        "orgs": [
+          "ufc"
+        ],
+        "source": "ufcalendar",
+        "scope": "pro-mma"
+      }
+    },
+    "career_stats": [
+      {
+        "scope": "amateur-mma",
+        "source": "public-records",
+        "record": "3-1",
+        "slpm": null,
+        "str_acc": null,
+        "sapm": null,
+        "str_def": null,
+        "td_avg": null,
+        "td_acc": null,
+        "td_def": null,
+        "sub_avg": null
+      },
+      {
+        "scope": "pro-mma",
+        "source": "public-records",
+        "record": "22-10-0",
+        "slpm": "5.11",
+        "str_acc": "45%",
+        "sapm": "3.53",
+        "str_def": "58%",
+        "td_avg": "0.70",
+        "td_acc": "30%",
+        "td_def": "37%",
+        "sub_avg": "0.3"
+      },
+      {
+        "scope": "ufc-only",
+        "source": "ufc-stats",
+        "record": "12-9-0",
+        "slpm": "5.11",
+        "str_acc": "45%",
+        "sapm": "3.53",
+        "str_def": "58%",
+        "td_avg": "0.70",
+        "td_acc": "30%",
+        "td_def": "37%",
+        "sub_avg": "0.3"
+      }
+    ],
+    "power_index": {
+      "rating": 1798,
+      "peak": 1829,
+      "peak_at": "2021-05-22T20:00:00.000Z",
+      "peak_date": "2021-05-22",
+      "fights_rated": 32,
+      "last_fought_at": "2026-03-07T22:30:00.000Z",
+      "last_fought_date": "2026-03-07"
+    },
+    "images": [
+      {
+        "url": "https://d33t2v9cbr12gb.cloudfront.net/commons/4cf7d60e8835df95a0c867dcf12065cd090498bb40c38789243de7a46bb29723.webp",
+        "width": 3840,
+        "height": 5760,
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Matchmakermike",
+        "source_page": "https://commons.wikimedia.org/wiki/File:FONT.jpg"
+      }
+    ],
+    "next_fight": {
+      "fight_id": 95677,
+      "event_id": 3608,
+      "event_title": "UFC 337",
+      "event_slug": "ufc-337-2027-02-20",
+      "org_slug": "ufc",
+      "date": "2027-02-20",
+      "opponent_id": 154,
+      "opponent_name": "Charles Jourdain",
+      "opponent_slug": "charles-jourdain",
+      "result": null,
+      "method": null,
+      "round": null,
+      "time": null,
+      "weight_class": "Bantamweight",
+      "is_title": false,
+      "sport": "mma",
+      "source": "native"
+    },
+    "last_fight": {
+      "fight_id": 60688,
+      "event_id": 33,
+      "event_title": "UFC 326: Holloway vs Oliveira 2",
+      "event_slug": "ufc-326-2026-03-07",
+      "org_slug": "ufc",
+      "date": "2026-03-07",
+      "opponent_id": 463,
+      "opponent_name": "Raul Rosas Jr.",
+      "opponent_slug": "raul-rosas-jr",
+      "result": "loss",
+      "method": "Decision - Unanimous",
+      "round": 3,
+      "time": "5:00",
+      "weight_class": "Bantamweight",
+      "is_title": false,
+      "sport": "mma",
+      "source": "native"
+    },
+    "_cache_updated_at": "2026-12-16T02:46:12.380Z"
   }
 }

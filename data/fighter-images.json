@@ -2891,5 +2891,60 @@
     "fullBodySource": null,
     "espnId": null,
     "matchStatus": "not-found"
+  },
+  "manon-fiorot": {
+    "id": 153,
+    "slug": "manon-fiorot",
+    "name": "Manon Fiorot",
+    "headshot": "https://a.espncdn.com/combiner/i?img=/i/headshots/mma/players/full/4608674.png&w=600&h=436",
+    "headshotSource": "ESPN Combiner (temporary)",
+    "fullBody": "https://a.espncdn.com/i/headshots/mma/players/full/4608674.png",
+    "fullBodySource": "ESPN (temporary)",
+    "espnId": "4608674",
+    "matchStatus": "matched"
+  },
+  "wang-cong": {
+    "id": 500,
+    "slug": "wang-cong",
+    "name": "Wang Cong",
+    "headshot": "https://a.espncdn.com/combiner/i?img=/i/headshots/mma/players/full/4215200.png&w=600&h=436",
+    "headshotSource": "ESPN Combiner (temporary)",
+    "fullBody": "https://a.espncdn.com/i/headshots/mma/players/full/4215200.png",
+    "fullBodySource": "ESPN (temporary)",
+    "espnId": "4215200",
+    "matchStatus": "matched"
+  },
+  "mike-perry": {
+    "id": 2487,
+    "slug": "mike-perry",
+    "name": "Mike Perry",
+    "headshot": null,
+    "headshotSource": null,
+    "fullBody": null,
+    "fullBodySource": null,
+    "espnId": null,
+    "matchStatus": "not-found"
+  },
+  "charles-jourdain": {
+    "id": 154,
+    "slug": "charles-jourdain",
+    "name": "Charles Jourdain",
+    "headshot": "https://a.espncdn.com/combiner/i?img=/i/headshots/mma/players/full/4421978.png&w=600&h=436",
+    "headshotSource": "ESPN Combiner (temporary)",
+    "fullBody": "https://a.espncdn.com/i/headshots/mma/players/full/4421978.png",
+    "fullBodySource": "ESPN (temporary)",
+    "espnId": "4421978",
+    "matchStatus": "matched"
+  },
+  "rob-font": {
+    "id": 237,
+    "slug": "rob-font",
+    "name": "Rob Font",
+    "headshot": "https://a.espncdn.com/combiner/i?img=/i/headshots/mma/players/full/3090451.png&w=600&h=436",
+    "headshotSource": "ESPN Combiner (temporary)",
+    "fullBody": "https://a.espncdn.com/i/headshots/mma/players/full/3090451.png",
+    "fullBodySource": "ESPN (temporary)",
+    "espnId": "3090451",
+    "matchStatus": "matched"
   }
 }
