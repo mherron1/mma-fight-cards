@@ -51,7 +51,23 @@
           "rankings": [
             {
               "division": "featherweight",
-              "rank": 1,
+              "rank": 2,
+              "is_champion": false,
+              "movement": -1,
+              "nationality": "Brazil",
+              "country_code": "BR"
+            },
+            {
+              "division": "lightweight",
+              "rank": 4,
+              "is_champion": false,
+              "movement": 0,
+              "nationality": "Brazil",
+              "country_code": "BR"
+            },
+            {
+              "division": "mens-pound-for-pound",
+              "rank": 14,
               "is_champion": false,
               "movement": 0,
               "nationality": "Brazil",
@@ -100,6 +116,14 @@
           "flag": "🇧🇷",
           "rankings": [
             {
+              "division": "heavyweight",
+              "rank": 3,
+              "is_champion": false,
+              "movement": 0,
+              "nationality": "Brazil",
+              "country_code": "BR"
+            },
+            {
               "division": "light-heavyweight",
               "rank": 4,
               "is_champion": false,
@@ -109,9 +133,9 @@
             },
             {
               "division": "mens-pound-for-pound",
-              "rank": 11,
+              "rank": 10,
               "is_champion": false,
-              "movement": 0,
+              "movement": 1,
               "nationality": "Brazil",
               "country_code": "BR"
             }
@@ -136,9 +160,9 @@
           "rankings": [
             {
               "division": "heavyweight",
-              "rank": 3,
+              "rank": 5,
               "is_champion": false,
-              "movement": 0,
+              "movement": -2,
               "nationality": "Russia",
               "country_code": "RU"
             }
@@ -186,9 +210,9 @@
           "rankings": [
             {
               "division": "flyweight",
-              "rank": 8,
+              "rank": 7,
               "is_champion": false,
-              "movement": 0,
+              "movement": 1,
               "nationality": "Mexico",
               "country_code": "MX"
             }
@@ -210,16 +234,7 @@
           "record": "20-10-0",
           "country": "United States",
           "flag": "🇺🇸",
-          "rankings": [
-            {
-              "division": "flyweight",
-              "rank": 14,
-              "is_champion": false,
-              "movement": 0,
-              "nationality": "United States",
-              "country_code": "US"
-            }
-          ],
+          "rankings": [],
           "image": "",
           "dob": "1991-01-10",
           "image_credit": null,
@@ -552,9 +567,9 @@
           "rankings": [
             {
               "division": "womens-bantamweight",
-              "rank": 9,
+              "rank": 11,
               "is_champion": false,
-              "movement": 0,
+              "movement": -2,
               "nationality": "Portugal",
               "country_code": "PT"
             }
@@ -574,9 +589,9 @@
           "rankings": [
             {
               "division": "womens-bantamweight",
-              "rank": 11,
+              "rank": 8,
               "is_champion": false,
-              "movement": 0,
+              "movement": 3,
               "nationality": "New Zealand",
               "country_code": "NZ"
             }
@@ -843,8 +858,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-104",
-            "fighter_2": "-124",
+            "fighter_1": "101",
+            "fighter_2": "-129",
             "status": "consensus_odds"
           }
         },
@@ -876,7 +891,7 @@
             "weight": "170 lbs"
           },
           "fighter_2": {
-            "name": "Roberto Soldic",
+            "name": "Roberto Soldić",
             "nickname": "Robocop",
             "record": "22-4-0",
             "country": "Croatia",
@@ -1197,7 +1212,7 @@
           "fighter_2": {
             "name": "Michael Aljarouj",
             "nickname": "The Soldier",
-            "record": "13-4-0",
+            "record": "13-5-0",
             "country": "France",
             "flag": "🇫🇷",
             "rankings": [],
@@ -1414,8 +1429,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-158",
-            "fighter_2": "126",
+            "fighter_1": "-154",
+            "fighter_2": "123",
             "status": "consensus_odds"
           }
         },
@@ -2331,9 +2346,9 @@
             "rankings": [
               {
                 "division": "lightweight",
-                "rank": 7,
+                "rank": 8,
                 "is_champion": false,
-                "movement": 0,
+                "movement": -1,
                 "nationality": "Australia",
                 "country_code": "AU"
               }
@@ -2358,9 +2373,9 @@
             "rankings": [
               {
                 "division": "lightweight",
-                "rank": 6,
+                "rank": 7,
                 "is_champion": false,
-                "movement": 0,
+                "movement": -1,
                 "nationality": "France",
                 "country_code": "FR"
               }
@@ -2378,8 +2393,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-337",
-            "fighter_2": "256",
+            "fighter_1": "-341",
+            "fighter_2": "260",
             "status": "consensus_odds"
           }
         },
@@ -2439,7 +2454,7 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "116",
+            "fighter_1": "117",
             "fighter_2": "-144",
             "status": "consensus_odds"
           }
@@ -2740,7 +2755,7 @@
                 "division": "middleweight",
                 "rank": 14,
                 "is_champion": false,
-                "movement": -1,
+                "movement": 0,
                 "nationality": "United States",
                 "country_code": "US"
               }
@@ -2975,7 +2990,16 @@
             "record": "26-11-0",
             "country": "United States",
             "flag": "🇺🇸",
-            "rankings": [],
+            "rankings": [
+              {
+                "division": "flyweight",
+                "rank": 15,
+                "is_champion": false,
+                "movement": 0,
+                "nationality": "United States",
+                "country_code": "US"
+              }
+            ],
             "image": "",
             "dob": "1992-03-21",
             "image_credit": null,
@@ -3099,9 +3123,9 @@
             "rankings": [
               {
                 "division": "mens-pound-for-pound",
-                "rank": 7,
+                "rank": 9,
                 "is_champion": false,
-                "movement": 0,
+                "movement": -2,
                 "nationality": "United States",
                 "country_code": "US"
               },
@@ -3149,8 +3173,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-139",
-            "fighter_2": "114",
+            "fighter_1": "-131",
+            "fighter_2": "107",
             "status": "consensus_odds"
           }
         },
@@ -3197,7 +3221,7 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "151",
+            "fighter_1": "150",
             "fighter_2": "-185",
             "status": "consensus_odds"
           }
