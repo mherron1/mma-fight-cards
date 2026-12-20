@@ -18139,7 +18139,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-12T03:57:06.677Z"
+        "checked_at": "2026-12-20T04:20:45.242Z"
       }
     ],
     "aliases": [],
@@ -18289,7 +18289,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-12T22:55:56.106Z"
+    "_cache_updated_at": "2026-12-20T13:02:46.434Z"
   },
   "joseph-kropschot": {
     "id": 29328,
@@ -37391,7 +37391,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-12T04:08:57.205Z"
+        "checked_at": "2026-12-20T04:32:36.504Z"
       }
     ],
     "aliases": [],
@@ -37563,7 +37563,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-12T22:53:52.558Z"
+    "_cache_updated_at": "2026-12-20T13:00:42.868Z"
   },
   "vinicius-oliveira": {
     "id": 501,
@@ -37585,7 +37585,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-12T03:58:25.915Z"
+        "checked_at": "2026-12-20T04:22:03.350Z"
       }
     ],
     "aliases": [],
@@ -37745,7 +37745,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-12T22:53:59.053Z"
+    "_cache_updated_at": "2026-12-20T13:00:49.398Z"
   },
   "neil-magny": {
     "id": 211,
@@ -37767,7 +37767,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-12T03:32:56.891Z"
+        "checked_at": "2026-12-20T03:38:15.356Z"
       }
     ],
     "aliases": [],
@@ -37870,7 +37870,7 @@
       }
     ],
     "power_index": {
-      "rating": 1814,
+      "rating": 1815,
       "peak": 1834,
       "peak_at": "2016-03-19T23:00:00.000Z",
       "peak_date": "2016-03-19",
@@ -37927,7 +37927,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-12T22:54:05.557Z"
+    "_cache_updated_at": "2026-12-20T13:00:55.886Z"
   },
   "daniil-donchenko": {
     "id": 132,
@@ -37949,7 +37949,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-12T03:56:23.872Z"
+        "checked_at": "2026-12-20T04:01:38.023Z"
       }
     ],
     "aliases": [
@@ -38054,8 +38054,8 @@
       }
     ],
     "power_index": {
-      "rating": 1832,
-      "peak": 1832,
+      "rating": 1839,
+      "peak": 1839,
       "peak_at": "2026-09-05T16:00:00.000Z",
       "peak_date": "2026-09-05",
       "fights_rated": 17,
@@ -38101,7 +38101,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-12T22:54:12.052Z"
+    "_cache_updated_at": "2026-12-20T13:01:02.393Z"
   },
   "azamat-bekoev": {
     "id": 138,
@@ -38123,7 +38123,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-12T03:56:37.505Z"
+        "checked_at": "2026-12-20T04:20:14.687Z"
       }
     ],
     "aliases": [],
@@ -38273,7 +38273,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-12T22:54:18.590Z"
+    "_cache_updated_at": "2026-12-20T13:01:08.896Z"
   },
   "eric-mcconico": {
     "id": 388,
@@ -38295,7 +38295,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-12T03:56:43.702Z"
+        "checked_at": "2026-12-20T04:20:19.691Z"
       }
     ],
     "aliases": [],
@@ -38467,7 +38467,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-12T22:54:25.082Z"
+    "_cache_updated_at": "2026-12-20T13:01:15.399Z"
   },
   "yadier-del-valle": {
     "id": 412,
@@ -38489,7 +38489,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-12T03:57:07.908Z"
+        "checked_at": "2026-12-20T04:20:47.170Z"
       }
     ],
     "aliases": [],
@@ -38592,8 +38592,8 @@
       }
     ],
     "power_index": {
-      "rating": 1794,
-      "peak": 1794,
+      "rating": 1795,
+      "peak": 1795,
       "peak_at": "2026-08-08T21:00:00.000Z",
       "peak_date": "2026-08-08",
       "fights_rated": 12,
@@ -38639,7 +38639,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-12T22:54:31.592Z"
+    "_cache_updated_at": "2026-12-20T13:01:22.045Z"
   },
   "ezra-elliott": {
     "id": 94064,
@@ -38661,7 +38661,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-12T03:55:18.138Z"
+        "checked_at": "2026-12-20T04:00:29.404Z"
       }
     ],
     "aliases": [
@@ -38813,7 +38813,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-12T22:54:38.067Z"
+    "_cache_updated_at": "2026-12-20T13:01:28.462Z"
   },
   "trent-miller": {
     "id": 70672,
@@ -38835,7 +38835,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-12T03:54:34.676Z"
+        "checked_at": "2026-12-20T03:59:44.311Z"
       }
     ],
     "aliases": [],
@@ -38963,7 +38963,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-12T22:54:44.553Z"
+    "_cache_updated_at": "2026-12-20T13:01:34.887Z"
   },
   "ramon-taveras": {
     "id": 60,
@@ -38985,7 +38985,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-12T03:59:05.929Z"
+        "checked_at": "2026-12-20T04:22:42.681Z"
       }
     ],
     "aliases": [],
@@ -39135,7 +39135,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-12T22:54:51.085Z"
+    "_cache_updated_at": "2026-12-20T13:01:41.512Z"
   },
   "roman-puga": {
     "id": 54369,
@@ -39157,7 +39157,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-12T03:54:36.933Z"
+        "checked_at": "2026-12-20T03:59:46.099Z"
       }
     ],
     "aliases": [
@@ -39309,7 +39309,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-12T22:54:57.589Z"
+    "_cache_updated_at": "2026-12-20T13:01:48.019Z"
   },
   "jamall-emmers": {
     "id": 425,
@@ -39331,7 +39331,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-12T03:41:38.444Z"
+        "checked_at": "2026-12-20T03:46:56.304Z"
       }
     ],
     "aliases": [],
@@ -39434,7 +39434,7 @@
       }
     ],
     "power_index": {
-      "rating": 1736,
+      "rating": 1735,
       "peak": 1736,
       "peak_at": "2020-08-02T01:00:00.000Z",
       "peak_date": "2020-08-02",
@@ -39481,7 +39481,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-12T22:55:04.110Z"
+    "_cache_updated_at": "2026-12-20T13:01:54.406Z"
   },
   "ramiro-jimenez": {
     "id": 32827,
@@ -39503,7 +39503,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-12T03:55:41.187Z"
+        "checked_at": "2026-12-20T04:00:53.614Z"
       }
     ],
     "aliases": [],
@@ -39631,7 +39631,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-12T22:55:10.598Z"
+    "_cache_updated_at": "2026-12-20T13:02:00.916Z"
   },
   "anna-melisano": {
     "id": 32354,
@@ -39653,7 +39653,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-12T03:55:16.181Z"
+        "checked_at": "2026-12-20T04:00:27.374Z"
       }
     ],
     "aliases": [],
@@ -39825,7 +39825,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-12T22:55:17.085Z"
+    "_cache_updated_at": "2026-12-20T13:02:07.424Z"
   },
   "marina-spasic": {
     "id": 41158,
@@ -39847,7 +39847,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-12T03:55:08.786Z"
+        "checked_at": "2026-12-20T04:00:20.467Z"
       }
     ],
     "aliases": [],
@@ -40021,7 +40021,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-12T22:55:23.604Z"
+    "_cache_updated_at": "2026-12-20T13:02:13.929Z"
   },
   "ty-miller": {
     "id": 307,
@@ -40043,7 +40043,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-12T03:56:27.919Z"
+        "checked_at": "2026-12-20T04:01:42.221Z"
       }
     ],
     "aliases": [],
@@ -40215,7 +40215,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-12T22:55:30.098Z"
+    "_cache_updated_at": "2026-12-20T13:02:20.432Z"
   },
   "christopher-alvidrez": {
     "id": 14136,
@@ -40237,7 +40237,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-12T03:56:06.877Z"
+        "checked_at": "2026-12-20T04:01:21.116Z"
       }
     ],
     "aliases": [],
@@ -40387,7 +40387,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-12T22:55:36.629Z"
+    "_cache_updated_at": "2026-12-20T13:02:27.057Z"
   },
   "smilla-sundell": {
     "id": 3771,
@@ -40409,7 +40409,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-12T03:50:33.794Z"
+        "checked_at": "2026-12-20T03:55:47.323Z"
       }
     ],
     "aliases": [],
@@ -40523,7 +40523,7 @@
         "scope": "pro-muay-thai",
         "source": "public-records",
         "record": "4-0",
-        "slpm": "11.16",
+        "slpm": "11.17",
         "str_acc": null,
         "sapm": "7.22",
         "str_def": null,
@@ -40573,7 +40573,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-12T22:55:43.119Z"
+    "_cache_updated_at": "2026-12-20T13:02:33.428Z"
   },
   "melissa-mullins": {
     "id": 122,
@@ -40595,7 +40595,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-12T03:58:10.711Z"
+        "checked_at": "2026-12-20T04:21:49.970Z"
       }
     ],
     "aliases": [
@@ -40722,7 +40722,7 @@
       }
     ],
     "power_index": {
-      "rating": 1669,
+      "rating": 1668,
       "peak": 1731,
       "peak_at": "2023-10-14T20:00:00.000Z",
       "peak_date": "2023-10-14",
@@ -40769,7 +40769,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-12T22:55:49.600Z"
+    "_cache_updated_at": "2026-12-20T13:02:39.910Z"
   },
   "anvarbek-daniyalbekov": {
     "id": 10601,
