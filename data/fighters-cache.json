@@ -44650,13 +44650,13 @@
     "stance": "Orthodox",
     "dob": "1991-02-27",
     "team": "Xtreme Couture",
-    "birthplace": "United States",
+    "birthplace": "CA, United States",
     "roster": [
       {
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-13T03:40:54.480Z"
+        "checked_at": "2026-12-22T03:35:02.015Z"
       }
     ],
     "aliases": [],
@@ -44790,7 +44790,7 @@
     "next_fight": {
       "fight_id": 95655,
       "event_id": 3608,
-      "event_title": "UFC 337",
+      "event_title": "UFC 337: Strickland vs Imavov 2",
       "event_slug": "ufc-337-2027-02-20",
       "org_slug": "ufc",
       "date": "2027-02-20",
@@ -44825,7 +44825,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-13T22:31:08.921Z"
+    "_cache_updated_at": "2026-12-22T14:46:41.107Z"
   },
   "nassourdine-imavov": {
     "id": 252,
@@ -44847,7 +44847,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-13T04:16:17.730Z"
+        "checked_at": "2026-12-22T04:10:39.654Z"
       }
     ],
     "aliases": [],
@@ -44940,7 +44940,7 @@
     "next_fight": {
       "fight_id": 95655,
       "event_id": 3608,
-      "event_title": "UFC 337",
+      "event_title": "UFC 337: Strickland vs Imavov 2",
       "event_slug": "ufc-337-2027-02-20",
       "org_slug": "ufc",
       "date": "2027-02-20",
@@ -44975,7 +44975,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-13T22:31:15.249Z"
+    "_cache_updated_at": "2026-12-22T14:46:47.593Z"
   },
   "jorge-masvidal": {
     "id": 1108,
@@ -44995,9 +44995,9 @@
     "roster": [
       {
         "org": "ufc",
-        "status": "retired",
-        "since": null,
-        "checked_at": "2026-12-13T03:55:20.166Z"
+        "status": "active",
+        "since": "2026-12-14T03:49:26.939Z",
+        "checked_at": "2026-12-21T15:30:11.810Z"
       }
     ],
     "aliases": [],
@@ -45153,13 +45153,13 @@
     "next_fight": {
       "fight_id": 95656,
       "event_id": 3608,
-      "event_title": "UFC 337",
+      "event_title": "UFC 337: Strickland vs Imavov 2",
       "event_slug": "ufc-337-2027-02-20",
       "org_slug": "ufc",
       "date": "2027-02-20",
-      "opponent_id": 311870,
+      "opponent_id": 2487,
       "opponent_name": "Mike Perry",
-      "opponent_slug": "mike-perry-3",
+      "opponent_slug": "mike-perry",
       "result": null,
       "method": null,
       "round": null,
@@ -45188,7 +45188,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-13T22:31:21.748Z"
+    "_cache_updated_at": "2026-12-22T14:46:54.123Z"
   },
   "mike-perry-3": {
     "id": 311870,

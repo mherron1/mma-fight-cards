@@ -1960,8 +1960,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-130",
-            "fighter_2": "105",
+            "fighter_1": "-142",
+            "fighter_2": "115",
             "status": "consensus_odds"
           }
         },
@@ -3173,8 +3173,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-131",
-            "fighter_2": "107",
+            "fighter_1": "-130",
+            "fighter_2": "106",
             "status": "consensus_odds"
           }
         },
