@@ -858,8 +858,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "101",
-            "fighter_2": "-129",
+            "fighter_1": "104",
+            "fighter_2": "-131",
             "status": "consensus_odds"
           }
         },
@@ -1430,7 +1430,7 @@
           "odds": {
             "format": "American",
             "fighter_1": "-154",
-            "fighter_2": "123",
+            "fighter_2": "124",
             "status": "consensus_odds"
           }
         },
@@ -1960,7 +1960,7 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-142",
+            "fighter_1": "-141",
             "fighter_2": "115",
             "status": "consensus_odds"
           }
@@ -2027,7 +2027,7 @@
           "odds": {
             "format": "American",
             "fighter_1": "-179",
-            "fighter_2": "143",
+            "fighter_2": "144",
             "status": "consensus_odds"
           }
         },
@@ -2393,8 +2393,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-338",
-            "fighter_2": "258",
+            "fighter_1": "-335",
+            "fighter_2": "257",
             "status": "consensus_odds"
           }
         },
@@ -2559,17 +2559,17 @@
             "weight": "185 lbs"
           },
           "fighter_2": {
-            "name": "Preston La Grange",
-            "nickname": "",
-            "record": "",
-            "country": "",
-            "flag": "",
+            "name": "Preston LaGrange",
+            "nickname": "One Shot",
+            "record": "7-1-0",
+            "country": "United States",
+            "flag": "🇺🇸",
             "rankings": [],
             "image": "",
-            "dob": "",
+            "dob": "1998-12-16",
             "image_credit": null,
-            "height": "",
-            "weight": ""
+            "height": "6' 4\"",
+            "weight": "185 lbs"
           },
           "odds": {
             "format": "American",
@@ -3173,8 +3173,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-130",
-            "fighter_2": "106",
+            "fighter_1": "-128",
+            "fighter_2": "104",
             "status": "consensus_odds"
           }
         },
