@@ -858,8 +858,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "104",
-            "fighter_2": "-131",
+            "fighter_1": "105",
+            "fighter_2": "-133",
             "status": "consensus_odds"
           }
         },
@@ -1374,33 +1374,6 @@
           "weight_class": "Welterweight",
           "title_fight": false,
           "fighter_1": {
-            "name": "Gabriel Bonfim",
-            "nickname": "Marretinha",
-            "record": "20-1-0",
-            "country": "Brazil",
-            "flag": "🇧🇷",
-            "rankings": [
-              {
-                "division": "welterweight",
-                "rank": 5,
-                "is_champion": false,
-                "movement": 0,
-                "nationality": "Brazil",
-                "country_code": "BR"
-              }
-            ],
-            "image": "https://d33t2v9cbr12gb.cloudfront.net/commons/01f9e0e703f708c15102299934cc5dc8e1a24dd3bf3acd78969070e201d4e33e.webp",
-            "dob": "1997-08-20",
-            "image_credit": {
-              "artist": "Sexto Round",
-              "license": "CC BY 3.0",
-              "license_url": "https://creativecommons.org/licenses/by/3.0",
-              "source_page": "https://commons.wikimedia.org/wiki/File:Gabriel_Bonfim_2025.jpg"
-            },
-            "height": "6' 1\"",
-            "weight": "170 lbs"
-          },
-          "fighter_2": {
             "name": "Sean Brady",
             "nickname": "",
             "record": "19-2-0",
@@ -1427,10 +1400,37 @@
             "height": "5' 10\"",
             "weight": "170 lbs"
           },
+          "fighter_2": {
+            "name": "Gabriel Bonfim",
+            "nickname": "Marretinha",
+            "record": "20-1-0",
+            "country": "Brazil",
+            "flag": "🇧🇷",
+            "rankings": [
+              {
+                "division": "welterweight",
+                "rank": 5,
+                "is_champion": false,
+                "movement": 0,
+                "nationality": "Brazil",
+                "country_code": "BR"
+              }
+            ],
+            "image": "https://d33t2v9cbr12gb.cloudfront.net/commons/01f9e0e703f708c15102299934cc5dc8e1a24dd3bf3acd78969070e201d4e33e.webp",
+            "dob": "1997-08-20",
+            "image_credit": {
+              "artist": "Sexto Round",
+              "license": "CC BY 3.0",
+              "license_url": "https://creativecommons.org/licenses/by/3.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Gabriel_Bonfim_2025.jpg"
+            },
+            "height": "6' 1\"",
+            "weight": "170 lbs"
+          },
           "odds": {
             "format": "American",
-            "fighter_1": "-154",
-            "fighter_2": "124",
+            "fighter_1": "124",
+            "fighter_2": "-154",
             "status": "consensus_odds"
           }
         },
@@ -1960,8 +1960,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-141",
-            "fighter_2": "115",
+            "fighter_1": "-139",
+            "fighter_2": "113",
             "status": "consensus_odds"
           }
         },
@@ -2026,8 +2026,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-179",
-            "fighter_2": "144",
+            "fighter_1": "-182",
+            "fighter_2": "147",
             "status": "consensus_odds"
           }
         },
@@ -2393,8 +2393,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-335",
-            "fighter_2": "257",
+            "fighter_1": "-337",
+            "fighter_2": "258",
             "status": "consensus_odds"
           }
         },
@@ -3173,8 +3173,8 @@
           },
           "odds": {
             "format": "American",
-            "fighter_1": "-128",
-            "fighter_2": "104",
+            "fighter_1": "-123",
+            "fighter_2": "-100",
             "status": "consensus_odds"
           }
         },

@@ -4577,7 +4577,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:57:52.287Z"
+        "checked_at": "2026-12-26T03:57:42.439Z"
       }
     ],
     "aliases": [],
@@ -4727,7 +4727,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:56:15.912Z"
+    "_cache_updated_at": "2026-12-26T13:57:49.288Z"
   },
   "karine-silva": {
     "id": 355,
@@ -5053,7 +5053,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T04:08:06.405Z"
+        "checked_at": "2026-12-26T04:08:04.213Z"
       }
     ],
     "aliases": [],
@@ -5203,7 +5203,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:56:22.388Z"
+    "_cache_updated_at": "2026-12-26T13:57:55.777Z"
   },
   "marcos-degli": {
     "id": 11999,
@@ -5833,7 +5833,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:55:30.421Z"
+        "checked_at": "2026-12-26T03:55:16.624Z"
       }
     ],
     "aliases": [],
@@ -5983,7 +5983,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:56:28.892Z"
+    "_cache_updated_at": "2026-12-26T13:58:02.253Z"
   },
   "austin-bashi": {
     "id": 2865,
@@ -16690,7 +16690,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T04:06:28.128Z"
+        "checked_at": "2026-12-26T04:06:28.459Z"
       }
     ],
     "aliases": [],
@@ -16894,7 +16894,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T13:01:08.523Z"
+    "_cache_updated_at": "2026-12-26T14:02:41.866Z"
   },
   "bo-nickal": {
     "id": 109,
@@ -16916,7 +16916,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T04:05:26.685Z"
+        "checked_at": "2026-12-26T04:05:26.912Z"
       }
     ],
     "aliases": [],
@@ -17147,7 +17147,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T13:01:15.092Z"
+    "_cache_updated_at": "2026-12-26T14:02:48.375Z"
   },
   "maycee-barber": {
     "id": 356,
@@ -19266,7 +19266,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T04:04:27.222Z"
+        "checked_at": "2026-12-26T04:04:26.510Z"
       }
     ],
     "aliases": [],
@@ -19426,7 +19426,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:58:58.442Z"
+    "_cache_updated_at": "2026-12-26T14:00:31.819Z"
   },
   "manel-kape": {
     "id": 113,
@@ -19448,7 +19448,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T04:10:45.695Z"
+        "checked_at": "2026-12-26T04:10:45.740Z"
       }
     ],
     "aliases": [],
@@ -19586,7 +19586,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:59:04.958Z"
+    "_cache_updated_at": "2026-12-26T14:00:38.335Z"
   },
   "carlos-prates": {
     "id": 402,
@@ -19601,14 +19601,14 @@
     "reach_inches": 78,
     "stance": "Switch",
     "dob": "1993-08-17",
-    "team": "Tiger Muay Thai",
+    "team": "The Fighting Nerds",
     "birthplace": "Taubate, Sao Paulo, Brazil",
     "roster": [
       {
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:59:10.201Z"
+        "checked_at": "2026-12-26T03:58:59.992Z"
       }
     ],
     "aliases": [],
@@ -19799,7 +19799,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:59:11.504Z"
+    "_cache_updated_at": "2026-12-26T14:00:44.858Z"
   },
   "michael-morales": {
     "id": 400,
@@ -19821,7 +19821,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T04:08:30.374Z"
+        "checked_at": "2026-12-26T04:08:28.080Z"
       }
     ],
     "aliases": [],
@@ -19959,7 +19959,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:59:17.954Z"
+    "_cache_updated_at": "2026-12-26T14:00:51.318Z"
   },
   "quillan-salkilld": {
     "id": 323,
@@ -19981,7 +19981,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:58:42.460Z"
+        "checked_at": "2026-12-26T03:58:32.528Z"
       }
     ],
     "aliases": [],
@@ -20141,7 +20141,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:59:24.447Z"
+    "_cache_updated_at": "2026-12-26T14:00:57.820Z"
   },
   "benoit-saint-denis": {
     "id": 254,
@@ -20163,7 +20163,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T04:08:11.391Z"
+        "checked_at": "2026-12-26T04:08:08.486Z"
       }
     ],
     "aliases": [
@@ -20371,7 +20371,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:59:30.962Z"
+    "_cache_updated_at": "2026-12-26T14:01:04.349Z"
   },
   "bogdan-guskov": {
     "id": 366,
@@ -20393,7 +20393,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:58:48.166Z"
+        "checked_at": "2026-12-26T03:58:37.954Z"
       }
     ],
     "aliases": [],
@@ -20521,7 +20521,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:59:37.459Z"
+    "_cache_updated_at": "2026-12-26T14:01:10.834Z"
   },
   "robert-whittaker": {
     "id": 1043,
@@ -20543,7 +20543,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:32:51.514Z"
+        "checked_at": "2026-12-26T03:32:45.380Z"
       }
     ],
     "aliases": [],
@@ -20717,7 +20717,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:59:43.961Z"
+    "_cache_updated_at": "2026-12-26T14:01:17.346Z"
   },
   "marwan-rahiki": {
     "id": 540,
@@ -20739,7 +20739,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:56:17.709Z"
+        "checked_at": "2026-12-26T03:56:05.634Z"
       }
     ],
     "aliases": [],
@@ -20889,7 +20889,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:59:50.467Z"
+    "_cache_updated_at": "2026-12-26T14:01:23.858Z"
   },
   "joosang-yoo": {
     "id": 203,
@@ -20911,7 +20911,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:56:42.485Z"
+        "checked_at": "2026-12-26T03:56:31.552Z"
       }
     ],
     "aliases": [
@@ -21064,7 +21064,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:59:56.953Z"
+    "_cache_updated_at": "2026-12-26T14:01:30.341Z"
   },
   "kaan-ofli": {
     "id": 171,
@@ -21079,14 +21079,14 @@
     "reach_inches": 66,
     "stance": "Orthodox",
     "dob": "1993-06-19",
-    "team": "Australian Top Team",
+    "team": "Absolute MMA",
     "birthplace": "Melbourne, Australia",
     "roster": [
       {
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:56:50.480Z"
+        "checked_at": "2026-12-26T03:56:39.311Z"
       }
     ],
     "aliases": [],
@@ -21214,7 +21214,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T13:00:03.856Z"
+    "_cache_updated_at": "2026-12-26T14:01:36.837Z"
   },
   "joanderson-brito": {
     "id": 90,
@@ -21236,7 +21236,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T04:07:54.965Z"
+        "checked_at": "2026-12-26T04:07:54.003Z"
       }
     ],
     "aliases": [],
@@ -21364,7 +21364,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T13:00:09.977Z"
+    "_cache_updated_at": "2026-12-26T14:01:43.358Z"
   },
   "israel-adesanya": {
     "id": 523,
@@ -27479,7 +27479,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:36:16.710Z"
+        "checked_at": "2026-12-26T03:36:12.387Z"
       }
     ],
     "aliases": [],
@@ -27662,7 +27662,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T13:00:16.555Z"
+    "_cache_updated_at": "2026-12-26T14:01:49.850Z"
   },
   "steve-garcia": {
     "id": 112,
@@ -27684,7 +27684,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T04:10:41.000Z"
+        "checked_at": "2026-12-26T04:10:40.115Z"
       }
     ],
     "aliases": [],
@@ -27871,7 +27871,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T13:00:22.975Z"
+    "_cache_updated_at": "2026-12-26T14:01:56.375Z"
   },
   "daniel-rodriguez": {
     "id": 761,
@@ -27893,7 +27893,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:30:10.067Z"
+        "checked_at": "2026-12-26T03:30:04.987Z"
       }
     ],
     "aliases": [],
@@ -28043,7 +28043,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T13:00:29.496Z"
+    "_cache_updated_at": "2026-12-26T14:02:02.867Z"
   },
   "roberto-soldic": {
     "id": 4967,
@@ -28065,7 +28065,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:54:52.974Z"
+        "checked_at": "2026-12-26T03:54:38.924Z"
       }
     ],
     "aliases": [],
@@ -28248,7 +28248,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T13:00:35.992Z"
+    "_cache_updated_at": "2026-12-26T14:02:09.343Z"
   },
   "chidi-njokuani": {
     "id": 485,
@@ -28270,7 +28270,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T04:09:09.881Z"
+        "checked_at": "2026-12-26T04:09:07.504Z"
       }
     ],
     "aliases": [],
@@ -28420,7 +28420,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T13:00:42.545Z"
+    "_cache_updated_at": "2026-12-26T14:02:15.871Z"
   },
   "ignacio-bahamondes": {
     "id": 520,
@@ -28442,7 +28442,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T04:09:37.294Z"
+        "checked_at": "2026-12-26T04:09:35.332Z"
       }
     ],
     "aliases": [],
@@ -28592,7 +28592,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T13:00:48.992Z"
+    "_cache_updated_at": "2026-12-26T14:02:22.360Z"
   },
   "gabriel-bonfim": {
     "id": 78,
@@ -28607,14 +28607,14 @@
     "reach_inches": 72,
     "stance": "Orthodox",
     "dob": "1997-08-20",
-    "team": "Cerrado MMA",
+    "team": "Bonfim Brothers Academy",
     "birthplace": "Brasilia, Federal District, Brazil",
     "roster": [
       {
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T04:05:31.256Z"
+        "checked_at": "2026-12-26T04:05:31.929Z"
       }
     ],
     "aliases": [],
@@ -28752,7 +28752,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T13:00:55.501Z"
+    "_cache_updated_at": "2026-12-26T14:02:28.851Z"
   },
   "sean-brady": {
     "id": 7,
@@ -28774,7 +28774,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:31:11.727Z"
+        "checked_at": "2026-12-26T03:31:06.056Z"
       }
     ],
     "aliases": [],
@@ -28805,6 +28805,15 @@
         "no_contests": 0,
         "source": "public-records",
         "scope": "pro-submission-grappling"
+      },
+      "pro_wrestling": {
+        "value": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "draws": 0,
+        "no_contests": 0,
+        "source": "public-records",
+        "scope": "pro-wrestling"
       },
       "ufc": {
         "value": "9-2-0",
@@ -28875,6 +28884,19 @@
         "scope": "pro-submission-grappling",
         "source": "public-records",
         "record": "3-0",
+        "slpm": null,
+        "str_acc": null,
+        "sapm": null,
+        "str_def": null,
+        "td_avg": null,
+        "td_acc": null,
+        "td_def": null,
+        "sub_avg": null
+      },
+      {
+        "scope": "pro-wrestling",
+        "source": "public-records",
+        "record": "0-1",
         "slpm": null,
         "str_acc": null,
         "sapm": null,
@@ -28956,7 +28978,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T13:01:02.005Z"
+    "_cache_updated_at": "2026-12-26T14:02:35.260Z"
   },
   "kyler-phillips": {
     "id": 570,
@@ -29643,7 +29665,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:55:40.951Z"
+        "checked_at": "2026-12-26T03:55:27.266Z"
       }
     ],
     "aliases": [],
@@ -29793,7 +29815,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T13:02:13.515Z"
+    "_cache_updated_at": "2026-12-26T14:04:11.386Z"
   },
   "michael-johnson": {
     "id": 464,
@@ -29815,7 +29837,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:48:12.386Z"
+        "checked_at": "2026-12-26T03:47:59.137Z"
       }
     ],
     "aliases": [],
@@ -29975,7 +29997,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T13:02:20.022Z"
+    "_cache_updated_at": "2026-12-26T14:04:13.814Z"
   },
   "serhiy-sidey": {
     "id": 2867,
@@ -29997,7 +30019,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:59:18.760Z"
+        "checked_at": "2026-12-26T03:59:08.817Z"
       }
     ],
     "aliases": [],
@@ -30147,7 +30169,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T13:02:26.596Z"
+    "_cache_updated_at": "2026-12-26T14:04:18.385Z"
   },
   "louis-lee-scott": {
     "id": 5396,
@@ -30169,7 +30191,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:55:45.679Z"
+        "checked_at": "2026-12-26T03:55:32.507Z"
       }
     ],
     "aliases": [],
@@ -30298,7 +30320,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T13:02:33.062Z"
+    "_cache_updated_at": "2026-12-26T14:04:24.686Z"
   },
   "cameron-nelson": {
     "id": 53075,
@@ -30320,7 +30342,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:54:26.517Z"
+        "checked_at": "2026-12-26T03:54:11.608Z"
       }
     ],
     "aliases": [
@@ -30472,7 +30494,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T13:02:39.520Z"
+    "_cache_updated_at": "2026-12-26T14:04:31.218Z"
   },
   "sean-clancy-jr": {
     "id": 41907,
@@ -30494,7 +30516,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:54:46.515Z"
+        "checked_at": "2026-12-26T03:54:32.026Z"
       }
     ],
     "aliases": [],
@@ -30623,7 +30645,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T13:02:46.053Z"
+    "_cache_updated_at": "2026-12-26T14:04:37.667Z"
   },
   "shoaib-yousaf": {
     "id": 3535,
@@ -30951,7 +30973,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:40:14.016Z"
+        "checked_at": "2026-12-26T03:40:06.493Z"
       }
     ],
     "aliases": [],
@@ -31111,7 +31133,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:56:35.485Z"
+    "_cache_updated_at": "2026-12-26T13:58:08.785Z"
   },
   "chris-curtis": {
     "id": 537,
@@ -31133,7 +31155,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:41:30.846Z"
+        "checked_at": "2026-12-26T03:41:21.305Z"
       }
     ],
     "aliases": [],
@@ -31284,7 +31306,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:56:41.972Z"
+    "_cache_updated_at": "2026-12-26T13:58:15.286Z"
   },
   "ryan-spann": {
     "id": 556,
@@ -31306,7 +31328,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:39:55.118Z"
+        "checked_at": "2026-12-26T03:39:47.002Z"
       }
     ],
     "aliases": [],
@@ -31456,7 +31478,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:56:48.432Z"
+    "_cache_updated_at": "2026-12-26T13:58:21.769Z"
   },
   "louie-sutherland": {
     "id": 437,
@@ -31478,7 +31500,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:55:50.674Z"
+        "checked_at": "2026-12-26T03:55:38.150Z"
       }
     ],
     "aliases": [],
@@ -31629,7 +31651,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:56:54.925Z"
+    "_cache_updated_at": "2026-12-26T13:58:28.310Z"
   },
   "kennedy-nzechukwu": {
     "id": 344,
@@ -31651,7 +31673,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:40:36.202Z"
+        "checked_at": "2026-12-26T03:40:28.493Z"
       }
     ],
     "aliases": [],
@@ -31801,7 +31823,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:57:01.470Z"
+    "_cache_updated_at": "2026-12-26T13:58:34.852Z"
   },
   "elisha-ellison": {
     "id": 206,
@@ -31823,7 +31845,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:55:50.277Z"
+        "checked_at": "2026-12-26T03:55:37.605Z"
       }
     ],
     "aliases": [],
@@ -31973,7 +31995,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:57:07.902Z"
+    "_cache_updated_at": "2026-12-26T13:58:41.301Z"
   },
   "gilbert-urbina": {
     "id": 758,
@@ -31995,7 +32017,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T04:07:48.758Z"
+        "checked_at": "2026-12-26T04:07:47.281Z"
       }
     ],
     "aliases": [],
@@ -32076,7 +32098,7 @@
       }
     ],
     "power_index": {
-      "rating": 1582,
+      "rating": 1581,
       "peak": 1642,
       "peak_at": "2017-03-24T00:00:00.000Z",
       "peak_date": "2017-03-24",
@@ -32123,7 +32145,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:57:14.415Z"
+    "_cache_updated_at": "2026-12-26T13:58:47.787Z"
   },
   "robert-valentin": {
     "id": 563,
@@ -32145,7 +32167,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:57:20.046Z"
+        "checked_at": "2026-12-26T03:57:08.560Z"
       }
     ],
     "aliases": [],
@@ -32295,7 +32317,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:57:20.919Z"
+    "_cache_updated_at": "2026-12-26T13:58:54.310Z"
   },
   "alden-coria": {
     "id": 222,
@@ -32317,7 +32339,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:56:26.410Z"
+        "checked_at": "2026-12-26T03:56:15.605Z"
       }
     ],
     "aliases": [],
@@ -32421,7 +32443,7 @@
     ],
     "power_index": {
       "rating": 1741,
-      "peak": 1773,
+      "peak": 1774,
       "peak_at": "2026-07-18T21:00:00.000Z",
       "peak_date": "2026-07-18",
       "fights_rated": 17,
@@ -32467,7 +32489,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:57:27.428Z"
+    "_cache_updated_at": "2026-12-26T13:59:00.781Z"
   },
   "michael-aljarouj": {
     "id": 21764,
@@ -32489,7 +32511,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:54:36.757Z"
+        "checked_at": "2026-12-26T03:54:22.524Z"
       }
     ],
     "aliases": [],
@@ -32617,7 +32639,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:57:33.913Z"
+    "_cache_updated_at": "2026-12-26T13:59:07.298Z"
   },
   "diego-ferreira": {
     "id": 243,
@@ -32639,7 +32661,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:35:19.463Z"
+        "checked_at": "2026-12-26T03:35:14.796Z"
       }
     ],
     "aliases": [],
@@ -32789,7 +32811,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:57:40.422Z"
+    "_cache_updated_at": "2026-12-26T13:59:13.797Z"
   },
   "marquel-mederos": {
     "id": 573,
@@ -32804,14 +32826,14 @@
     "reach_inches": 69,
     "stance": "Orthodox",
     "dob": "1996-11-30",
-    "team": "FactoryX Muay Thai",
+    "team": "The MMA Lab",
     "birthplace": "Denver, Colorado, United States",
     "roster": [
       {
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:58:36.348Z"
+        "checked_at": "2026-12-26T03:58:26.346Z"
       }
     ],
     "aliases": [],
@@ -32961,7 +32983,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:57:46.928Z"
+    "_cache_updated_at": "2026-12-26T13:59:20.296Z"
   },
   "magomed-zaynukov": {
     "id": 102567,
@@ -32983,7 +33005,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:56:13.517Z"
+        "checked_at": "2026-12-26T03:56:01.378Z"
       }
     ],
     "aliases": [],
@@ -33165,7 +33187,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:57:53.421Z"
+    "_cache_updated_at": "2026-12-26T13:59:26.794Z"
   },
   "piero-guaylupo": {
     "id": 87778,
@@ -33187,7 +33209,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:55:01.811Z"
+        "checked_at": "2026-12-26T03:54:46.922Z"
       }
     ],
     "aliases": [],
@@ -33315,7 +33337,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:57:59.924Z"
+    "_cache_updated_at": "2026-12-26T13:59:33.300Z"
   },
   "john-garza": {
     "id": 102761,
@@ -33337,7 +33359,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:55:19.664Z"
+        "checked_at": "2026-12-26T03:55:05.056Z"
       }
     ],
     "aliases": [],
@@ -33487,7 +33509,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:58:06.444Z"
+    "_cache_updated_at": "2026-12-26T13:59:39.819Z"
   },
   "toshiomi-kazama": {
     "id": 2786,
@@ -33509,7 +33531,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T04:07:19.866Z"
+        "checked_at": "2026-12-26T04:07:19.530Z"
       }
     ],
     "aliases": [],
@@ -33637,7 +33659,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:58:13.034Z"
+    "_cache_updated_at": "2026-12-26T13:59:46.332Z"
   },
   "steven-asplund": {
     "id": 337,
@@ -33659,7 +33681,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:55:58.068Z"
+        "checked_at": "2026-12-26T03:55:46.217Z"
       }
     ],
     "aliases": [],
@@ -33809,7 +33831,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:58:19.429Z"
+    "_cache_updated_at": "2026-12-26T13:59:52.802Z"
   },
   "gokhan-saricam": {
     "id": 561,
@@ -33831,7 +33853,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:55:42.440Z"
+        "checked_at": "2026-12-26T03:55:29.141Z"
       }
     ],
     "aliases": [],
@@ -33959,7 +33981,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:58:25.931Z"
+    "_cache_updated_at": "2026-12-26T13:59:59.310Z"
   },
   "sam-hughes": {
     "id": 131,
@@ -33981,7 +34003,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T04:09:46.030Z"
+        "checked_at": "2026-12-26T04:09:43.454Z"
       }
     ],
     "aliases": [],
@@ -34131,7 +34153,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:58:32.440Z"
+    "_cache_updated_at": "2026-12-26T14:00:05.824Z"
   },
   "karolina-kowalkiewicz": {
     "id": 164,
@@ -34153,7 +34175,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:37:40.398Z"
+        "checked_at": "2026-12-26T03:37:33.070Z"
       }
     ],
     "aliases": [],
@@ -34313,7 +34335,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:58:38.942Z"
+    "_cache_updated_at": "2026-12-26T14:00:12.311Z"
   },
   "jonathan-micallef": {
     "id": 325,
@@ -34335,7 +34357,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:57:12.183Z"
+        "checked_at": "2026-12-26T03:56:59.485Z"
       }
     ],
     "aliases": [],
@@ -34485,7 +34507,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:58:45.512Z"
+    "_cache_updated_at": "2026-12-26T14:00:18.832Z"
   },
   "sam-patterson": {
     "id": 250,
@@ -34507,7 +34529,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T04:04:52.346Z"
+        "checked_at": "2026-12-26T04:04:52.422Z"
       }
     ],
     "aliases": [],
@@ -34657,7 +34679,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:58:51.931Z"
+    "_cache_updated_at": "2026-12-26T14:00:25.313Z"
   },
   "luke-riley": {
     "id": 377,
@@ -35992,7 +36014,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:30:33.177Z"
+        "checked_at": "2026-12-26T03:30:27.958Z"
       }
     ],
     "aliases": [],
@@ -36120,7 +36142,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T13:01:21.643Z"
+    "_cache_updated_at": "2026-12-26T14:02:54.873Z"
   },
   "jose-montanha": {
     "id": 2986,
@@ -36142,7 +36164,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:56:04.026Z"
+        "checked_at": "2026-12-26T03:55:51.908Z"
       }
     ],
     "aliases": [
@@ -36274,7 +36296,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T13:01:28.058Z"
+    "_cache_updated_at": "2026-12-26T14:03:01.374Z"
   },
   "marc-andre-barriault": {
     "id": 505,
@@ -36296,7 +36318,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:31:33.970Z"
+        "checked_at": "2026-12-26T03:31:29.388Z"
       }
     ],
     "aliases": [],
@@ -36456,7 +36478,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T13:01:34.499Z"
+    "_cache_updated_at": "2026-12-26T14:03:07.881Z"
   },
   "tresean-gore": {
     "id": 584,
@@ -36478,7 +36500,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T04:07:40.320Z"
+        "checked_at": "2026-12-26T04:07:39.436Z"
       }
     ],
     "aliases": [],
@@ -36628,7 +36650,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T13:01:40.999Z"
+    "_cache_updated_at": "2026-12-26T14:03:14.499Z"
   },
   "gable-steveson": {
     "id": 2985,
@@ -36650,7 +36672,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:55:30.035Z"
+        "checked_at": "2026-12-26T03:55:15.966Z"
       }
     ],
     "aliases": [],
@@ -36828,7 +36850,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T13:01:47.513Z"
+    "_cache_updated_at": "2026-12-26T14:03:20.867Z"
   },
   "terrance-chatman": {
     "id": 55708,
@@ -36843,14 +36865,14 @@
     "reach_inches": 76,
     "stance": "Orthodox",
     "dob": "1997-05-05",
-    "team": null,
+    "team": "4oz Fight Club",
     "birthplace": "Houston, United States",
     "roster": [
       {
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:54:33.396Z"
+        "checked_at": "2026-12-26T03:54:19.502Z"
       }
     ],
     "aliases": [],
@@ -37000,7 +37022,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T13:01:54.022Z"
+    "_cache_updated_at": "2026-12-26T14:03:27.372Z"
   },
   "julien-leblanc": {
     "id": 567,
@@ -37022,7 +37044,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:55:41.588Z"
+        "checked_at": "2026-12-26T03:55:27.925Z"
       }
     ],
     "aliases": [],
@@ -37172,7 +37194,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T13:02:00.532Z"
+    "_cache_updated_at": "2026-12-26T14:03:33.875Z"
   },
   "vlasto-cepo": {
     "id": 2989,
@@ -37194,7 +37216,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:55:09.732Z"
+        "checked_at": "2026-12-26T03:54:54.675Z"
       }
     ],
     "aliases": [
@@ -37322,11 +37344,11 @@
       }
     ],
     "power_index": {
-      "rating": 1707,
-      "peak": 1787,
+      "rating": 1671,
+      "peak": 1740,
       "peak_at": "2023-04-29T16:00:00.000Z",
       "peak_date": "2023-04-29",
-      "fights_rated": 21,
+      "fights_rated": 18,
       "last_fought_at": "2026-08-01T14:00:00.000Z",
       "last_fought_date": "2026-08-01"
     },
@@ -37369,7 +37391,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T13:02:07.027Z"
+    "_cache_updated_at": "2026-12-26T14:03:44.895Z"
   },
   "pat-sabatini": {
     "id": 21,
@@ -43041,7 +43063,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:36:49.983Z"
+        "checked_at": "2026-12-26T03:36:43.261Z"
       }
     ],
     "aliases": [],
@@ -43210,7 +43232,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:55:17.495Z"
+    "_cache_updated_at": "2026-12-26T13:56:50.849Z"
   },
   "carlos-vera": {
     "id": 2853,
@@ -43232,7 +43254,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:57:31.705Z"
+        "checked_at": "2026-12-26T03:57:20.841Z"
       }
     ],
     "aliases": [],
@@ -43404,7 +43426,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:55:23.859Z"
+    "_cache_updated_at": "2026-12-26T13:56:57.252Z"
   },
   "jovan-leka": {
     "id": 2990,
@@ -43426,7 +43448,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:55:10.169Z"
+        "checked_at": "2026-12-26T03:54:55.438Z"
       }
     ],
     "aliases": [],
@@ -43577,7 +43599,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:55:30.381Z"
+    "_cache_updated_at": "2026-12-26T13:57:03.796Z"
   },
   "taner-trembley": {
     "id": 43468,
@@ -43599,7 +43621,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:54:40.136Z"
+        "checked_at": "2026-12-26T03:54:25.840Z"
       }
     ],
     "aliases": [],
@@ -43727,7 +43749,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:55:36.854Z"
+    "_cache_updated_at": "2026-12-26T13:57:10.556Z"
   },
   "manolo-zecchini": {
     "id": 593,
@@ -43749,7 +43771,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:58:37.083Z"
+        "checked_at": "2026-12-26T03:58:27.075Z"
       }
     ],
     "aliases": [],
@@ -43899,7 +43921,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:55:43.384Z"
+    "_cache_updated_at": "2026-12-26T13:57:16.742Z"
   },
   "alex-perez": {
     "id": 61,
@@ -43921,7 +43943,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:40:23.702Z"
+        "checked_at": "2026-12-26T03:40:16.326Z"
       }
     ],
     "aliases": [],
@@ -44071,7 +44093,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:55:49.874Z"
+    "_cache_updated_at": "2026-12-26T13:57:23.277Z"
   },
   "sean-king": {
     "id": 56135,
@@ -44093,7 +44115,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:54:52.457Z"
+        "checked_at": "2026-12-26T03:54:38.252Z"
       }
     ],
     "aliases": [
@@ -44245,7 +44267,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:55:56.482Z"
+    "_cache_updated_at": "2026-12-26T13:57:29.770Z"
   },
   "cezary-oleksiejczuk": {
     "id": 349,
@@ -44267,7 +44289,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:55:59.913Z"
+        "checked_at": "2026-12-26T03:55:47.895Z"
       }
     ],
     "aliases": [],
@@ -44311,20 +44333,20 @@
     },
     "stats": {
       "values": {
-        "slpm": 2.27,
+        "slpm": 2.28,
         "str_acc": 0.86,
         "sapm": 0.7,
         "str_def": 0.48,
-        "td_avg": 5.25,
+        "td_avg": 5.26,
         "td_acc": 0.86,
         "td_def": 1,
         "sub_avg": 0
       },
-      "slpm": "2.27",
+      "slpm": "2.28",
       "str_acc": "86%",
       "sapm": "0.70",
       "str_def": "48%",
-      "td_avg": "5.25",
+      "td_avg": "5.26",
       "td_acc": "86%",
       "td_def": "100%",
       "sub_avg": "0.0",
@@ -44369,11 +44391,11 @@
         "scope": "pro-mma",
         "source": "public-records",
         "record": "17-3-0",
-        "slpm": "2.27",
+        "slpm": "2.28",
         "str_acc": "86%",
         "sapm": "0.70",
         "str_def": "48%",
-        "td_avg": "5.25",
+        "td_avg": "5.26",
         "td_acc": "86%",
         "td_def": "100%",
         "sub_avg": "0.0"
@@ -44440,7 +44462,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:56:02.904Z"
+    "_cache_updated_at": "2026-12-26T13:57:36.270Z"
   },
   "ryan-loder": {
     "id": 370,
@@ -44462,7 +44484,7 @@
         "org": "ufc",
         "status": "active",
         "since": null,
-        "checked_at": "2026-12-19T03:57:19.607Z"
+        "checked_at": "2026-12-26T03:57:07.875Z"
       }
     ],
     "aliases": [],
@@ -44634,7 +44656,7 @@
       "sport": "mma",
       "source": "native"
     },
-    "_cache_updated_at": "2026-12-19T12:56:09.402Z"
+    "_cache_updated_at": "2026-12-26T13:57:42.791Z"
   },
   "sean-strickland": {
     "id": 2,
